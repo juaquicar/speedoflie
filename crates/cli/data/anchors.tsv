@@ -1,0 +1,984 @@
+# RIPE Atlas anchors, snapshot 2026-12-07. fqdn ip port lat lon country city
+ae-dxb-as15412-client.anchors.atlas.ripe.net	80.77.4.60	443	25.0265	55.1869	AE	Dubai
+ae-dxb-as15802.anchors.atlas.ripe.net	94.203.76.219	443	25.0265	55.1869	AE	Dubai
+ae-dxb-as215024.anchors.atlas.ripe.net	45.148.64.254	443	25.0283	55.1208	AE	Dubai
+ae-dxb-as3491.anchors.atlas.ripe.net	63.222.248.5	443	25.0236	55.1865	AE	Dubai
+ae-dxb-as36236.anchors.atlas.ripe.net	185.34.2.114	443	25.6251	55.8089	AE	Dubai
+ae-dxb-as42473.anchors.atlas.ripe.net	37.252.245.94	443	25.0283	55.1857	AE	Dubai
+ae-dxb-as57187.anchors.atlas.ripe.net	94.207.43.2	443	25.0265	55.1869	AE	Dubai
+af-kbl-as138322.anchors.atlas.ripe.net	152.36.205.46	443	34.5411	69.2177	AF	Kabul
+al-tia-as24796.anchors.atlas.ripe.net	185.63.179.134	443	41.3324	19.8069	AL	Tirana, Albania
+am-avr-as212183.anchors.atlas.ripe.net	185.79.2.13	443	40.1545	44.0382	AM	Armavir
+am-evn-as51225.anchors.atlas.ripe.net	91.218.5.67	443	40.2058	44.5062	AM	Yerevan
+ao-lad-as37468.anchors.atlas.ripe.net	102.130.66.11	443	-8.9149	13.1813	AO	Luanda
+ar-bhi-as28109.anchors.atlas.ripe.net	190.124.192.162	443	-38.7183	-62.2663	AR	Bahía Blanca
+ar-bue-as274011.anchors.atlas.ripe.net	200.50.160.10	443	-34.6032	-58.3716	AR	Buenos Aires
+ar-bue-as4270.anchors.atlas.ripe.net	170.210.5.200	443	-34.6133	-58.3708	AR	Buenos Aires
+ar-cor-as27976.anchors.atlas.ripe.net	200.63.125.244	443	-30.7113	-62.0066	AR	Morteros
+ar-fte-as61510.anchors.atlas.ripe.net	200.50.248.44	443	-50.3380	-72.2648	AR	El Calafate
+ar-tdl-as61496.anchors.atlas.ripe.net	131.221.0.60	443	-37.3224	-59.0823	AR	Tandil, Buenos Aires, Argentina
+ar-vgg-as11815.anchors.atlas.ripe.net	200.3.168.71	443	-33.0242	-60.6269	AR	Villa Gobernador Gálvez
+at-fkt-as48362.anchors.atlas.ripe.net	94.199.170.201	443	47.2704	9.6053	AT	Feldkirch
+at-hit-as34347.anchors.atlas.ripe.net	80.92.124.145	443	47.2779	11.5031	AT	Hall in Tirol
+at-inn-as31510.anchors.atlas.ripe.net	83.175.125.178	443	47.2678	11.4264	AT	Innsbruck
+at-klu-as1111.anchors.atlas.ripe.net	143.205.170.32	443	46.6160	14.2652	AT	Klagenfurt
+at-klu-as34785.anchors.atlas.ripe.net	80.80.254.254	443	46.6175	14.3155	AT	Klagenfurt
+at-lei-as40980-client.anchors.atlas.ripe.net	144.208.198.100	443	46.8183	15.5246	AT	Techensdorf
+at-szg-as30971.anchors.atlas.ripe.net	193.46.104.18	443	47.7920	13.0107	AT	Salzburg
+at-szg-as39878.anchors.atlas.ripe.net	91.135.161.162	443	47.8225	13.0405	AT	Salzburg
+at-szg-as5404.anchors.atlas.ripe.net	217.196.147.89	443	47.7920	13.0106	AT	Salzburg
+at-vie-as1120.anchors.atlas.ripe.net	193.171.255.2	443	48.2142	16.3577	AT	Vienna
+at-vie-as1764.anchors.atlas.ripe.net	92.60.13.86	443	48.2103	16.3785	AT	Vienna
+at-vie-as1853.anchors.atlas.ripe.net	193.170.114.242	443	48.2699	16.4090	AT	Vienna
+at-vie-as207143-client.anchors.atlas.ripe.net	185.229.88.69	443	48.1780	16.3650	AT	Vienna
+at-vie-as208794.anchors.atlas.ripe.net	193.43.139.239	443	48.2696	16.4102	AT	Vienna
+at-vie-as215120.anchors.atlas.ripe.net	91.227.33.250	443	48.2694	16.4107	AT	Vienna
+at-vie-as29287-client.anchors.atlas.ripe.net	213.143.120.118	443	48.1527	16.2949	AT	Vienna
+at-vie-as30971.anchors.atlas.ripe.net	193.46.104.17	443	48.2690	16.4106	AT	Vienna
+at-vie-as3320.anchors.atlas.ripe.net	217.243.179.215	443	48.1931	16.3920	AT	Vienna
+at-vie-as35492.anchors.atlas.ripe.net	78.41.116.136	443	48.1780	16.3650	AT	Vienna
+at-vie-as44133-client.anchors.atlas.ripe.net	37.252.190.73	443	48.1798	16.3640	AT	Vienna
+at-vie-as47692.anchors.atlas.ripe.net	77.244.244.19	443	48.1783	16.3651	AT	Vienna
+at-vie-as48943.anchors.atlas.ripe.net	94.136.2.190	443	48.2135	16.3565	AT	Vienna
+at-vie-as51184.anchors.atlas.ripe.net	178.251.64.62	443	48.2081	16.3713	AT	Vienna
+at-wsl-as21013-client.anchors.atlas.ripe.net	195.190.26.29	443	48.1654	14.0366	AT	Wels
+at-wsl-as21013.anchors.atlas.ripe.net	85.31.23.134	443	48.1630	14.0388	AT	Wels, Austria
+au-bne-as4826.anchors.atlas.ripe.net	49.255.158.255	443	-27.4656	153.0278	AU	Brisbane
+au-cbr-as7575.anchors.atlas.ripe.net	192.43.239.84	443	-35.2816	149.1145	AU	Canberra
+au-cfs-as153836.anchors.atlas.ripe.net	163.227.185.15	443	-30.2950	153.1132	AU	Coffs Harbour
+au-ept-as4826.anchors.atlas.ripe.net	114.31.207.7	443	-31.9621	115.8763	AU	Perth
+au-mel-as1221.anchors.atlas.ripe.net	203.41.0.51	443	-37.9185	145.1331	AU	Melbourne
+au-mel-as38880.anchors.atlas.ripe.net	27.131.108.126	443	-37.8215	145.3146	AU	Melbourne
+au-mel-as4826.anchors.atlas.ripe.net	49.255.112.151	443	-37.8175	144.9568	AU	Melbourne
+au-mel-as63956.anchors.atlas.ripe.net	103.52.117.1	443	-37.8147	144.9659	AU	Melbourne
+au-per-as1221.anchors.atlas.ripe.net	203.41.0.250	443	-31.9510	115.8578	AU	Perth
+au-per-as18390.anchors.atlas.ripe.net	202.87.175.244	443	-31.9559	115.7977	AU	Perth
+au-syd-as1221.anchors.atlas.ripe.net	203.41.0.43	443	-33.8187	151.1914	AU	Sydney
+au-syd-as138466.anchors.atlas.ripe.net	103.126.52.180	443	-33.9182	151.1893	AU	Sydney
+au-syd-as140967.anchors.atlas.ripe.net	103.153.238.101	443	-33.9191	151.1897	AU	Sydney
+au-syd-as152590.anchors.atlas.ripe.net	157.20.113.125	443	-33.9208	151.1885	AU	Sydney, Australia
+au-syd-as153346.anchors.atlas.ripe.net	160.187.124.6	443	-33.9117	151.1928	AU	Sydney
+au-syd-as16276.anchors.atlas.ripe.net	139.99.219.16	443	-33.9214	151.1881	AU	Sydney
+au-syd-as18390.anchors.atlas.ripe.net	203.29.65.11	443	-33.9214	151.1882	AU	Sydney
+au-syd-as199524.anchors.atlas.ripe.net	146.185.214.58	443	-33.9182	151.1893	AU	Sydney
+au-syd-as199610.anchors.atlas.ripe.net	128.0.115.66	443	-33.9213	151.1881	AU	Sydney
+au-syd-as20473.anchors.atlas.ripe.net	45.76.126.106	443	-33.9118	151.1929	AU	Sydney
+au-syd-as3491.anchors.atlas.ripe.net	63.222.191.5	443	-33.9208	151.1884	AU	Sydney
+au-syd-as4826.anchors.atlas.ripe.net	114.31.201.91	443	-33.8688	151.2093	AU	Sydney
+au-syd-as63956.anchors.atlas.ripe.net	103.97.55.45	443	-33.8706	151.2005	AU	Sydney
+az-bak-as34170.anchors.atlas.ripe.net	212.47.157.17	443	40.4022	49.8083	AZ	Baku
+ba-sjj-as8670.anchors.atlas.ripe.net	195.130.61.208	443	43.8578	18.3978	BA	Sarajevo
+be-anr-as2611-client.anchors.atlas.ripe.net	143.129.80.132	443	51.1846	4.4212	BE	Antwerp
+be-bru-as204059.anchors.atlas.ripe.net	80.67.181.29	443	50.8229	4.3689	BE	Bruxelles
+be-dgb-as8368.anchors.atlas.ripe.net	85.158.212.193	443	50.8875	4.4556	BE	Diegem
+be-leu-as39923.anchors.atlas.ripe.net	185.111.204.121	443	50.8451	4.7244	BE	Leuven
+be-lln-as2611-client.anchors.atlas.ripe.net	130.104.228.159	443	50.6681	4.6118	BE	Louvain-la-Neuve
+be-zav-as212882.anchors.atlas.ripe.net	91.237.218.10	443	50.8710	4.4764	BE	Zaventem
+be-zav-as39923.anchors.atlas.ripe.net	109.68.162.233	443	50.8752	4.4996	BE	Zaventem
+bf-oua-as328010.anchors.atlas.ripe.net	196.49.19.41	443	12.2383	-1.5616	BF	Ouagadougou
+bg-pvn-as198127.anchors.atlas.ripe.net	193.150.67.230	443	43.3941	24.6221	BG	Pleven
+bg-sls-as198228.anchors.atlas.ripe.net	195.250.60.125	443	44.1177	27.2590	BG	Silistra
+bg-sof-as31287.anchors.atlas.ripe.net	85.187.20.236	443	42.6685	23.3954	BG	Sofia
+bg-sof-as42295.anchors.atlas.ripe.net	195.191.35.30	443	42.6823	23.3341	BG	Sofia
+bg-sof-as45839.anchors.atlas.ripe.net	101.99.94.87	443	42.6977	23.3219	BG	Sofia
+bg-sof-as51430.anchors.atlas.ripe.net	79.142.70.56	443	42.6729	23.3833	BG	Sofia
+bg-sof-as60447.anchors.atlas.ripe.net	185.97.73.201	443	42.6685	23.3954	BG	SOFIA
+bg-sof-as8866-2.anchors.atlas.ripe.net	213.91.165.187	443	42.6562	23.3702	BG	Sofia
+bg-sof-as8866.anchors.atlas.ripe.net	213.91.165.185	443	42.6933	23.3241	BG	Sofia
+bg-var-as213093.anchors.atlas.ripe.net	185.184.62.4	443	43.2149	27.9288	BG	Varna
+bh-amh-as51375.anchors.atlas.ripe.net	37.131.66.98	443	26.2382	50.5385	BH	Seef
+bh-amh-as51375.anchors.atlas.ripe.net	37.131.15.98	443	26.2250	50.5821	BH	Al Manamah
+bo-cbb-as27839.anchors.atlas.ripe.net	200.58.72.14	443	-17.3853	-66.1583	BO	Cochabamba
+br-bhz-as271354-client.anchors.atlas.ripe.net	150.164.1.222	443	-19.8689	-43.9647	BR	Belo Horizonte
+br-fec-as264479.anchors.atlas.ripe.net	138.117.32.11	443	-12.2398	-38.9739	BR	Feira de Santana
+br-for-as37468.anchors.atlas.ripe.net	170.238.235.214	443	-3.7353	-38.4623	BR	Fortaleza
+br-pgz-as53046.anchors.atlas.ripe.net	143.208.160.10	443	-25.0949	-50.1039	BR	Ponta Grossa
+br-poa-as19200.anchors.atlas.ripe.net	200.132.1.32	443	-30.0689	-51.1206	BR	Porto Alegre
+br-qoc-as14907.anchors.atlas.ripe.net	195.200.68.66	443	-23.4926	-46.7760	BR	Osasco
+br-sao-as199524.anchors.atlas.ripe.net	5.188.238.222	443	-23.4852	-46.8363	BR	São Paulo
+br-sao-as22548.anchors.atlas.ripe.net	200.160.6.19	443	-23.6451	-46.7306	BR	Sao Paulo
+br-sao-as36236.anchors.atlas.ripe.net	148.163.220.5	443	-23.4661	-46.8632	BR	Sao Paulo
+br-sao-as401612.anchors.atlas.ripe.net	23.179.216.22	443	-23.5795	-46.6404	BR	Sao Paulo
+br-sao-as47583.anchors.atlas.ripe.net	191.101.234.8	443	-23.4917	-46.7771	BR	São Paulo
+br-sao-as52863.anchors.atlas.ripe.net	177.124.129.226	443	-23.5030	-46.8272	BR	Sao Paulo
+br-sao-as57695.anchors.atlas.ripe.net	45.11.105.136	443	-23.5799	-46.6417	BR	Sao Paulo
+by-msq-as56740.anchors.atlas.ripe.net	31.130.200.18	443	53.8872	27.4580	BY	Minsk
+ca-bha-as16276.anchors.atlas.ripe.net	54.39.185.31	443	45.3095	-73.8944	CA	Beauharnois
+ca-lon-as1403.anchors.atlas.ripe.net	172.93.18.42	443	45.5226	-73.5204	CA	Longueuil
+ca-mtr-as40470.anchors.atlas.ripe.net	205.173.253.200	443	45.4976	-73.5710	CA	Montreal
+ca-mtr-as60900.anchors.atlas.ripe.net	170.39.49.54	443	45.4670	-73.5413	CA	Montreal
+ca-mtr-as852.anchors.atlas.ripe.net	206.162.189.131	443	45.5001	-73.5654	CA	Montreal
+ca-sak-as399580.anchors.atlas.ripe.net	209.209.88.60	443	52.1579	-106.6702	CA	Saskatoon
+ca-str-as401167.anchors.atlas.ripe.net	23.182.72.8	443	43.3152	-80.9508	CA	Stratford, Ontario
+ca-tor-as11358.anchors.atlas.ripe.net	23.186.184.9	443	43.6508	-79.3622	CA	Toronto
+ca-tor-as14061.anchors.atlas.ripe.net	165.227.45.164	443	43.6508	-79.3620	CA	Toronto
+ca-tor-as20473.anchors.atlas.ripe.net	149.248.50.86	443	43.6509	-79.3618	CA	Toronto
+ca-tor-as239.anchors.atlas.ripe.net	128.100.103.40	443	43.6610	-79.3997	CA	Toronto
+ca-tor-as53356.anchors.atlas.ripe.net	103.144.177.30	443	43.7696	-79.3309	CA	Toronto
+ca-tor-as62513.anchors.atlas.ripe.net	23.159.16.30	443	43.6532	-79.3832	CA	Toronto
+ca-van-as394256.anchors.atlas.ripe.net	192.30.89.87	443	49.2848	-123.1121	CA	Vancouver
+ca-van-as852.anchors.atlas.ripe.net	206.108.17.63	443	49.2810	-123.1178	CA	Vancouver
+ca-wtl-as4508.anchors.atlas.ripe.net	155.254.2.42	443	43.4802	-80.5511	CA	Waterloo
+ch-bsl-as15600.anchors.atlas.ripe.net	89.236.171.11	443	47.5125	7.6154	CH	Basel
+ch-bsl-as206484.anchors.atlas.ripe.net	213.173.161.11	443	47.5571	7.5889	CH	Basel
+ch-gtg-as20612.anchors.atlas.ripe.net	194.242.34.190	443	47.4327	8.5573	CH	Glattbrugg
+ch-gva-as29222.anchors.atlas.ripe.net	89.47.48.188	443	46.2044	6.1432	CH	Geneva
+ch-lau-as198385.anchors.atlas.ripe.net	5.1.99.172	443	46.5172	6.6403	CH	Lausanne
+ch-lau-as2613.anchors.atlas.ripe.net	193.135.150.58	443	46.5243	6.6029	CH	Lausanne
+ch-lcf-as205747.anchors.atlas.ripe.net	185.188.199.43	443	47.0822	6.8020	CH	La Chaux-de-Fonds
+ch-mut-as206291.anchors.atlas.ripe.net	185.188.44.100	443	47.5278	7.6560	CH	Muttenz
+ch-qnc-as559.anchors.atlas.ripe.net	192.42.42.166	443	46.9999	6.9494	CH	Neuchâtel
+ch-ric-as207143-client.anchors.atlas.ripe.net	194.56.191.153	443	47.2067	8.7086	CH	Richterswil
+ch-sbo-as202032.anchors.atlas.ripe.net	185.54.81.31	443	45.8535	8.9481	CH	Stabio
+ch-sgg-as13030-client.anchors.atlas.ripe.net	45.131.252.71	443	47.3585	9.4492	CH	Gais
+ch-sgg-as8758-client.anchors.atlas.ripe.net	185.104.85.110	443	47.3575	9.4478	CH	Gais
+ch-win-as13030.anchors.atlas.ripe.net	77.109.180.62	443	47.5009	8.7201	CH	Winterthur
+ch-win-as34927.anchors.atlas.ripe.net	193.148.250.29	443	47.4988	8.7237	CH	Winterthur
+ch-yvr-as6730-client.anchors.atlas.ripe.net	185.131.204.20	443	46.3447	6.9346	CH	Yvorne
+ch-zlm-as51907.anchors.atlas.ripe.net	193.134.29.16	443	47.1738	8.5104	CH	Zug
+ch-zrh-as15576.anchors.atlas.ripe.net	212.103.84.18	443	47.3834	8.4956	CH	Zürich
+ch-zrh-as198249.anchors.atlas.ripe.net	185.17.70.76	443	47.4495	8.5404	CH	Zurich, Switzerland
+ch-zrh-as214770.anchors.atlas.ripe.net	46.17.216.15	443	47.3769	8.5417	CH	Zürich
+ch-zrh-as25164.anchors.atlas.ripe.net	194.146.214.12	443	47.4597	8.5510	CH	Zurich
+ch-zrh-as39040.anchors.atlas.ripe.net	194.187.91.17	443	47.3834	8.4956	CH	Zürich
+ch-zrh-as559.anchors.atlas.ripe.net	130.59.80.2	443	47.3782	8.5461	CH	Zürich
+ch-zrh-as57777.anchors.atlas.ripe.net	185.173.128.71	443	47.3781	8.4968	CH	Zurich, Switzerland
+ch-zrh-as62035.anchors.atlas.ripe.net	185.193.244.26	443	47.4331	8.5574	CH	Zurich
+ch-zrh-as62371.anchors.atlas.ripe.net	185.70.41.236	443	47.3769	8.5417	CH	Zurich
+ch-zrh-as6730.anchors.atlas.ripe.net	194.230.35.117	443	47.4217	8.5557	CH	Zürich
+cl-ccp-as64112.anchors.atlas.ripe.net	170.247.95.242	443	-36.8158	-73.0484	CL	Concepcion
+cl-scl-as20015-client.anchors.atlas.ripe.net	201.219.153.38	443	-33.4354	-70.6492	CL	Santiago
+cl-scl-as27678.anchors.atlas.ripe.net	200.1.122.55	443	-33.4391	-70.6455	CL	Santiago de Chile
+cl-scl-as28120.anchors.atlas.ripe.net	200.114.94.251	443	-33.4262	-70.5984	CL	Santiago
+cl-scl-as36236.anchors.atlas.ripe.net	148.163.223.233	443	-33.3580	-70.6763	CL	Santiago
+cl-scl-as42473.anchors.atlas.ripe.net	37.252.251.26	443	-34.1602	-70.7593	CL	Santiago
+cl-scl-as64112.anchors.atlas.ripe.net	170.247.95.81	443	-33.4184	-70.5993	CL	Santiago de Chile
+cl-vap-as61506.anchors.atlas.ripe.net	138.204.230.242	443	-33.0420	-71.6234	CL	Valparaiso
+cm-dla-as328913.anchors.atlas.ripe.net	196.49.84.188	443	4.0511	9.7679	CM	Douala
+co-bog-as7195.anchors.atlas.ripe.net	200.25.27.111	443	4.7110	-74.0721	CO	Bogota
+co-ptx-as269907.anchors.atlas.ripe.net	200.26.232.6	443	2.3890	-75.8942	CO	LA PLATA
+co-sdq-as271927.anchors.atlas.ripe.net	181.224.222.14	443	6.2903	-73.4733	CO	Contratación, Santander, Colombia
+cr-scz-as263762.anchors.atlas.ripe.net	200.5.63.109	443	10.2610	-85.5844	CR	Santa Cruz
+cr-sjo-as263779.anchors.atlas.ripe.net	200.10.177.93	443	9.9281	-84.0907	CR	San Jose
+cw-wil-as272996.anchors.atlas.ripe.net	177.93.141.18	443	12.1777	-68.9553	CW	Willemstad
+cz-bnj-as43037.anchors.atlas.ripe.net	77.75.75.32	443	50.2703	14.8560	CZ	Benatky nad Jizerou
+cz-brq-as24971.anchors.atlas.ripe.net	80.79.16.242	443	49.1972	16.6177	CZ	Brno
+cz-brq-as2852-client.anchors.atlas.ripe.net	147.251.58.107	443	49.2099	16.5990	CZ	Brno
+cz-prg-as202297.anchors.atlas.ripe.net	109.248.43.37	443	50.0820	14.5334	CZ	Prague
+cz-prg-as206548.anchors.atlas.ripe.net	185.178.172.32	443	50.0803	14.5195	CZ	Prague
+cz-prg-as25192.anchors.atlas.ripe.net	217.31.202.22	443	50.0810	14.4511	CZ	Prague
+cz-prg-as25248.anchors.atlas.ripe.net	84.244.76.247	443	50.0808	14.3765	CZ	Prague
+cz-prg-as2852.anchors.atlas.ripe.net	78.128.211.119	443	50.1018	14.3908	CZ	Prague
+cz-prg-as28725.anchors.atlas.ripe.net	85.162.162.14	443	50.0495	14.3308	CZ	Prague
+cz-prg-as29134.anchors.atlas.ripe.net	62.109.128.111	443	50.0652	14.5274	CZ	Prague
+cz-prg-as39392.anchors.atlas.ripe.net	88.86.103.5	443	50.0602	14.4830	CZ	Prague
+cz-prg-as39790.anchors.atlas.ripe.net	81.91.95.116	443	50.0810	14.4518	CZ	Prague
+cz-prg-as43037.anchors.atlas.ripe.net	77.75.74.32	443	50.1171	14.5929	CZ	Prague
+cz-prg-as50338.anchors.atlas.ripe.net	5.39.202.17	443	50.1256	14.4858	CZ	Prague
+cz-prg-as6881.anchors.atlas.ripe.net	93.190.128.178	443	50.0595	14.4797	CZ	Prague
+cz-uhe-as208906.anchors.atlas.ripe.net	78.24.234.5	443	49.0786	17.4845	CZ	Uherské Hradiště
+de-57x-as200567.anchors.atlas.ripe.net	185.70.144.118	443	53.7367	10.0839	DE	Tangstedt
+de-aah-as34953.anchors.atlas.ripe.net	5.145.135.67	443	50.7832	6.1345	DE	Aachen
+de-bau-as47295.anchors.atlas.ripe.net	93.90.135.201	443	51.1940	14.3461	DE	Bautzen
+de-beh-as30766.anchors.atlas.ripe.net	217.113.177.234	443	49.6803	8.6177	DE	Bensheim
+de-ber-as211573.anchors.atlas.ripe.net	5.42.201.35	443	52.5200	13.4050	DE	Berlin
+de-ber-as215120.anchors.atlas.ripe.net	91.244.71.7	443	52.5136	13.6170	DE	Berlin
+de-ber-as29670.anchors.atlas.ripe.net	217.197.95.69	443	52.5385	13.2380	DE	Berlin
+de-ber-as3320-client.anchors.atlas.ripe.net	62.154.179.86	443	52.5458	13.4229	DE	Berlin
+de-ber-as5405.anchors.atlas.ripe.net	81.27.69.225	443	52.5375	13.2376	DE	Berlin
+de-ber-as62310.anchors.atlas.ripe.net	77.220.248.89	443	52.4530	13.4286	DE	Berlin
+de-ber-as6724.anchors.atlas.ripe.net	81.169.160.78	443	52.5234	13.3224	DE	Berlin
+de-bre-as30742.anchors.atlas.ripe.net	2.59.32.2	443	53.1086	8.8475	DE	Bremen
+de-cal-as39702.anchors.atlas.ripe.net	89.106.219.238	443	48.7140	8.7401	DE	Calw
+de-dar-as12897.anchors.atlas.ripe.net	213.157.13.157	443	49.8852	8.6514	DE	Darmstadt
+de-drs-as42699.anchors.atlas.ripe.net	77.220.233.1	443	51.0377	13.7348	DE	Dresden
+de-drs-as680-client.anchors.atlas.ripe.net	141.76.94.9	443	51.0255	13.7230	DE	Dresden,
+de-dtm-as39138-02.anchors.atlas.ripe.net	31.172.2.34	443	51.5189	7.3742	DE	Dortmund
+de-dtm-as8391.anchors.atlas.ripe.net	195.253.76.130	443	51.4907	7.4037	DE	Dortmund
+de-dus-as204035.anchors.atlas.ripe.net	194.125.250.102	443	51.2671	6.8174	DE	Dusseldorf
+de-dus-as20676.anchors.atlas.ripe.net	212.202.68.3	443	51.1882	6.8673	DE	Düsseldorf
+de-dus-as207252.anchors.atlas.ripe.net	37.114.40.5	443	51.2670	6.8174	DE	Duesseldorf
+de-dus-as209915.anchors.atlas.ripe.net	212.119.5.254	443	51.2196	6.8072	DE	Dusseldorf
+de-dus-as24961.anchors.atlas.ripe.net	37.157.253.244	443	51.2673	6.8175	DE	Dusseldorf
+de-dus-as48821.anchors.atlas.ripe.net	185.138.55.234	443	51.1883	6.8678	DE	Dusseldorf
+de-dus-as52112.anchors.atlas.ripe.net	91.207.13.233	443	51.2670	6.8174	DE	Düsseldorf, Germany
+de-dus-as58057.anchors.atlas.ripe.net	143.246.176.201	443	51.2673	6.8175	DE	Dusseldorf
+de-dus-as59645.anchors.atlas.ripe.net	195.191.197.68	443	51.2673	6.8175	DE	Düsseldorf
+de-erl-as680-client.anchors.atlas.ripe.net	192.44.83.3	443	49.5738	11.0277	DE	Erlangen
+de-esp-as15817.anchors.atlas.ripe.net	37.202.7.126	443	52.3847	8.6241	DE	Espelkamp
+de-ett-as202040.anchors.atlas.ripe.net	193.141.27.220	443	48.9526	8.3910	DE	Ettlingen
+de-fks-as204464.anchors.atlas.ripe.net	38.17.113.2	443	50.4793	12.3357	DE	Falkenstein
+de-fra-as12306.anchors.atlas.ripe.net	82.98.65.254	443	50.0961	8.6284	DE	Frankfurt am Main
+de-fra-as1299-client.anchors.atlas.ripe.net	80.239.216.219	443	50.1199	8.7351	DE	Frankfurt
+de-fra-as14061.anchors.atlas.ripe.net	46.101.130.201	443	50.1201	8.7356	DE	Frankfurt
+de-fra-as174-client.anchors.atlas.ripe.net	149.11.183.171	443	50.1199	8.7351	DE	Frankfurt
+de-fra-as200462.anchors.atlas.ripe.net	2.58.52.152	443	50.1109	8.6821	DE	Frankfurt
+de-fra-as20292.anchors.atlas.ripe.net	176.113.115.193	443	50.1191	8.7364	DE	Frankfurt
+de-fra-as203329.anchors.atlas.ripe.net	185.138.143.34	443	50.1281	8.6011	DE	Frankfurt am Main
+de-fra-as204464.anchors.atlas.ripe.net	62.144.62.254	443	50.1169	8.7257	DE	Frankfurt am Main
+de-fra-as20473.anchors.atlas.ripe.net	45.76.86.163	443	50.1201	8.7356	DE	Frankfurt
+de-fra-as205520.anchors.atlas.ripe.net	81.2.190.14	443	50.1201	8.7352	DE	Frankfurt
+de-fra-as20676.anchors.atlas.ripe.net	212.202.68.1	443	50.0993	8.6372	DE	Frankfurt
+de-fra-as208976.anchors.atlas.ripe.net	45.130.46.137	443	50.1267	8.5817	DE	Frankfurt
+de-fra-as210752.anchors.atlas.ripe.net	193.17.90.35	443	50.0970	8.6300	DE	Frankfurt am Main
+de-fra-as21336-client.anchors.atlas.ripe.net	80.243.198.243	443	50.1108	8.7118	DE	Frankfurt am Main
+de-fra-as213896.anchors.atlas.ripe.net	185.191.116.123	443	50.1391	8.7396	DE	Frankfurt am Main
+de-fra-as214138.anchors.atlas.ripe.net	31.56.45.235	443	50.0027	8.6564	DE	Frankfurt am Main
+de-fra-as214895.anchors.atlas.ripe.net	193.242.223.11	443	50.1282	8.6014	DE	Frankfurt
+de-fra-as24840-client.anchors.atlas.ripe.net	138.124.150.83	443	50.0988	8.6320	DE	Frankfurt
+de-fra-as29423.anchors.atlas.ripe.net	185.201.145.118	443	50.1281	8.6010	DE	Frankfurt
+de-fra-as3320-client.anchors.atlas.ripe.net	80.156.62.219	443	50.1204	8.7369	DE	Frankfurt am Main
+de-fra-as3320.anchors.atlas.ripe.net	217.243.20.18	443	50.1109	8.6821	DE	Frankfurt am Main
+de-fra-as34549.anchors.atlas.ripe.net	83.243.44.55	443	50.1398	8.7432	DE	Frankfurt am Main
+de-fra-as34854.anchors.atlas.ripe.net	2.56.11.26	443	50.1267	8.5817	DE	Frankfurt, Germany
+de-fra-as3491.anchors.atlas.ripe.net	207.226.224.236	443	50.1137	8.6954	DE	Frankfurt
+de-fra-as39063.anchors.atlas.ripe.net	194.145.125.9	443	50.1200	8.7359	DE	Frankfurt
+de-fra-as44656.anchors.atlas.ripe.net	89.58.96.203	443	50.0988	8.6320	DE	Frankfurt
+de-fra-as47536.anchors.atlas.ripe.net	185.93.174.72	443	50.1282	8.6014	DE	Frankfurt
+de-fra-as56381.anchors.atlas.ripe.net	141.98.136.85	443	50.1396	8.7433	DE	Frankfurt am Main
+de-fra-as58057.anchors.atlas.ripe.net	194.50.92.201	443	50.1396	8.7429	DE	Frankfurt
+de-fra-as60767.anchors.atlas.ripe.net	45.95.204.205	443	50.1224	8.7398	DE	Frankfurt
+de-fra-as62371.anchors.atlas.ripe.net	185.70.43.48	443	50.0956	8.7761	DE	Frankfurt
+de-fra-as63949-client.anchors.atlas.ripe.net	139.162.139.168	443	50.0969	8.6442	DE	Frankfurt
+de-fra-as8763.anchors.atlas.ripe.net	81.91.160.93	443	50.1189	8.7352	DE	Frankfurt am Main
+de-ful-as8319.anchors.atlas.ripe.net	195.158.60.23	443	50.5558	9.6808	DE	Fulda
+de-fwn-as553-client.anchors.atlas.ripe.net	141.28.230.229	443	48.0479	8.2095	DE	Furtwangen
+de-gbm-as56357.anchors.atlas.ripe.net	185.86.232.132	443	48.2625	11.6680	DE	Garching bei München
+de-goe-as39835.anchors.atlas.ripe.net	81.20.112.23	443	51.5452	9.9301	DE	Göttingen
+de-gud-as206549.anchors.atlas.ripe.net	185.181.224.13	443	48.0641	11.5566	DE	Grünwald
+de-ham-as12731.anchors.atlas.ripe.net	213.128.137.33	443	53.5497	10.0483	DE	Hamburg
+de-ham-as199938.anchors.atlas.ripe.net	185.41.106.81	443	53.5510	10.0387	DE	Hamburg
+de-ham-as35258.anchors.atlas.ripe.net	87.253.184.92	443	53.6119	10.0254	DE	Hamburg
+de-ham-as62336-client.anchors.atlas.ripe.net	212.122.157.251	443	53.5476	10.0041	DE	Hamburg, Germany
+de-ham-as8893.anchors.atlas.ripe.net	80.252.103.230	443	53.5497	10.0483	DE	Hamburg
+de-has-as44973.anchors.atlas.ripe.net	93.88.225.55	443	50.0295	10.5250	DE	Hassfurt
+de-hrd-as8879.anchors.atlas.ripe.net	212.62.68.29	443	52.1210	8.6474	DE	Herford
+de-kae-as34878.anchors.atlas.ripe.net	129.13.73.54	443	49.0122	8.4082	DE	Karlsruhe
+de-kel-as13101.anchors.atlas.ripe.net	213.158.113.5	443	54.3233	10.1228	DE	Kiel
+de-kln-as59790-client.anchors.atlas.ripe.net	185.35.235.249	443	52.9149	9.3078	DE	Kirchlinteln
+de-lbc-as29505.anchors.atlas.ripe.net	85.233.1.54	443	53.8689	10.6843	DE	Luebeck
+de-lej-as200297.anchors.atlas.ripe.net	194.5.240.16	443	51.3727	12.4728	DE	LEY
+de-lej-as35065.anchors.atlas.ripe.net	195.16.81.9	443	51.3955	12.3988	DE	Leipzig
+de-lml-as16276.anchors.atlas.ripe.net	51.89.117.81	443	50.3986	8.0796	DE	Limburg an der Lahn
+de-lwr-as9022-client.anchors.atlas.ripe.net	188.94.96.182	443	49.4864	8.4212	DE	Ludwigshafen am Rhein
+de-mag-as680.anchors.atlas.ripe.net	141.44.3.252	443	52.1402	11.6442	DE	Magdeburg
+de-mai-as2857.anchors.atlas.ripe.net	217.198.242.227	443	49.9921	8.2426	DE	Mainz
+de-mdt-as15945.anchors.atlas.ripe.net	213.206.174.172	443	49.4263	8.3592	DE	Mutterstadt
+de-mdt-as56368.anchors.atlas.ripe.net	91.198.196.228	443	49.4264	8.3594	DE	Mutterstadt
+de-mhg-as21473.anchors.atlas.ripe.net	93.190.252.148	443	49.5071	8.5266	DE	Mannheim
+de-muc-as15456.anchors.atlas.ripe.net	85.236.41.237	443	48.1955	11.5927	DE	Munich
+de-muc-as48328.anchors.atlas.ripe.net	94.199.91.189	443	48.1047	11.6002	DE	Munich
+de-muc-as5539.anchors.atlas.ripe.net	195.30.70.33	443	48.1400	11.5266	DE	Munich
+de-muc-as8767.anchors.atlas.ripe.net	62.245.181.100	443	48.1865	11.5874	DE	Munich
+de-mun-as12437.anchors.atlas.ripe.net	212.101.201.29	443	51.9556	7.6389	DE	Münster
+de-neu-as207790.anchors.atlas.ripe.net	89.57.49.94	443	54.0819	9.9893	DE	Neumuenster
+de-nib-as680.anchors.atlas.ripe.net	137.193.69.236	443	48.0792	11.6459	DE	Neubiberg
+de-nue-as15451.anchors.atlas.ripe.net	193.27.55.25	443	49.4521	11.0767	DE	Nürnberg
+de-nue-as197540-client.anchors.atlas.ripe.net	5.182.200.99	443	49.4493	11.0140	DE	Nürnberg
+de-nue-as197540.anchors.atlas.ripe.net	45.83.105.192	443	49.4521	11.0767	DE	Nürnberg
+de-off-as25220.anchors.atlas.ripe.net	85.197.82.113	80	50.1093	8.7423	DE	Offenbach
+de-red-as60316.anchors.atlas.ripe.net	185.33.216.12	443	51.1862	7.2270	DE	Remscheid
+de-rgm-as197540.anchors.atlas.ripe.net	185.244.192.10	443	49.4520	11.0770	DE	Nuremberg
+de-rgm-as24940-client.anchors.atlas.ripe.net	78.47.56.73	443	49.4494	11.0141	DE	Nuremberg
+de-rgm-as47526-client.anchors.atlas.ripe.net	78.138.61.179	443	49.3894	11.1771	DE	Nuremberg
+de-rhe-as42184.anchors.atlas.ripe.net	91.190.224.98	443	52.3107	7.4402	DE	Rheine
+de-scn-as680-client.anchors.atlas.ripe.net	139.19.117.65	443	49.2550	7.0410	DE	Saarbrücken
+de-sle-as204989.anchors.atlas.ripe.net	185.104.160.214	443	52.3514	7.4778	DE	Spelle
+de-srr-as204464.anchors.atlas.ripe.net	38.17.114.2	443	49.3616	6.7689	DE	Saarwellingen
+de-str-as12374.anchors.atlas.ripe.net	212.9.170.190	443	48.7076	9.1686	DE	Stuttgart
+de-str-as553.anchors.atlas.ripe.net	129.143.66.65	443	48.7457	9.1070	DE	Stuttgart
+de-uwg-as12931.anchors.atlas.ripe.net	213.182.2.254	443	47.7561	10.3167	DE	Kempten
+de-vel-as207252.anchors.atlas.ripe.net	37.221.95.29	443	51.3491	7.0679	DE	Velbert, Germany
+de-vel-as215685.anchors.atlas.ripe.net	5.175.239.126	443	51.3407	7.0440	DE	Velbert
+de-wob-as9136.anchors.atlas.ripe.net	62.176.249.60	443	52.4282	10.7921	DE	Wolfsburg
+dj-jib-as30990-2.anchors.atlas.ripe.net	41.189.253.131	443	11.5545	43.0001	DJ	Djibouti
+dj-jib-as30990.anchors.atlas.ripe.net	41.189.253.132	443	11.5545	43.0001	DJ	Djibouti
+dk-blp-as39839.anchors.atlas.ripe.net	193.163.102.206	443	55.7271	12.3775	DK	Copenhagen
+dk-cph-as196827.anchors.atlas.ripe.net	185.23.216.55	443	55.7068	12.5897	DK	Copenhagen
+dk-cph-as59795.anchors.atlas.ripe.net	213.184.86.101	443	55.7281	12.3775	DK	Copenhagen
+dk-hjb-as3292.anchors.atlas.ripe.net	217.28.166.213	443	56.1091	10.1627	DK	Højbjerg
+dk-kol-as39642.anchors.atlas.ripe.net	212.10.11.213	443	55.5124	9.5069	DK	Kolding
+dk-taa-as51468.anchors.atlas.ripe.net	46.30.209.20	443	55.6621	12.3002	DK	Tastrup
+do-bno-as266734.anchors.atlas.ripe.net	45.230.216.211	443	18.9421	-70.4105	DO	Bonao
+do-lav-as273867.anchors.atlas.ripe.net	45.68.42.34	443	19.3402	-70.6112	DO	La Vega
+do-ssu-as265721.anchors.atlas.ripe.net	45.65.244.254	443	19.7669	-70.5093	DO	Sosua
+do-sti-as265695.anchors.atlas.ripe.net	45.5.10.13	443	19.3402	-70.6112	DO	Santiago de los Caballeros
+ec-gye-as23246.anchors.atlas.ripe.net	66.231.64.27	443	-2.0763	-79.9226	EC	Guayaquil
+ec-nrj-as273034.anchors.atlas.ripe.net	64.81.174.102	443	-2.1691	-79.4632	EC	Naranjito
+ec-rba-as264744-client.anchors.atlas.ripe.net	168.194.149.18	443	-1.6554	-78.6933	EC	Riobamba
+ec-uio-as263238-client.anchors.atlas.ripe.net	45.173.229.103	443	-0.3052	-78.4561	EC	San Rafael
+ec-uio-as61468.anchors.atlas.ripe.net	143.255.248.149	443	-0.1136	-78.4735	EC	Quito
+ee-tll-as204671.anchors.atlas.ripe.net	95.47.236.146	443	59.4572	24.6932	EE	Tallinn
+ee-tll-as51349.anchors.atlas.ripe.net	195.43.87.140	443	59.4296	24.6842	EE	Tallinn
+ee-tll-as8240-client.anchors.atlas.ripe.net	195.80.113.181	443	59.4355	24.7250	EE	Tallinn
+ee-tll-as8728.anchors.atlas.ripe.net	212.7.3.236	443	59.4571	24.6930	EE	Tallinn
+es-abz-as56958.anchors.atlas.ripe.net	91.132.103.240	443	40.5351	-3.6478	ES	Alcobendas
+es-bcn-as13041.anchors.atlas.ripe.net	84.88.18.254	443	41.3872	2.1111	ES	Barcelona
+es-crd-as15699.anchors.atlas.ripe.net	94.24.115.154	443	41.4896	2.1233	ES	Cerdanyola del Vallès
+es-gro-as198731.anchors.atlas.ripe.net	5.1.32.104	443	42.1185	3.1293	ES	L'Escala
+es-mad-as15954.anchors.atlas.ripe.net	31.47.76.181	443	40.4905	-3.6910	ES	Madrid
+es-mad-as199524.anchors.atlas.ripe.net	92.38.171.55	443	40.5813	-3.5794	ES	Madrid
+es-mad-as213615.anchors.atlas.ripe.net	91.124.96.62	443	40.4400	-3.6237	ES	Madrid
+es-mad-as42612.anchors.atlas.ripe.net	82.98.141.7	443	40.4393	-3.6212	ES	Madrid
+es-mad-as48386-client.anchors.atlas.ripe.net	194.156.155.241	443	40.4394	-3.6210	ES	Madrid
+es-mad-as6750.anchors.atlas.ripe.net	194.145.140.28	443	40.4905	-3.6911	ES	Madrid
+es-mad-as8637.anchors.atlas.ripe.net	5.180.228.37	443	40.4395	-3.6214	ES	Madrid
+es-mjv-as39069.anchors.atlas.ripe.net	147.84.200.125	443	37.9922	-1.1307	ES	Murcia
+fi-hel-as203296.anchors.atlas.ripe.net	185.139.168.19	443	60.2064	24.8950	FI	Helsinki
+fi-hel-as57692.anchors.atlas.ripe.net	91.232.156.247	443	60.2201	24.8702	FI	Helsinki
+fi-hel-as60354.anchors.atlas.ripe.net	185.251.115.165	443	60.1629	24.9402	FI	Helsinki
+fi-hel-as6667.anchors.atlas.ripe.net	192.136.74.2	443	60.1967	24.9365	FI	Helsinki
+fi-kaj-as13170.anchors.atlas.ripe.net	213.145.209.201	443	64.2241	27.7315	FI	Kajaani
+fi-kaj-as1741.anchors.atlas.ripe.net	193.167.67.30	443	64.2311	27.7041	FI	Kajaani
+fi-khj-as201172.anchors.atlas.ripe.net	185.83.119.6	443	62.4236	22.1748	FI	Kauhajoki
+fi-kst-as199087.anchors.atlas.ripe.net	89.190.1.74	443	63.5494	23.6917	FI	Kaustinen
+fi-oul-as20904.anchors.atlas.ripe.net	93.174.194.183	443	65.0126	25.4683	FI	Oulu
+fi-sal-as39699.anchors.atlas.ripe.net	86.60.253.235	443	60.3797	23.1310	FI	Salo
+fi-tmp-as719.anchors.atlas.ripe.net	193.65.45.86	443	61.4941	23.7560	FI	Tampere
+fi-tuu-as24940-client.anchors.atlas.ripe.net	95.217.19.69	443	60.3417	25.0277	FI	Tuusula
+fi-ulv-as49282.anchors.atlas.ripe.net	95.175.97.22	443	61.4999	21.8915	FI	Ulvila
+fm-pni-as139759.anchors.atlas.ripe.net	119.252.112.108	443	6.8519	158.2147	FM	Kolonia
+fr-avs-as24776.anchors.atlas.ripe.net	217.25.179.62	443	48.9094	2.3675	FR	Aubervilliers
+fr-avs-as48813.anchors.atlas.ripe.net	193.19.209.1	443	48.9074	2.3702	FR	Aubervilliers
+fr-bes-as2200-client.anchors.atlas.ripe.net	193.50.97.164	443	48.3582	-4.5704	FR	Brest
+fr-bod-as198985.anchors.atlas.ripe.net	185.233.100.99	443	44.8630	-0.5553	FR	Bordeaux
+fr-bor-as50903.anchors.atlas.ripe.net	45.148.157.1	443	47.6440	6.8436	FR	Belfort
+fr-enc-as16347-client.anchors.atlas.ripe.net	91.234.194.103	443	48.7039	6.1409	FR	Nancy
+fr-evr-as2094.anchors.atlas.ripe.net	157.159.55.193	443	48.6252	2.4427	FR	Evry
+fr-ggh-as210165.anchors.atlas.ripe.net	193.104.118.233	443	50.5841	3.1365	FR	Sainghin-en-Mélantois
+fr-gnb-as1942-client.anchors.atlas.ripe.net	45.149.140.51	443	45.2069	5.6925	FR	Grenoble
+fr-grv-as16276.anchors.atlas.ripe.net	145.239.14.84	443	51.0173	2.1569	FR	Gravelines
+fr-ivs-as34019.anchors.atlas.ripe.net	193.17.192.164	443	48.8365	2.2354	FR	Boulogne-Billancourt
+fr-lio-as204869.anchors.atlas.ripe.net	185.236.2.138	443	45.7387	4.8898	FR	Lyon
+fr-lio-as56987.anchors.atlas.ripe.net	5.180.57.81	443	45.7225	4.8629	FR	Lyon
+fr-max-as16347.anchors.atlas.ripe.net	212.51.187.100	443	48.7040	6.1409	FR	Maxeville
+fr-mrs-as62000.anchors.atlas.ripe.net	45.155.168.68	443	43.3608	5.3382	FR	Marseille
+fr-nan-as62000.anchors.atlas.ripe.net	89.234.181.105	443	48.8880	2.2148	FR	Nanterre
+fr-nte-as212653.anchors.atlas.ripe.net	185.185.43.49	443	47.2778	-1.4693	FR	Nantes
+fr-par-as12322-client.anchors.atlas.ripe.net	82.66.27.208	443	48.8456	2.3089	FR	Paris, France
+fr-par-as12876.anchors.atlas.ripe.net	51.159.68.135	443	48.7947	2.4117	FR	Paris
+fr-par-as199524.anchors.atlas.ripe.net	5.188.93.37	443	48.8770	2.3635	FR	Paris
+fr-par-as200259.anchors.atlas.ripe.net	195.189.176.251	443	48.8618	2.3060	FR	Paris, France
+fr-par-as20473.anchors.atlas.ripe.net	199.247.13.129	443	48.9065	2.3711	FR	Paris
+fr-par-as20766.anchors.atlas.ripe.net	80.67.163.251	443	48.8559	2.3837	FR	Paris
+fr-par-as21320.anchors.atlas.ripe.net	83.97.95.20	443	48.8714	2.2897	FR	Paris
+fr-par-as25540.anchors.atlas.ripe.net	83.167.140.228	443	48.7266	2.0792	FR	Paris
+fr-par-as29152.anchors.atlas.ripe.net	195.80.157.38	443	48.9280	2.3520	FR	Paris
+fr-par-as44788.anchors.atlas.ripe.net	178.250.7.79	443	48.8567	2.3851	FR	Paris
+fr-par-as47583.anchors.atlas.ripe.net	2.24.47.138	443	48.9276	2.3967	FR	Paris
+fr-par-as5436.anchors.atlas.ripe.net	212.121.181.15	443	48.9013	2.4177	FR	Paris
+fr-par-as8399.anchors.atlas.ripe.net	217.74.107.122	443	48.9049	2.2593	FR	Paris
+fr-par-as8426.anchors.atlas.ripe.net	89.185.60.124	443	48.9280	2.3520	FR	Paris
+fr-rhe-as21409.anchors.atlas.ripe.net	80.93.87.194	443	49.2337	4.0345	FR	Reims
+fr-rns-as199297.anchors.atlas.ripe.net	45.88.180.62	443	48.1247	-1.6276	FR	Rennes, France
+fr-rns-as204092.anchors.atlas.ripe.net	80.67.190.218	443	48.1075	-1.6438	FR	Rennes
+fr-sxb-as61136.anchors.atlas.ripe.net	185.17.243.228	443	48.5689	7.7824	FR	Strasbourg
+fr-sxb-as8839.anchors.atlas.ripe.net	213.225.160.239	443	48.5686	7.7826	FR	Strasbourg
+fr-tls-as15826.anchors.atlas.ripe.net	80.247.237.225	443	43.6047	1.4442	FR	Toulouse
+fr-tls-as197422.anchors.atlas.ripe.net	185.119.168.5	443	43.6199	1.4213	FR	Toulouse
+fr-trx-as209097.anchors.atlas.ripe.net	5.182.144.161	443	45.9426	4.7332	FR	Trevoux
+fr-tuf-as48732.anchors.atlas.ripe.net	195.200.235.110	443	47.4360	0.6953	FR	Tours
+fr-vbn-as39180.anchors.atlas.ripe.net	81.18.177.166	443	45.7573	4.8996	FR	Villeurbanne
+fr-vty-as29075.anchors.atlas.ripe.net	85.118.58.213	443	48.7753	2.3800	FR	Vitry sur Seine
+fr-vzu-as209428.anchors.atlas.ripe.net	91.206.229.135	443	48.7866	2.2082	FR	Velizy-Vilacoublay
+fr-ysd-as203476-2.anchors.atlas.ripe.net	92.243.9.77	443	48.9269	2.3507	FR	Saint Denis
+fr-ysd-as203596.anchors.atlas.ripe.net	185.122.101.201	443	48.9280	2.3520	FR	Saint-Denis
+fr-ysd-as29169.anchors.atlas.ripe.net	217.70.176.109	443	48.9272	2.3507	FR	Saint-Denis
+fr-ysd-as34659.anchors.atlas.ripe.net	83.136.165.66	443	48.9280	2.3520	FR	Saint-Denis
+fr-ysd-as50858.anchors.atlas.ripe.net	178.22.128.65	443	48.9280	2.3520	FR	SAINT DENIS, FRANCE
+fr-ysd-as57119.anchors.atlas.ripe.net	149.62.153.190	443	48.9143	2.3621	FR	Saint-Denis
+gb-hlu-as202359.anchors.atlas.ripe.net	193.3.165.56	443	53.7924	-1.5404	GB	Leeds
+ge-tbs-as16010.anchors.atlas.ripe.net	213.157.192.2	443	41.7197	44.7149	GE	Tbilisi
+ge-tbs-as49628.anchors.atlas.ripe.net	188.227.192.122	443	41.7230	44.7907	GE	Tbilisi
+gh-acc-as30997.anchors.atlas.ripe.net	196.49.14.25	443	5.6037	-0.1870	GH	Accra
+gh-acc-as37271.anchors.atlas.ripe.net	197.157.75.29	443	5.5743	-0.1945	GH	Accra
+gr-ath-as15544.anchors.atlas.ripe.net	213.140.133.226	443	37.8719	23.8704	GR	Athens
+gr-ath-as199399.anchors.atlas.ripe.net	195.130.66.103	443	37.9734	23.7455	GR	Athens
+gr-ath-as200477.anchors.atlas.ripe.net	77.235.52.48	443	37.8986	23.8741	GR	Athínai
+gr-ath-as51392.anchors.atlas.ripe.net	185.157.208.248	443	38.0728	23.7745	GR	Athens
+gr-ath-as56457.anchors.atlas.ripe.net	176.119.210.244	443	38.0811	23.6978	GR	Athens
+gr-ath-as6799.anchors.atlas.ripe.net	83.235.62.164	443	37.9566	23.6508	GR	Athínai
+gr-lam-as211186.anchors.atlas.ripe.net	91.218.22.229	443	38.9018	22.4293	GR	Lamia
+gr-skg-as199081.anchors.atlas.ripe.net	5.172.196.86	443	40.6348	22.9411	GR	Thessaloniki
+gt-gua-as271885.anchors.atlas.ripe.net	45.68.6.108	443	14.6349	-90.5069	GT	Guatemala City
+gt-gua-as273149.anchors.atlas.ripe.net	45.68.49.82	443	14.6061	-90.5098	GT	Guatemala City
+gu-pit-as140627.anchors.atlas.ripe.net	103.151.64.31	443	13.4645	144.6935	US	Piti Guame
+gu-pit-as141682-client.anchors.atlas.ripe.net	103.161.244.86	443	13.4628	144.6912	US	Guam
+hk-hkg-as32167.anchors.atlas.ripe.net	103.152.226.255	443	22.3193	114.1694	HK	Hong Kong
+hk-hkg-as57695.anchors.atlas.ripe.net	45.11.104.146	443	22.3623	114.1192	CN	Hong Kong
+hk-kco-as138997.anchors.atlas.ripe.net	103.138.72.150	443	22.3676	114.1366	CN	Hong Kong
+hk-kco-as3491.anchors.atlas.ripe.net	63.222.185.27	443	22.3520	114.1237	CN	Hong Kong
+hn-sap-as64150.anchors.atlas.ripe.net	45.68.35.213	443	15.5039	-88.0139	HN	San Pedro Sula
+hr-zag-as139331.anchors.atlas.ripe.net	103.141.79.162	443	45.8131	15.9773	HR	Zagreb
+hr-zag-as2108.anchors.atlas.ripe.net	161.53.251.28	443	45.7924	15.9694	HR	Zagreb
+hu-bud-as12303.anchors.atlas.ripe.net	5.28.0.17	443	47.5180	19.0555	HU	Budapest
+id-bdo-as133802.anchors.atlas.ripe.net	103.41.247.70	443	-6.8664	107.5928	ID	Bandung
+id-bug-as45701.anchors.atlas.ripe.net	103.225.148.27	443	-8.6641	115.1673	ID	North Kuta
+id-gre-as149697.anchors.atlas.ripe.net	103.186.92.69	443	-7.0028	112.5642	ID	Gresik
+id-jkt-as133800.anchors.atlas.ripe.net	103.77.105.3	443	-6.2095	106.8208	ID	Jakarta
+id-jkt-as153112.anchors.atlas.ripe.net	160.30.224.19	443	-6.2387	106.8239	ID	Jakarta
+id-jkt-as45701.anchors.atlas.ripe.net	103.225.148.38	443	-6.2388	106.8241	ID	Jakarta
+id-jkt-as45725.anchors.atlas.ripe.net	180.211.88.22	443	-6.2535	106.8327	ID	Jakarta
+id-jkt-as4622.anchors.atlas.ripe.net	203.119.52.122	443	-6.2386	106.8241	ID	Jakarta
+id-jkt-as47583.anchors.atlas.ripe.net	187.124.139.26	443	-6.3043	107.0989	ID	Jakarta, Java
+id-jkt-as63515.anchors.atlas.ripe.net	116.193.188.122	443	-6.2357	106.8210	ID	Jakarta
+id-jkt-as64300.anchors.atlas.ripe.net	103.80.80.238	443	-6.2534	106.8327	ID	Jakarta Selatan
+id-jpu-as141067.anchors.atlas.ripe.net	103.155.191.171	443	-6.1826	106.8372	ID	Jakarta Pusat
+id-srg-as142360.anchors.atlas.ripe.net	103.170.25.13	443	-7.0219	110.4270	ID	Semarang
+ie-dub-as1213.anchors.atlas.ripe.net	193.1.33.11	443	53.3342	-6.3655	IE	Dublin
+ie-ork-as42953.anchors.atlas.ripe.net	185.6.39.132	443	51.9036	-8.5123	IE	Cork
+il-pet-as199524.anchors.atlas.ripe.net	146.185.219.73	443	32.0847	34.8585	IL	Petah Tikva
+im-dgs-as201898.anchors.atlas.ripe.net	185.60.88.254	443	54.1391	-4.4952	IM	Douglas
+in-blr-as14061.anchors.atlas.ripe.net	159.65.150.114	443	12.9716	77.5946	IN	Bangalore
+in-bom-as47583.anchors.atlas.ripe.net	201.18.202.75	443	19.1408	73.0090	IN	Mumbai (ex Bombay)
+in-gaw-as9829-client.anchors.atlas.ripe.net	117.250.113.140	443	26.1158	91.7086	IN	Guwahati
+in-maa-as45117.anchors.atlas.ripe.net	116.206.155.229	443	23.0466	72.5797	IN	Lal Darwaja
+in-mai-as136308.anchors.atlas.ripe.net	103.141.112.250	443	12.8855	74.8388	IN	Mangalore
+in-mai-as152533.anchors.atlas.ripe.net	160.20.123.10	443	13.0108	74.7943	IN	Surathkal
+in-nvm-as149251.anchors.atlas.ripe.net	103.179.107.33	443	19.1413	73.0088	IN	Mumbai
+in-sxr-as138800.anchors.atlas.ripe.net	103.136.36.102	443	34.1095	74.7449	IN	Srinagar
+iq-abl-as21277.anchors.atlas.ripe.net	130.193.166.22	443	36.2388	44.0082	IQ	Erbil
+ir-thr-as204203.anchors.atlas.ripe.net	185.229.133.6	443	35.7219	51.3347	IR	Tehran
+ir-thr-as39650.anchors.atlas.ripe.net	185.229.28.6	443	35.7219	51.3347	IR	Tehran
+ir-thr-as49556.anchors.atlas.ripe.net	185.249.9.102	443	35.6893	51.3896	IR	Tehran
+is-rey-as1850.anchors.atlas.ripe.net	185.93.159.17	443	64.1453	-21.9073	IS	Reykjavík
+it-are-as31034.anchors.atlas.ripe.net	31.14.143.132	443	43.4599	11.8380	IT	Arezzo
+it-bzo-as49088.anchors.atlas.ripe.net	185.144.72.8	443	46.4827	11.3312	IT	Bolzano
+it-mil-as16004.anchors.atlas.ripe.net	217.29.76.27	443	45.5114	9.2093	IT	Milano
+it-mil-as199524.anchors.atlas.ripe.net	92.223.93.208	443	45.4487	9.1474	IT	Milano
+it-mil-as20836.anchors.atlas.ripe.net	178.249.188.250	443	45.4753	9.1032	IT	Milan
+it-mil-as42473.anchors.atlas.ripe.net	188.172.218.22	443	45.5038	9.3535	IT	Milano
+it-mil-as51333.anchors.atlas.ripe.net	194.36.75.30	443	45.4775	9.1027	IT	Milano
+it-mil-as5602-client.anchors.atlas.ripe.net	109.168.125.243	443	45.4780	9.1018	IT	Milano
+it-mil-as8816.anchors.atlas.ripe.net	212.45.159.245	443	45.4408	9.2238	IT	Milano
+it-omo-as6517.anchors.atlas.ripe.net	5.231.80.60	443	45.8064	9.0852	IT	Como
+it-pcz-as201333.anchors.atlas.ripe.net	185.78.49.100	443	45.0500	9.7383	IT	Piacenza
+it-pd4-as60943.anchors.atlas.ripe.net	193.160.243.238	443	45.3829	11.9417	IT	Padua
+it-pda-as60943.anchors.atlas.ripe.net	193.160.243.242	443	45.3829	11.9417	IT	Padova
+it-psr-as21034.anchors.atlas.ripe.net	195.32.69.197	443	42.4439	14.1995	IT	Pescara
+it-rni-as34428.anchors.atlas.ripe.net	185.249.157.253	443	38.1657	13.2176	IT	Carini
+it-rom-as24796.anchors.atlas.ripe.net	193.201.40.211	443	41.8992	12.5126	IT	Rome
+it-rom-as35574.anchors.atlas.ripe.net	194.187.172.112	443	41.8749	12.4781	IT	Rome
+it-rzo-as35574.anchors.atlas.ripe.net	194.187.174.6	443	45.3807	9.1648	IT	Rozzano
+it-sa5-as39120.anchors.atlas.ripe.net	83.229.8.46	443	40.4428	15.0087	IT	Capaccio Paestum
+it-sdb-as59715.anchors.atlas.ripe.net	185.5.201.10	443	42.9434	13.8830	IT	San Benedetto del Tronto
+it-the-as59829.anchors.atlas.ripe.net	212.6.50.10	443	45.7070	11.4774	IT	Thiene
+it-trn-as12779.anchors.atlas.ripe.net	213.212.129.68	443	45.0907	7.6608	IT	Torino
+it-trn-as41364.anchors.atlas.ripe.net	194.116.77.35	443	45.0383	7.6517	IT	Torino
+it-trs-as204471.anchors.atlas.ripe.net	217.197.106.141	443	45.7088	13.7335	IT	Trieste
+jp-mik-as63771.anchors.atlas.ripe.net	103.96.67.60	443	35.5874	139.5916	JP	Kanagawa
+jp-osa-as45679.anchors.atlas.ripe.net	103.167.46.8	443	34.6939	135.4943	JP	Osaka, Japan
+jp-osa-as59105.anchors.atlas.ripe.net	103.48.31.139	443	34.6963	135.4943	JP	Osaka
+jp-tch-as63806.anchors.atlas.ripe.net	43.228.174.199	443	36.0710	140.1997	JP	Tsuchiura
+jp-tyo-as141682-client.anchors.atlas.ripe.net	103.161.244.73	443	35.6876	139.7658	JP	Tokyo
+jp-tyo-as142616.anchors.atlas.ripe.net	103.170.232.152	443	35.6222	139.7478	JP	Tokyo
+jp-tyo-as199524.anchors.atlas.ripe.net	92.38.178.149	443	35.6522	139.7908	JP	Tokyo
+jp-tyo-as20473.anchors.atlas.ripe.net	104.238.161.230	443	35.6209	139.7449	JP	Tokyo
+jp-tyo-as2497.anchors.atlas.ripe.net	202.214.97.16	443	35.7313	139.7194	JP	Tokyo
+jp-tyo-as3491.anchors.atlas.ripe.net	63.222.190.5	443	35.6675	139.7451	JP	Tokyo
+jp-tyo-as38649.anchors.atlas.ripe.net	192.50.27.66	443	35.6577	139.5437	JP	Chofu, Tokyo, Japan
+jp-tyo-as45679.anchors.atlas.ripe.net	103.167.46.71	443	35.6995	139.5031	JP	Koganei City, Tokyo
+jp-tyo-as49544.anchors.atlas.ripe.net	31.204.145.99	443	35.5668	139.7494	JP	Tokyo
+jp-tyo-as55569.anchors.atlas.ripe.net	182.161.74.241	443	35.6397	139.7924	JP	Tokyo
+jp-tyo-as63834.anchors.atlas.ripe.net	103.40.209.7	443	35.6567	139.8034	JP	Tokyo
+jp-uky-as2523.anchors.atlas.ripe.net	133.69.15.4	443	35.0283	135.7840	JP	Kyoto
+ke-mer-as207113.anchors.atlas.ripe.net	102.206.164.247	443	-0.3229	37.6546	KE	Chuka
+ke-nbo-as328977.anchors.atlas.ripe.net	102.217.156.154	443	-1.3107	36.8250	KE	Nairobi
+ke-nbo-as37271.anchors.atlas.ripe.net	197.157.75.67	443	-1.3299	36.8664	KE	Nairobi
+ke-nbo-as37578.anchors.atlas.ripe.net	196.6.220.42	443	-1.3281	36.8666	KE	Nairobi
+kg-fru-as207369.anchors.atlas.ripe.net	185.39.79.26	443	42.8761	74.6037	KG	Bishkek (ex Frunze)
+kg-fru-as61399.anchors.atlas.ripe.net	185.211.231.146	443	42.8754	74.6047	KG	Bishkek
+kh-pnh-as131207.anchors.atlas.ripe.net	203.217.168.50	443	11.5562	104.9217	KH	Phnom Penh, Cambodia
+kr-osn-as209710.anchors.atlas.ripe.net	185.238.241.133	443	37.1863	127.0449	KR	Osan-Si
+kr-sel-as199524.anchors.atlas.ripe.net	92.38.135.131	443	37.4821	126.8797	KR	Seoul
+kr-sel-as20473.anchors.atlas.ripe.net	141.164.39.1	443	37.5776	126.8886	KR	Seoul
+kr-sel-as3491.anchors.atlas.ripe.net	63.222.106.8	443	37.4999	127.0374	KR	Seoul
+kz-abe-as197556.anchors.atlas.ripe.net	188.246.242.2	443	50.2839	57.1670	KZ	Aktobe
+kz-abe-as48503.anchors.atlas.ripe.net	81.211.194.45	443	50.3115	57.1539	KZ	Aktobe
+kz-akt-as21299.anchors.atlas.ripe.net	37.9.26.254	443	50.2839	57.1670	KZ	Aktobe
+kz-ala-as197556.anchors.atlas.ripe.net	188.246.240.2	443	43.2380	76.8829	KZ	Almaty
+kz-ala-as21299.anchors.atlas.ripe.net	87.247.54.102	443	43.3203	76.9588	KZ	Almaty
+kz-ala-as29555.anchors.atlas.ripe.net	217.76.65.78	443	43.2082	76.8996	KZ	Almaty
+kz-ala-as39824.anchors.atlas.ripe.net	80.249.137.149	443	43.2510	76.9042	KZ	Almaty
+kz-ala-as48503.anchors.atlas.ripe.net	81.211.172.100	443	43.2082	76.8996	KZ	Almaty
+kz-ala-as9198.anchors.atlas.ripe.net	82.200.247.210	443	43.2460	76.9458	KZ	Almaty
+kz-ast-as197556.anchors.atlas.ripe.net	89.42.204.2	443	51.1655	71.4272	KZ	Astana
+kz-ast-as21299.anchors.atlas.ripe.net	86.107.143.254	443	50.3009	57.1614	KZ	Astana
+kz-ast-as48503.anchors.atlas.ripe.net	81.211.193.45	443	51.1674	71.4186	KZ	Nur-Sultan
+kz-ast-as9198.anchors.atlas.ripe.net	82.200.168.242	443	51.1678	71.4254	KZ	Astana
+kz-kgf-as197556.anchors.atlas.ripe.net	188.246.241.2	443	49.8047	73.1094	KZ	Kazakhstan, Karaganda
+kz-kgf-as21299.anchors.atlas.ripe.net	85.29.184.130	443	49.8013	73.1018	KZ	Karaganda
+kz-kgf-as48503.anchors.atlas.ripe.net	81.211.204.45	443	49.7933	73.0850	KZ	Karaganda
+kz-kzo-as48503.anchors.atlas.ripe.net	81.211.196.45	443	44.8422	65.5013	KZ	Kyzylorda
+kz-plx-as21282.anchors.atlas.ripe.net	80.241.3.66	443	50.4004	80.2567	KZ	Semey
+kz-plx-as48503.anchors.atlas.ripe.net	81.211.202.45	443	50.4112	80.2515	KZ	Semey
+kz-pwq-as48503.anchors.atlas.ripe.net	81.211.201.45	443	52.2820	76.9730	KZ	Pavlodar
+kz-shy-as197556.anchors.atlas.ripe.net	89.42.205.2	443	42.3205	69.5876	KZ	Shymkent
+kz-shy-as48503.anchors.atlas.ripe.net	81.211.195.45	443	42.3198	69.5977	KZ	Shymkent
+kz-tar-as48503.anchors.atlas.ripe.net	81.211.197.45	443	42.9002	71.3784	KZ	Taraz
+kz-ukk-as48503.anchors.atlas.ripe.net	81.211.203.45	443	49.9530	82.6315	KZ	Ust-Kamenogorsk
+kz-ura-as21299.anchors.atlas.ripe.net	145.249.228.158	443	51.2439	51.3850	KZ	Uralsk
+kz-ura-as48503.anchors.atlas.ripe.net	81.211.199.45	443	51.2168	51.3801	KZ	Uralsk
+lk-cmb-as151197.anchors.atlas.ripe.net	103.140.194.100	443	6.9416	79.8796	LK	Colombo
+lk-cmb-as38229.anchors.atlas.ripe.net	192.248.2.30	443	6.9346	79.8469	LK	Colombo
+lk-srj-as38229.anchors.atlas.ripe.net	192.248.121.250	443	6.8967	79.9572	LK	Malabe
+lt-sqq-as16125.anchors.atlas.ripe.net	46.166.168.3	443	55.9210	23.2941	LT	Siauliai
+lt-sqq-as25406.anchors.atlas.ripe.net	62.80.227.146	443	55.9210	23.2941	LT	Siauliai
+lt-vil-as15419.anchors.atlas.ripe.net	86.38.3.141	443	54.6883	25.2154	LT	Vilnius
+lt-vil-as15440.anchors.atlas.ripe.net	213.197.128.134	443	54.6372	25.3068	LT	Vilnius
+lu-bet-as200129-client.anchors.atlas.ripe.net	185.36.180.63	443	49.5042	6.1120	LU	Bettembourg
+lu-bet-as200129.anchors.atlas.ripe.net	185.36.180.55	443	49.5042	6.1120	LU	Bettembourg
+lu-bet-as49624.anchors.atlas.ripe.net	188.93.174.26	443	49.5048	6.1124	LU	Bettembourg
+lu-bet-as49703.anchors.atlas.ripe.net	89.116.135.200	443	49.5048	6.1128	LU	Bettembourg
+lu-ctn-as9008.anchors.atlas.ripe.net	85.93.215.82	443	49.5846	6.2257	LU	Contern
+lu-ett-as41273.anchors.atlas.ripe.net	83.171.216.35	443	49.8460	6.0998	LU	Ettelbruck
+lu-ezt-as2602.anchors.atlas.ripe.net	158.64.14.122	443	49.5042	5.9493	LU	Esch-sur-Alzette
+lu-lux-as25273.anchors.atlas.ripe.net	81.92.237.38	443	49.6376	6.1619	LU	Luxembourg
+lu-lux-as57965.anchors.atlas.ripe.net	45.146.194.67	443	49.7901	6.0882	LU	Luxembourg
+lv-rix-as202935.anchors.atlas.ripe.net	176.111.41.2	443	56.9494	24.1052	LV	Riga
+lv-rix-as24921.anchors.atlas.ripe.net	212.3.202.246	443	56.9693	24.1703	LV	Riga
+ly-tip-as328539.anchors.atlas.ripe.net	102.38.2.222	443	32.8412	13.1601	LY	Tripoli
+ly-tip-as329263-client.anchors.atlas.ripe.net	102.213.181.187	443	32.8700	13.1989	LY	Tripoli
+md-kiv-as60602.anchors.atlas.ripe.net	185.181.228.26	443	47.0154	28.8731	MD	Chisinau
+mg-tnr-as328411.anchors.atlas.ripe.net	197.158.77.104	443	-18.8874	47.4894	MG	Antananarivo
+mk-skp-as34547.anchors.atlas.ripe.net	146.255.64.30	443	42.0064	21.3833	MK	Skopje
+mn-uln-as45204.anchors.atlas.ripe.net	180.149.98.146	443	47.8864	106.9057	MN	Ulaanbaatar
+mu-ebn-as327821.anchors.atlas.ripe.net	196.49.9.52	443	-20.2419	57.4896	MU	Ebene, Mauritius
+mu-qbe-as328699.anchors.atlas.ripe.net	102.222.106.178	443	-20.2452	57.4918	MU	Quatre Bornes
+mv-mle-as7642.anchors.atlas.ripe.net	123.176.1.4	443	4.1755	73.5093	MV	Male'
+mx-mex-as42473.anchors.atlas.ripe.net	131.100.0.158	443	19.4002	-99.2743	MX	Mexico City
+mx-qro-as64112.anchors.atlas.ripe.net	45.71.11.105	443	20.5671	-100.2562	MX	Querétaro
+my-kul-as140443.anchors.atlas.ripe.net	38.47.189.189	443	3.1496	101.7063	MY	Kuala Lumpur
+my-kul-as3491.anchors.atlas.ripe.net	63.222.188.9	443	3.1390	101.6869	MY	Kuala Lumpur
+my-kul-as45839.anchors.atlas.ripe.net	124.217.226.30	443	3.1499	101.6945	MY	kuala lumpur
+my-zca-as140344.anchors.atlas.ripe.net	103.230.56.44	443	2.9213	101.6559	MY	Cyberjaya
+ng-abv-as328585.anchors.atlas.ripe.net	102.216.193.68	443	9.0850	7.4710	NG	Abuja, Nigeria
+ng-abv-as328825.anchors.atlas.ripe.net	102.220.96.98	443	9.0732	7.4648	NG	Abuja
+ng-kan-as328585.anchors.atlas.ripe.net	102.23.166.242	443	12.0454	8.5756	NG	Kano, Nigeria
+ng-lag-as37271.anchors.atlas.ripe.net	197.157.75.38	443	6.5237	3.3959	NG	Lagos
+ng-los-as36940.anchors.atlas.ripe.net	196.49.32.248	443	6.4505	3.5922	NG	Lagos
+nl-ams-as1200.anchors.atlas.ripe.net	91.200.16.69	443	52.3572	4.9509	NL	Amsterdam
+nl-ams-as12876-client.anchors.atlas.ripe.net	51.158.138.25	443	52.3925	4.6637	NL	Amsterdam
+nl-ams-as14061.anchors.atlas.ripe.net	188.166.44.91	443	52.3549	4.9592	NL	Amsterdam
+nl-ams-as14907.anchors.atlas.ripe.net	185.15.59.74	443	52.3925	4.6637	NL	Amsterdam
+nl-ams-as15693.anchors.atlas.ripe.net	46.183.250.14	443	52.3549	4.9592	NL	Amsterdam
+nl-ams-as199524.anchors.atlas.ripe.net	92.38.184.82	443	52.3365	4.9319	NL	Amsterdam
+nl-ams-as204539.anchors.atlas.ripe.net	208.68.181.179	443	52.3953	4.8635	NL	Amsterdam
+nl-ams-as20473.anchors.atlas.ripe.net	78.141.215.164	443	52.3909	4.6648	NL	Amsterdam
+nl-ams-as213615.anchors.atlas.ripe.net	91.124.1.62	443	52.3562	4.9508	NL	Amsterdam
+nl-ams-as215318.anchors.atlas.ripe.net	91.196.6.30	443	52.3953	4.8635	NL	Amsterdam
+nl-ams-as215605.anchors.atlas.ripe.net	103.204.195.13	443	52.3953	4.8635	NL	Amsterdam
+nl-ams-as216107.anchors.atlas.ripe.net	185.234.20.181	443	52.3355	4.8872	NL	Amsterdam, Netherlands
+nl-ams-as218836.anchors.atlas.ripe.net	157.173.71.3	443	52.3934	4.8494	NL	Amsterdam
+nl-ams-as24875.anchors.atlas.ripe.net	185.80.233.175	443	52.3559	4.9514	NL	Amsterdam
+nl-ams-as2686.anchors.atlas.ripe.net	195.33.32.127	443	52.3432	4.8313	NL	Amsterdam
+nl-ams-as26954.anchors.atlas.ripe.net	195.95.149.9	443	52.3953	4.8636	NL	Amsterdam
+nl-ams-as30058.anchors.atlas.ripe.net	50.7.231.189	443	52.2937	4.9456	NL	Amsterdam
+nl-ams-as31673.anchors.atlas.ripe.net	84.38.236.1	443	52.2934	4.9451	NL	Amsterdam
+nl-ams-as3257.anchors.atlas.ripe.net	194.122.76.246	443	52.2794	4.7562	NL	Amsterdam
+nl-ams-as3333-3.anchors.atlas.ripe.net	193.0.0.164	443	52.3702	4.8952	NL	Amsterdam
+nl-ams-as3333-4.anchors.atlas.ripe.net	193.0.0.165	443	52.3702	4.8952	NL	Amsterdam
+nl-ams-as41887.anchors.atlas.ripe.net	94.228.136.23	443	52.3445	4.8315	NL	Amsterdam
+nl-ams-as41960.anchors.atlas.ripe.net	212.57.57.215	443	52.3456	4.8298	NL	Amsterdam
+nl-ams-as44788.anchors.atlas.ripe.net	178.250.1.75	443	52.2758	4.7431	NL	Amsterdam
+nl-ams-as45009.anchors.atlas.ripe.net	45.150.40.189	443	52.3329	4.9195	NL	Amsterdam
+nl-ams-as59642.anchors.atlas.ripe.net	84.32.189.210	443	52.3555	4.9557	NL	Amsterdam
+nl-ams-as61029.anchors.atlas.ripe.net	37.72.101.21	443	52.2938	4.9457	NL	Amsterdam
+nl-ams-as8283.anchors.atlas.ripe.net	94.142.240.221	443	52.3329	4.9195	NL	Amsterdam
+nl-ape-as12414.anchors.atlas.ripe.net	87.195.25.82	443	52.2470	6.0016	NL	Apeldoorn
+nl-ape-as203993.anchors.atlas.ripe.net	185.54.92.70	443	52.2470	6.0016	NL	Apeldoorn
+nl-apn-as61349.anchors.atlas.ripe.net	185.29.203.234	443	52.1284	4.6309	NL	Alphen aan den Rijn
+nl-arn-as1140.anchors.atlas.ripe.net	94.198.159.9	443	51.9764	5.9682	NL	Arnhem
+nl-arn-as39636.anchors.atlas.ripe.net	195.246.236.1	443	51.9870	5.9340	NL	Arnhem
+nl-bad-as205689.anchors.atlas.ripe.net	185.203.56.195	443	52.2762	4.7433	NL	Badhoevedorp
+nl-bad-as2686.anchors.atlas.ripe.net	195.33.32.60	443	52.3440	4.8289	NL	Badhoevedorp
+nl-cpi-as43350.anchors.atlas.ripe.net	37.143.33.15	443	51.9104	4.5467	NL	Capelle aan den IJssel
+nl-dft-as41887.anchors.atlas.ripe.net	94.228.142.117	443	51.9877	4.3783	NL	Delft
+nl-doi-as215085.anchors.atlas.ripe.net	83.142.31.253	443	51.9542	6.3002	NL	Doetinchem
+nl-dro-as12414.anchors.atlas.ripe.net	87.195.79.82	443	52.5390	5.7022	NL	Dronten
+nl-dro-as51430.anchors.atlas.ripe.net	37.46.126.117	443	52.5439	5.7054	NL	Dronten
+nl-dro-as58057.anchors.atlas.ripe.net	143.246.178.201	443	52.5437	5.7052	NL	Dronten
+nl-ede-as12859.anchors.atlas.ripe.net	212.114.120.109	443	52.0274	5.6243	NL	Ede
+nl-ede-as200995.anchors.atlas.ripe.net	212.72.236.67	443	52.0274	5.6243	NL	Ede
+nl-ens-as202585.anchors.atlas.ripe.net	157.173.75.78	443	52.2163	6.8210	NL	Enschede
+nl-ens-as42093.anchors.atlas.ripe.net	178.251.24.49	443	52.2203	6.8643	NL	Enschede
+nl-grq-as213052.anchors.atlas.ripe.net	185.244.162.3	443	53.2461	6.5286	NL	Groningen
+nl-haa-as59795.anchors.atlas.ripe.net	213.184.84.88	443	52.3919	4.6652	NL	Haarlem
+nl-haa-as60781-client.anchors.atlas.ripe.net	185.51.192.48	443	52.3925	4.6637	NL	Haarlem
+nl-hag-as1103-client.anchors.atlas.ripe.net	195.169.128.156	443	52.1094	4.3274	NL	The Hague
+nl-hen-as38915.anchors.atlas.ripe.net	178.21.216.7	443	50.8942	5.9710	NL	Heerlen
+nl-hfd-as39521.anchors.atlas.ripe.net	45.88.5.252	443	52.2904	4.6867	NL	Hoofddorp
+nl-hng-as49627.anchors.atlas.ripe.net	185.68.162.141	443	52.2853	6.7664	NL	Hengelo
+nl-hrd-as34612.anchors.atlas.ripe.net	91.215.150.218	443	52.3619	5.6407	NL	Harderwijk
+nl-mep-as207994.anchors.atlas.ripe.net	5.253.37.44	443	52.7179	6.2004	NL	Meppel
+nl-mep-as216333.anchors.atlas.ripe.net	194.8.133.14	443	52.7179	6.2003	NL	Meppel
+nl-rje-as203860.anchors.atlas.ripe.net	158.94.174.9	443	51.5791	4.9293	NL	Rijen
+nl-rtm-as24586.anchors.atlas.ripe.net	46.22.180.61	443	51.9203	4.4735	NL	Rotterdam
+nl-rtm-as49544.anchors.atlas.ripe.net	213.163.75.175	443	51.9230	4.4311	NL	Rotterdam
+nl-srk-as44949.anchors.atlas.ripe.net	194.116.150.240	443	52.2801	4.7543	NL	Schiphol-Rijk
+nl-ste-as208725.anchors.atlas.ripe.net	45.87.76.6	443	51.5875	4.3051	NL	Steenbergen
+nl-utc-as200232.anchors.atlas.ripe.net	194.31.131.71	443	52.0941	5.0130	NL	Utrecht
+nl-vdm-as49784.anchors.atlas.ripe.net	46.244.63.73	443	53.1070	6.8828	NL	Veendam
+no-alf-as206557.anchors.atlas.ripe.net	213.161.175.132	443	69.9668	23.2754	NO	Alta
+no-bgo-as60163.anchors.atlas.ripe.net	185.54.28.231	443	60.3772	5.3388	NO	Bergen
+no-boo-as29695-client.anchors.atlas.ripe.net	81.166.54.213	443	67.2937	14.4326	NO	Bodø
+no-fde-as35132.anchors.atlas.ripe.net	62.50.171.162	443	61.4536	5.8497	NO	Førde
+no-ork-as206260.anchors.atlas.ripe.net	88.84.35.66	443	63.3048	9.8497	NO	Orkanger
+no-osl-as207788.anchors.atlas.ripe.net	195.43.159.22	443	59.9158	10.7415	NO	Oslo
+no-osl-as39029.anchors.atlas.ripe.net	87.238.48.84	443	59.9363	10.8327	NO	Oslo
+no-osl-as62371.anchors.atlas.ripe.net	79.135.106.48	443	59.7289	11.0395	NO	Oslo
+np-ktm-as153566.anchors.atlas.ripe.net	163.61.41.66	443	27.7109	85.3254	NP	Kathmandu
+np-ktm-as17501.anchors.atlas.ripe.net	139.5.70.209	443	27.6744	85.3123	NP	Jawalakhel
+nz-akl-as133075.anchors.atlas.ripe.net	103.242.68.78	443	-36.8493	174.7655	NZ	Auckland
+nz-akl-as133950.anchors.atlas.ripe.net	103.96.117.2	443	-36.8642	174.7646	NZ	Auckland
+nz-akl-as138398.anchors.atlas.ripe.net	103.121.34.150	443	-36.8493	174.7654	NZ	Auckland
+nz-akl-as38064.anchors.atlas.ripe.net	202.46.184.4	443	-36.8493	174.7655	NZ	Auckland
+nz-akl-as61138.anchors.atlas.ripe.net	185.121.168.251	443	-36.8641	174.7646	NZ	Auckland
+nz-akl-as64073.anchors.atlas.ripe.net	163.47.131.226	443	-36.8641	174.7646	NZ	Auckland
+nz-npl-as132254.anchors.atlas.ripe.net	202.61.114.211	443	-39.0565	174.0756	NZ	New Plymouth
+nz-wlg-as24324.anchors.atlas.ripe.net	124.157.73.186	443	-41.2924	174.7787	NZ	Wellington
+pa-pty-as272037.anchors.atlas.ripe.net	179.0.200.36	443	8.9836	-79.5217	PA	Ciudad de Panama
+pe-aqp-as263189.anchors.atlas.ripe.net	179.43.96.85	443	-16.4168	-71.5427	PE	Arequipa
+pe-lim-as7195.anchors.atlas.ripe.net	200.25.45.99	443	-12.0467	-77.0431	PE	Lima
+ph-ceb-as135132.anchors.atlas.ripe.net	27.111.84.21	443	10.3175	123.9073	PH	Cebu
+ph-dvo-as141013.anchors.atlas.ripe.net	103.125.244.43	443	7.0453	125.5333	PH	Davao
+ph-ges-as154267.anchors.atlas.ripe.net	157.119.69.59	443	6.4548	124.8698	PH	General Santos
+ph-mkc-as3491.anchors.atlas.ripe.net	63.222.187.5	443	14.5568	121.0212	PH	Makati City
+ph-mnl-as141013.anchors.atlas.ripe.net	116.89.245.43	443	14.2725	121.0656	PH	Manila
+ph-pis-as150000.anchors.atlas.ripe.net	154.82.159.85	443	6.1433	125.1929	PH	general santos city
+pk-lhe-as152605.anchors.atlas.ripe.net	157.20.147.16	443	31.5066	74.3380	PK	Lahore
+pk-lhe-as17557-client.anchors.atlas.ripe.net	203.135.63.50	443	31.4698	74.4111	PK	Lahore, Pakistan
+pk-lyp-as138910.anchors.atlas.ripe.net	103.167.255.54	443	31.4345	73.1253	PK	Faisalabad
+pl-bia-as41931.anchors.atlas.ripe.net	77.46.127.110	443	53.1295	23.0942	PL	Bialystok
+pl-gdn-as203662.anchors.atlas.ripe.net	151.245.112.32	443	54.3841	18.6389	PL	Gdańsk
+pl-ieg-as5617-client.anchors.atlas.ripe.net	46.170.232.205	443	51.9886	15.5662	PL	Zielona Góra
+pl-krk-as204841.anchors.atlas.ripe.net	45.12.252.66	443	50.0834	19.9013	PL	Kraków
+pl-ktw-as206186.anchors.atlas.ripe.net	188.241.28.37	443	50.2536	19.0030	PL	Katowice
+pl-ole-as24577.anchors.atlas.ripe.net	185.108.68.174	443	51.2134	17.3899	PL	Oleśnica
+pl-ozm-as16276.anchors.atlas.ripe.net	51.83.252.103	443	52.2078	20.8081	PL	Ozarów Mazowiecki
+pl-szz-as28785.anchors.atlas.ripe.net	213.222.217.85	443	53.4985	14.5927	PL	Szczecin
+pl-tor-as50599.anchors.atlas.ripe.net	91.236.55.69	443	52.9893	18.6661	PL	Torun
+pl-waw-as20555.anchors.atlas.ripe.net	213.135.49.134	443	52.2459	20.9403	PL	Warsaw
+pl-waw-as215467.anchors.atlas.ripe.net	88.218.206.192	443	52.1904	20.9221	PL	Warsaw
+pl-wro-as35179.anchors.atlas.ripe.net	212.127.78.138	443	51.1066	16.9836	PL	Wroclaw
+pl-wrs-as199524.anchors.atlas.ripe.net	5.188.108.64	443	52.2277	21.0042	PL	Warsaw
+pl-wrs-as8308.anchors.atlas.ripe.net	195.187.36.10	443	52.1313	21.0657	PL	Warsaw
+pt-lis-as212073.anchors.atlas.ripe.net	91.209.16.127	443	38.7475	-9.0980	PT	Lisbon
+pt-lis-as62416.anchors.atlas.ripe.net	185.32.189.249	443	38.7879	-9.1236	PT	Lisbon
+pt-sie-as214213.anchors.atlas.ripe.net	204.27.68.152	443	37.9572	-8.8609	PT	Sines
+pw-ror-as17893.anchors.atlas.ripe.net	202.124.238.42	443	7.3966	134.5690	PW	Koror
+ro-buh-as211281.anchors.atlas.ripe.net	107.149.201.100	443	44.4817	26.1207	RO	Bucharest
+ro-buh-as41494.anchors.atlas.ripe.net	185.86.67.69	443	44.4817	26.1206	RO	Bucharest
+ro-buh-as48112.anchors.atlas.ripe.net	185.173.16.151	443	44.4208	26.1025	RO	Bucharest
+ro-buh-as52023.anchors.atlas.ripe.net	37.143.170.18	443	44.4268	26.1025	RO	Bucharest
+ro-buh-as57050.anchors.atlas.ripe.net	212.81.56.254	443	44.4442	26.0872	RO	Bucharest
+ro-clj-as56951.anchors.atlas.ripe.net	85.120.32.157	443	46.7805	23.5985	RO	Cluj-Napoca
+ro-dts-as44024.anchors.atlas.ripe.net	185.225.207.9	443	44.6369	22.6597	RO	Drobeta-Turnu Severin
+ro-ias-as60149.anchors.atlas.ripe.net	86.107.73.26	443	47.1568	27.5891	RO	Iasi
+ro-tsr-as60149.anchors.atlas.ripe.net	93.113.126.132	443	45.7654	21.2314	RO	Timisoara
+rs-beg-as13004.anchors.atlas.ripe.net	193.105.163.172	443	44.7606	20.4929	RS	Belgrade
+rs-beg-as51859.anchors.atlas.ripe.net	87.237.203.50	443	44.8002	20.4649	RS	Belgrade
+rs-ini-as13303.anchors.atlas.ripe.net	160.99.1.254	443	43.3231	21.8932	RS	Nis
+ru-cta-as58067.anchors.atlas.ripe.net	176.114.16.104	443	52.0305	113.5029	RU	Chita
+ru-iar-as49558.anchors.atlas.ripe.net	91.213.39.29	443	57.6370	39.8764	RU	Yaroslavl
+ru-ivo-as29114.anchors.atlas.ripe.net	195.209.139.36	443	56.9911	40.9892	RU	Ivanovo
+ru-led-as43317.anchors.atlas.ripe.net	94.242.1.50	443	59.9097	30.4105	RU	Saint Petersburg
+ru-led-as44050.anchors.atlas.ripe.net	188.143.128.12	443	59.8761	30.4339	RU	Saint-Petersburg, Russian Federation
+ru-led-as49505.anchors.atlas.ripe.net	188.124.38.132	443	59.8872	30.3291	RU	Saint Petersburg
+ru-led-as57578.anchors.atlas.ripe.net	45.142.246.158	443	59.8872	30.3291	RU	St. Petersburg
+ru-mcx-as207423.anchors.atlas.ripe.net	94.231.212.79	443	42.9778	47.5147	RU	Makhachkala
+ru-mow-as201800.anchors.atlas.ripe.net	188.68.188.108	443	55.5739	37.5995	RU	Moscow
+ru-mow-as47764.anchors.atlas.ripe.net	95.163.252.10	443	55.7558	37.6173	RU	Moscow
+ru-mow-as49675.anchors.atlas.ripe.net	46.17.200.235	443	55.7320	37.6728	RU	Moscow
+ru-mow-as8985.anchors.atlas.ripe.net	193.232.226.58	443	55.8013	37.4770	RU	Moscow
+ru-ovb-as49673.anchors.atlas.ripe.net	94.247.111.19	443	55.0279	82.9406	RU	Novosibirsk
+sa-mak-as50999.anchors.atlas.ripe.net	109.171.136.4	443	22.3087	39.1074	SA	Makkah
+sa-ruh-as208520.anchors.atlas.ripe.net	45.94.14.204	443	24.7169	46.6433	SA	Riyadh
+sa-ruh-as47794.anchors.atlas.ripe.net	94.77.252.90	443	24.7535	46.6766	SA	Riyadh
+se-bod-as200675.anchors.atlas.ripe.net	185.71.177.181	443	65.8047	21.6821	SE	Boden
+se-gr5-as210422.anchors.atlas.ripe.net	194.68.41.27	443	59.6253	17.2546	SE	Grillby
+se-lpi-as1257-client.anchors.atlas.ripe.net	31.15.54.138	443	58.3937	15.5758	SE	Linköping
+se-lud-as60396.anchors.atlas.ripe.net	91.209.0.21	443	55.6928	13.2086	SE	Lund
+se-mma-as39351.anchors.atlas.ripe.net	193.138.218.50	443	55.5983	13.0378	SE	Malmö
+se-mma-as8473.anchors.atlas.ripe.net	192.42.97.214	443	55.6001	13.0030	SE	Malmö
+se-sto-as12552.anchors.atlas.ripe.net	83.145.23.2	443	59.4071	17.8353	SE	Stockholm
+se-sto-as197564.anchors.atlas.ripe.net	213.108.25.10	443	59.3036	18.0869	SE	Stockholm
+se-sto-as199150.anchors.atlas.ripe.net	193.180.242.86	443	59.3293	18.0686	SE	Stockholm
+se-sto-as20473.anchors.atlas.ripe.net	70.34.195.54	443	59.3909	17.8752	SE	Stockholm
+se-sto-as205966.anchors.atlas.ripe.net	167.150.200.46	443	59.3353	18.0992	SE	Stockholm
+se-sto-as215467.anchors.atlas.ripe.net	185.195.236.63	443	59.4093	17.9491	SE	Stockholm
+se-sto-as51430.anchors.atlas.ripe.net	31.3.155.41	443	59.2907	18.0172	SE	Stockholm
+se-sto-as8473.anchors.atlas.ripe.net	192.42.97.210	443	59.3160	18.0836	SE	Stockholm
+se-ume-as57630.anchors.atlas.ripe.net	194.179.134.13	443	63.8258	20.2630	SE	Umea
+sg-bkm-as149020.anchors.atlas.ripe.net	103.179.44.95	443	1.4317	103.5990	SG	Bukit Merah
+sg-sin-as132337.anchors.atlas.ripe.net	103.69.212.8	443	1.3521	103.8198	SG	Singapore
+sg-sin-as139225.anchors.atlas.ripe.net	103.140.3.227	443	1.3370	103.8933	SG	Singapore
+sg-sin-as140443.anchors.atlas.ripe.net	38.47.176.252	443	1.2953	103.7899	SG	Singapore
+sg-sin-as14061.anchors.atlas.ripe.net	128.199.105.50	443	1.3218	103.6953	SG	Singapore
+sg-sin-as141235.anchors.atlas.ripe.net	103.156.251.7	443	1.3521	103.8198	SG	Singapore
+sg-sin-as14907.anchors.atlas.ripe.net	103.102.166.74	443	1.2960	103.7908	SG	Singapore
+sg-sin-as16276.anchors.atlas.ripe.net	139.99.78.22	443	1.3240	103.8917	SG	Singapore
+sg-sin-as199610.anchors.atlas.ripe.net	128.0.113.132	443	1.2955	103.7898	SG	Singapore
+sg-sin-as20473.anchors.atlas.ripe.net	139.180.132.31	443	1.3218	103.6953	SG	Singapore
+sg-sin-as216444.anchors.atlas.ripe.net	5.199.167.27	443	1.3173	103.7021	SG	Singapore
+sg-sin-as23947.anchors.atlas.ripe.net	103.116.125.2	443	1.2953	103.7899	SG	Singapore
+sg-sin-as24482.anchors.atlas.ripe.net	203.175.175.206	443	1.3234	103.9207	SG	Singapore
+sg-sin-as3491.anchors.atlas.ripe.net	63.222.189.7	443	1.3521	103.8198	SG	Singapore
+sg-sin-as37989.anchors.atlas.ripe.net	203.123.48.20	443	1.3103	103.7520	SG	Singapore
+sg-sin-as38001.anchors.atlas.ripe.net	203.174.85.106	443	1.2953	103.7899	SG	Singapore
+sg-sin-as393448.anchors.atlas.ripe.net	66.235.110.28	443	1.2951	103.7900	SG	Singapore
+sg-sin-as41095.anchors.atlas.ripe.net	103.242.74.185	443	1.2955	103.7898	SG	Singapore
+sg-sin-as45494.anchors.atlas.ripe.net	202.6.102.41	443	1.2953	103.7899	SG	Singapore
+sg-sin-as55002.anchors.atlas.ripe.net	107.162.219.5	443	1.2953	103.7900	SG	Singapore
+sg-sin-as55569.anchors.atlas.ripe.net	182.161.73.41	443	1.4292	103.7984	SG	Singapore
+sg-sin-as63949-client.anchors.atlas.ripe.net	139.162.3.33	443	1.3240	103.8916	SG	Singapore
+si-lju-as198524.anchors.atlas.ripe.net	91.236.1.239	443	46.0574	14.5052	SI	Ljubljana, Slovenia
+si-lju-as2107.anchors.atlas.ripe.net	193.2.63.12	443	46.0500	14.4605	SI	LJubljana
+si-lju-as42207.anchors.atlas.ripe.net	185.206.184.74	443	46.0833	14.4859	SI	Ljubljana
+sk-bby-as49798-client.anchors.atlas.ripe.net	91.221.4.240	443	48.7535	19.1448	SK	Banská Bystrica
+sk-bts-as31117.anchors.atlas.ripe.net	87.244.214.102	443	48.1433	17.1238	SK	Bratislava, Slovakia
+sl-fna-as209049.anchors.atlas.ripe.net	195.110.184.7	443	8.4791	-13.2718	SL	Freetown
+so-mgq-as327764.anchors.atlas.ripe.net	154.73.25.24	443	2.0339	45.3112	SO	Mogadishu
+sv-sal-as12127.anchors.atlas.ripe.net	190.57.65.8	443	13.7013	-89.2244	SV	San Salvador
+sv-sal-as26617.anchors.atlas.ripe.net	131.100.140.163	443	13.6845	-89.2328	SV	San Salvador
+sv-smg-as264635.anchors.atlas.ripe.net	132.255.211.225	443	13.4830	-88.1774	SV	San Miguel
+th-bkk-as59238.anchors.atlas.ripe.net	103.253.132.25	443	13.7267	100.5146	TH	Bangkok
+th-bkk-as63528.anchors.atlas.ripe.net	203.159.70.195	443	13.6636	100.6517	TH	Bangkok
+tj-dyu-as204106.anchors.atlas.ripe.net	109.74.72.69	443	38.5656	68.8065	TJ	Dushanbe
+tj-dyu-as34557.anchors.atlas.ripe.net	85.9.128.213	443	38.5569	68.8152	TJ	Dushanbe
+tj-dyu-as47139.anchors.atlas.ripe.net	195.246.102.30	443	38.5701	68.7922	TJ	Dushanbe
+tj-dyu-as51346.anchors.atlas.ripe.net	91.218.160.29	443	38.5598	68.7870	TJ	Dushanbe
+tr-bni-as3188.anchors.atlas.ripe.net	5.2.80.82	443	38.4213	27.1859	TR	Izmir
+tr-btz-as48678.anchors.atlas.ripe.net	62.106.94.244	443	40.3012	29.0604	TR	Bursa
+tr-ist-as199524.anchors.atlas.ripe.net	5.188.168.94	443	40.9933	28.8273	TR	Istanbul
+tr-ist-as205961.anchors.atlas.ripe.net	185.200.20.6	443	41.0827	29.0122	TR	Istanbul
+tr-ist-as208972.anchors.atlas.ripe.net	45.12.55.69	443	40.9936	28.8258	TR	İstanbul
+tr-ist-as213301.anchors.atlas.ripe.net	185.78.84.3	443	40.9936	28.8259	TR	Istanbul
+tr-ist-as25145.anchors.atlas.ripe.net	185.115.208.130	443	40.9936	28.8271	TR	Yenibosna
+tr-ist-as42216.anchors.atlas.ripe.net	212.64.222.80	443	41.0374	28.9321	TR	Istanbul
+tr-ist-as48292.anchors.atlas.ripe.net	213.238.162.218	443	40.9755	29.0980	TR	Istanbul
+tr-izm-as43391.anchors.atlas.ripe.net	77.223.128.226	443	38.4246	27.2348	TR	Izmir
+tr-kfz-as202536.anchors.atlas.ripe.net	185.92.0.41	443	40.7658	29.7896	TR	Korfez
+tr-kya-as208972.anchors.atlas.ripe.net	149.34.193.159	443	37.8824	32.4721	TR	Konya
+tr-kya-as213274.anchors.atlas.ripe.net	193.162.43.232	443	37.8727	32.4924	TR	Konya
+tt-ptw-as264811.anchors.atlas.ripe.net	131.72.76.118	443	10.2388	-61.3734	TT	Princes Town
+tv-fun-as23917.anchors.atlas.ripe.net	202.2.120.41	443	-8.5211	179.1962	TV	Funafuti
+tw-tnn-as38254.anchors.atlas.ripe.net	103.167.250.30	443	23.1005	120.2815	TW	Tainan City
+tw-tpe-as131630.anchors.atlas.ripe.net	160.30.99.50	443	25.0742	121.5768	TW	Taipei
+tw-tpe-as131657.anchors.atlas.ripe.net	103.153.176.111	443	25.0330	121.5654	TW	Taipei
+tw-tpe-as134823.anchors.atlas.ripe.net	103.137.22.224	443	25.0742	121.5768	TW	Taipei
+tw-tpe-as1659-client.anchors.atlas.ripe.net	163.28.16.95	443	25.0161	121.5330	TW	Taipei
+tw-tpe-as18041.anchors.atlas.ripe.net	103.147.22.54	443	25.0734	121.5776	TW	Taipei
+tw-tpe-as204844.anchors.atlas.ripe.net	23.146.248.12	443	23.1005	120.2815	TW	Taipei
+tw-tpe-as3491.anchors.atlas.ripe.net	63.222.40.114	443	25.0735	121.5777	TW	Taipei
+tw-tpe-as9923.anchors.atlas.ripe.net	160.30.98.28	443	25.0742	121.5768	TW	Taipei
+tw-txg-as131630.anchors.atlas.ripe.net	151.158.224.15	443	24.1931	120.5464	TW	Taichung
+tw-txg-as63900.anchors.atlas.ripe.net	138.252.12.250	443	24.1622	120.6358	TW	Taichung City
+tz-ark-as327852.anchors.atlas.ripe.net	196.49.12.74	443	-3.3677	36.6963	TZ	Arusha
+tz-dar-as327844.anchors.atlas.ripe.net	196.49.5.99	443	-6.8165	39.2894	TZ	Dar es Salaam
+ua-dnk-as3326.anchors.atlas.ripe.net	77.88.216.1	443	48.4663	35.0592	UA	Dnepropetrovsk
+ua-dok-as12773.anchors.atlas.ripe.net	185.28.108.163	443	48.0019	37.8395	UA	Donetsk
+ua-iev-as13032.anchors.atlas.ripe.net	91.202.128.78	443	50.3831	30.4707	UA	Kyiv
+ua-iev-as3326.anchors.atlas.ripe.net	88.81.228.254	443	50.4511	30.4454	UA	Kyiv
+ua-iev-as6768.anchors.atlas.ripe.net	45.14.110.106	443	50.4359	30.5000	UA	Kyiv
+ua-iha-as210490.anchors.atlas.ripe.net	46.229.54.12	443	48.2940	23.0450	UA	Irshava
+ua-kiv-as62206.anchors.atlas.ripe.net	193.30.242.171	443	50.0020	36.3074	UA	Kharkiv
+ua-kre-as41009.anchors.atlas.ripe.net	195.189.60.149	443	49.0658	33.4100	UA	Kremenchuk
+ua-nlv-as41018.anchors.atlas.ripe.net	185.126.112.18	443	46.9750	31.9946	UA	Mykolayiv
+ua-ods-as42905.anchors.atlas.ripe.net	141.105.133.30	443	46.4765	30.7259	UA	Odessa
+ug-kla-as37386.anchors.atlas.ripe.net	196.49.15.189	443	0.3145	32.5843	UG	Kampala
+uk-blt-as25376.anchors.atlas.ripe.net	82.148.224.6	443	53.5790	-2.4393	GB	Bolton
+uk-csh-as201115.anchors.atlas.ripe.net	45.157.175.37	443	51.6988	-0.6097	GB	Chesham
+uk-cvt-as142594.anchors.atlas.ripe.net	103.170.154.254	443	52.3976	-1.5782	GB	Coventry
+uk-cvt-as212027.anchors.atlas.ripe.net	45.143.199.106	443	52.3971	-1.5794	GB	Coventry
+uk-did-as786.anchors.atlas.ripe.net	194.81.236.229	443	51.5204	-0.6245	GB	Didcot
+uk-gtm-as201971.anchors.atlas.ripe.net	185.57.191.228	443	52.9122	-0.6429	GB	Grantham
+uk-lba-as33920.anchors.atlas.ripe.net	141.170.22.14	443	53.7916	-1.5397	GB	Leeds
+uk-ldr-as39617.anchors.atlas.ripe.net	194.50.88.164	443	53.0530	-0.7857	GB	Balderton
+uk-lon-as14061.anchors.atlas.ripe.net	46.101.90.215	443	51.5225	-0.6290	GB	London
+uk-lon-as199188.anchors.atlas.ripe.net	185.97.160.7	443	51.5235	-0.6361	GB	London
+uk-lon-as199524.anchors.atlas.ripe.net	92.223.59.77	443	51.4997	-0.0148	GB	London
+uk-lon-as201126.anchors.atlas.ripe.net	153.92.43.250	443	51.2392	-0.1699	GB	London
+uk-lon-as20473.anchors.atlas.ripe.net	45.77.229.242	443	51.5204	-0.0738	GB	London
+uk-lon-as20596.anchors.atlas.ripe.net	185.113.24.114	443	51.5213	-0.0720	GB	London
+uk-lon-as207841.anchors.atlas.ripe.net	193.57.144.24	443	51.5211	-0.0720	GB	London
+uk-lon-as399727.anchors.atlas.ripe.net	172.98.51.131	443	51.5116	-0.0028	GB	London
+uk-lon-as5459.anchors.atlas.ripe.net	195.66.241.220	443	51.5116	-0.0009	GB	London
+uk-lon-as55002.anchors.atlas.ripe.net	107.162.220.5	443	51.5242	-0.6351	GB	London
+uk-lon-as5607.anchors.atlas.ripe.net	90.223.193.1	443	51.5116	-0.0009	GB	London
+uk-lon-as58007.anchors.atlas.ripe.net	194.8.28.29	443	51.5229	-0.0829	UK	London
+uk-mik-as45014.anchors.atlas.ripe.net	185.184.236.30	443	52.0418	-0.8202	GB	Milton Keynes
+uk-mnc-as215262.anchors.atlas.ripe.net	212.100.172.77	443	53.4644	-2.2476	GB	Manchester
+uk-mnc-as31655.anchors.atlas.ripe.net	164.39.242.17	443	53.4654	-2.3091	GB	Manchester
+uk-ncl-as214480.anchors.atlas.ripe.net	46.202.82.49	443	54.9610	-1.6322	GB	Newcastle Upon Tyne
+uk-ntg-as206062.anchors.atlas.ripe.net	185.194.168.88	443	52.9887	-1.1743	GB	Nottingham
+uk-oxf-as28792.anchors.atlas.ripe.net	80.82.241.134	443	51.7780	-1.2702	GB	Oxford
+uk-pet-as48070.anchors.atlas.ripe.net	94.126.239.59	443	52.5543	-0.3909	GB	Peterborough
+uk-rdn-as199610.anchors.atlas.ripe.net	5.62.127.14	443	51.4278	-0.9792	GB	Reading
+uk-reh-as201126.anchors.atlas.ripe.net	153.92.43.249	443	51.2392	-0.1699	GB	Redhill
+uk-slo-as5607.anchors.atlas.ripe.net	90.223.193.3	443	51.5105	-0.5950	GB	Slough
+uk-tef-as47272.anchors.atlas.ripe.net	199.47.240.23	443	52.6001	-2.1146	GB	Fallings Park
+uk-tst-as203758.anchors.atlas.ripe.net	23.26.247.12	443	52.4865	1.2198	UK	Tharston
+us-abn-as36236.anchors.atlas.ripe.net	192.73.253.2	443	39.0220	-77.4609	US	Ashburn
+us-abs-as62467.anchors.atlas.ripe.net	23.186.248.2	443	30.0660	-95.4558	US	Spring
+us-asc-as40581.anchors.atlas.ripe.net	208.90.108.84	443	36.0427	-94.1685	US	Fayetteville
+us-atl-as10490.anchors.atlas.ripe.net	152.55.153.117	443	33.7555	-84.3915	US	Atlanta
+us-atl-as20473.anchors.atlas.ripe.net	144.202.18.114	443	33.7777	-84.4209	US	Atlanta
+us-atl-as2637.anchors.atlas.ripe.net	38.110.42.251	443	33.7773	-84.3973	US	Atlanta
+us-atl-as3842.anchors.atlas.ripe.net	107.161.22.19	443	33.7558	-84.3911	US	Atlanta
+us-cfd-as19366.anchors.atlas.ripe.net	209.189.225.2	443	30.6741	-96.3736	US	Bryan, TX
+us-chi-as11878.anchors.atlas.ripe.net	208.77.16.28	443	42.0784	-87.9156	US	Chicago
+us-chi-as199524.anchors.atlas.ripe.net	92.38.176.25	443	41.8537	-87.6183	US	Chicago
+us-chi-as20473.anchors.atlas.ripe.net	66.42.119.57	443	41.9943	-87.9620	US	Chicago
+us-chi-as204770.anchors.atlas.ripe.net	84.32.130.43	443	41.8626	-87.6410	US	Chicago
+us-chi-as23352.anchors.atlas.ripe.net	50.31.137.188	443	41.9951	-87.9622	US	Chicago
+us-chi-as30058.anchors.atlas.ripe.net	50.7.0.210	443	41.8629	-87.6411	US	Chicago
+us-cxp-as32281.anchors.atlas.ripe.net	199.192.70.17	443	39.7577	-104.4294	US	Bennett
+us-dal-as14907.anchors.atlas.ripe.net	208.80.152.244	443	32.9918	-96.9300	US	Dallas
+us-dal-as198990.anchors.atlas.ripe.net	66.51.99.19	443	32.7837	-96.7947	US	Dallas
+us-dal-as30456.anchors.atlas.ripe.net	216.39.243.151	443	32.8005	-96.8194	US	Dallas
+us-dal-as396993.anchors.atlas.ripe.net	199.47.145.34	443	32.8382	-96.8789	US	Dallas
+us-dal-as60841.anchors.atlas.ripe.net	140.235.72.167	443	32.8379	-96.8784	US	Dallas
+us-dca-as11039.anchors.atlas.ripe.net	128.164.88.178	443	38.8976	-77.0459	US	Washington DC
+us-dcx-as5006.anchors.atlas.ripe.net	206.144.243.4	443	32.7866	-96.7941	US	Dallas
+us-det-as215129.anchors.atlas.ripe.net	23.135.52.20	443	42.4716	-83.2381	US	Detroit
+us-dur-as36236.anchors.atlas.ripe.net	104.225.3.74	443	35.9348	-78.8794	US	Durham
+us-fnc-as13925.anchors.atlas.ripe.net	23.131.160.206	443	37.4718	-121.9201	US	Fremont
+us-fnc-as17024.anchors.atlas.ripe.net	198.135.185.46	443	37.4718	-121.9193	US	Curtner
+us-fnc-as208590.anchors.atlas.ripe.net	79.110.170.42	443	37.4718	-121.9203	US	Fremont
+us-fnc-as35008.anchors.atlas.ripe.net	23.153.56.30	443	37.4716	-121.9191	US	Fremont
+us-fnc-as397270.anchors.atlas.ripe.net	208.86.34.5	443	37.4718	-121.9201	US	Fremont
+us-fnc-as398960.anchors.atlas.ripe.net	23.168.145.10	443	37.4718	-121.9201	US	Fremont
+us-fnc-as40916.anchors.atlas.ripe.net	163.123.153.200	443	37.4718	-121.9201	US	Fremont
+us-fnc-as53356-client.anchors.atlas.ripe.net	23.129.32.21	443	37.4718	-121.9201	US	Fremont
+us-fnc-as58057.anchors.atlas.ripe.net	143.246.179.201	443	37.4718	-121.9201	US	Fremont
+us-fnc-as63949-client.anchors.atlas.ripe.net	45.79.110.82	443	37.4718	-121.9201	US	Fremont
+us-fnc-as7247.anchors.atlas.ripe.net	204.87.183.13	443	37.4718	-121.9201	US	Fremont
+us-fwt-as396163.anchors.atlas.ripe.net	166.0.67.4	443	32.8328	-97.0408	US	Fort Worth
+us-grh-as54316.anchors.atlas.ripe.net	23.175.209.11	443	41.0237	-73.6282	US	Greenwich
+us-gv4-as30475-client.anchors.atlas.ripe.net	173.248.145.27	443	39.6181	-104.8915	US	Greenwood Village
+us-hop-as13781.anchors.atlas.ripe.net	66.255.252.225	443	36.8478	-87.4652	US	Hopkinsville
+us-hou-as16970.anchors.atlas.ripe.net	23.169.254.83	443	29.7599	-95.3618	US	Houston
+us-hou-as400226.anchors.atlas.ripe.net	23.128.248.9	443	30.0660	-95.4590	US	Houston
+us-hrv-as16409.anchors.atlas.ripe.net	204.9.92.179	443	38.9629	-77.3804	US	Herndon
+us-hup-as63056.anchors.atlas.ripe.net	192.5.203.212	443	40.4585	-87.6626	US	Hoopeston
+us-hvo-as152735.anchors.atlas.ripe.net	103.142.152.109	443	13.5005	144.8064	US	Harmon
+us-jbk-as16.anchors.atlas.ripe.net	128.3.53.110	443	37.8791	-122.2542	US	Berkeley
+us-jhy-as11488.anchors.atlas.ripe.net	192.1.110.32	443	42.3897	-71.1475	US	Cambridge
+us-kas-as399727.anchors.atlas.ripe.net	172.98.48.131	443	39.0155	-77.4817	US	Ashburn
+us-kck-as23428.anchors.atlas.ripe.net	23.147.72.15	443	39.1373	-94.5778	US	Kansas City
+us-kck-as393577.anchors.atlas.ripe.net	23.142.248.60	443	39.1373	-94.5778	US	Kansas City
+us-kck-as54148.anchors.atlas.ripe.net	216.238.41.68	443	39.1373	-94.5778	US	Kansas City
+us-ktd-as33362.anchors.atlas.ripe.net	69.89.207.87	443	48.5768	-96.5198	US	Karlstad
+us-kvd-as19751.anchors.atlas.ripe.net	209.132.160.20	443	39.5148	-86.7942	US	Cloverdale, Indiana, United States
+us-lax-as11878.anchors.atlas.ripe.net	198.54.129.8	443	34.0479	-118.2554	US	Los Angeles, CA
+us-lax-as1299-client.anchors.atlas.ripe.net	62.115.157.74	443	33.9263	-118.3941	US	Los Angeles
+us-lax-as199610.anchors.atlas.ripe.net	37.10.126.72	443	34.0478	-118.2557	US	Los Angeles
+us-lax-as20473.anchors.atlas.ripe.net	149.248.18.65	443	34.0581	-118.2354	US	Los Angeles
+us-lax-as21699.anchors.atlas.ripe.net	149.20.162.6	443	34.0476	-118.2576	US	Los Angeles
+us-lax-as22611.anchors.atlas.ripe.net	216.194.166.172	443	34.0473	-118.2569	US	Los Angeles
+us-lax-as23459.anchors.atlas.ripe.net	23.176.216.20	443	34.0486	-118.2575	US	Los Angeles
+us-lax-as2914-client.anchors.atlas.ripe.net	204.2.193.90	443	33.9263	-118.3941	US	Los Angeles
+us-lax-as30058.anchors.atlas.ripe.net	23.237.111.10	443	33.9261	-118.3941	US	Los Angeles
+us-lax-as3491.anchors.atlas.ripe.net	63.218.212.242	443	34.0479	-118.2557	US	Los Angeles
+us-lax-as49544.anchors.atlas.ripe.net	162.245.206.237	443	33.9263	-118.3941	US	Los Angeles
+us-lax-as6939.anchors.atlas.ripe.net	64.71.131.76	443	33.9263	-118.3941	US	Los Angeles
+us-mes-as401332.anchors.atlas.ripe.net	23.188.56.98	443	44.9720	-93.4368	US	Minneapolis
+us-mes-as5006.anchors.atlas.ripe.net	206.144.240.4	443	44.9714	-93.2546	US	Minneapolis
+us-mia-as199524.anchors.atlas.ripe.net	92.38.132.60	443	25.7759	-80.1931	US	Miami
+us-mia-as199610.anchors.atlas.ripe.net	109.230.214.3	443	25.7760	-80.1931	US	Miami
+us-mia-as20473.anchors.atlas.ripe.net	207.246.74.246	443	25.7975	-80.2301	US	Miami
+us-mia-as32270.anchors.atlas.ripe.net	74.117.24.255	443	25.7824	-80.1931	US	Miami
+us-mkc-as19969.anchors.atlas.ripe.net	108.59.192.190	443	39.0972	-94.5672	US	Kansas City
+us-mkc-as32097.anchors.atlas.ripe.net	69.30.249.206	443	39.1008	-94.5811	US	Kansas City
+us-mpe-as397700.anchors.atlas.ripe.net	23.188.24.194	443	41.2835	-72.6202	US	MADISON
+us-nky-as1003.anchors.atlas.ripe.net	23.143.82.14	443	39.1373	-94.5778	US	North Kansas City
+us-nky-as401332.anchors.atlas.ripe.net	103.17.154.66	443	39.1373	-94.5778	US	Kansas City
+us-nky-as57695.anchors.atlas.ripe.net	170.39.225.183	443	39.1374	-94.5786	US	North Kansas City
+us-nvs-as21699.anchors.atlas.ripe.net	64.187.218.3	443	36.2320	-115.1019	US	North Las Vegas
+us-nwh-as400848.anchors.atlas.ripe.net	140.235.236.25	443	43.3752	-72.1799	US	Newport, New Hampshire
+us-nyc-as14061.anchors.atlas.ripe.net	104.131.160.184	443	40.7128	-74.0060	US	New York City
+us-nyc-as199610.anchors.atlas.ripe.net	109.230.208.226	443	40.7177	-74.0083	US	New York City
+us-nyc-as3842.anchors.atlas.ripe.net	168.235.89.42	443	40.7432	-74.0077	US	New York
+us-nyc-as397143.anchors.atlas.ripe.net	23.157.160.140	443	40.7434	-74.0080	US	New York
+us-nyc-as40809.anchors.atlas.ripe.net	162.255.145.7	443	40.7773	-74.0696	US	New York
+us-pae-as13925.anchors.atlas.ripe.net	23.131.161.178	443	47.9716	-122.2123	US	Everett
+us-pao-as1280.anchors.atlas.ripe.net	192.158.252.10	443	37.4458	-122.1608	US	Palo Alto
+us-pao-as32.anchors.atlas.ripe.net	171.67.70.16	443	37.4300	-122.1734	US	Palo Alto
+us-phx-as36236.anchors.atlas.ripe.net	104.225.102.122	443	33.4162	-112.0081	US	Phoenix
+us-phx-as47583.anchors.atlas.ripe.net	185.28.22.90	443	33.4547	-111.9762	US	Phoenix
+us-phx-as53698.anchors.atlas.ripe.net	192.33.139.235	443	33.4160	-112.0094	US	Phoenix
+us-pil-as20473.anchors.atlas.ripe.net	207.246.88.250	443	40.5569	-74.4847	US	Piscataway
+us-pil-as59678.anchors.atlas.ripe.net	23.148.232.6	443	40.5569	-74.4847	US	Piscataway
+us-pit-as42198.anchors.atlas.ripe.net	193.30.34.57	443	40.4516	-80.0047	US	Pittsburgh
+us-pzu-as397376.anchors.atlas.ripe.net	23.176.224.18	443	46.9097	-117.0744	US	Palouse, WA
+us-qas-as14907.anchors.atlas.ripe.net	208.80.155.69	443	39.0155	-77.4594	US	Ashburn
+us-qas-as19750.anchors.atlas.ripe.net	74.119.117.157	443	38.9989	-77.4759	US	Ashburn
+us-qas-as23352.anchors.atlas.ripe.net	50.31.221.156	443	39.0043	-77.4843	US	Ashburn
+us-qas-as32425.anchors.atlas.ripe.net	208.73.138.12	443	37.6990	-77.4363	US	Ashland
+us-qas-as49544.anchors.atlas.ripe.net	104.153.86.175	443	39.0165	-77.4620	US	Ashburn
+us-qas-as55002.anchors.atlas.ripe.net	107.162.216.5	443	39.0164	-77.4590	US	Ashburn
+us-rcd-as53698-client.anchors.atlas.ripe.net	23.152.192.245	443	37.4881	-77.2442	US	Richmond
+us-rdd-as23483.anchors.atlas.ripe.net	66.244.16.33	443	40.5803	-122.4012	US	Redding
+us-rno-as14627.anchors.atlas.ripe.net	38.142.247.156	443	39.3809	-119.9278	US	Reno
+us-rtv-as3491.anchors.atlas.ripe.net	63.218.125.154	443	38.9506	-77.3646	US	Reston
+us-rtv-as57695.anchors.atlas.ripe.net	170.39.224.221	443	38.9506	-77.3644	US	Reston
+us-sac-as53698.anchors.atlas.ripe.net	23.174.128.243	443	38.6464	-121.4863	US	Sacramento
+us-san-as21623.anchors.atlas.ripe.net	66.181.25.11	443	32.9886	-117.0732	US	San Diego
+us-sea-as11878.anchors.atlas.ripe.net	198.54.131.8	443	47.6194	-122.3481	US	Seattle, WA
+us-sea-as20473.anchors.atlas.ripe.net	45.77.211.82	443	47.6143	-122.3389	US	Seattle
+us-sea-as3842.anchors.atlas.ripe.net	107.161.24.205	443	47.6143	-122.3389	US	Seattle
+us-sea-as395823.anchors.atlas.ripe.net	205.201.63.22	443	47.6143	-122.3389	US	Seattle
+us-sea-as46997.anchors.atlas.ripe.net	141.193.21.100	443	47.4932	-122.2938	US	Seattle
+us-sea-as55002.anchors.atlas.ripe.net	107.162.223.5	443	47.6218	-122.3630	US	Seattle
+us-sea-as57695.anchors.atlas.ripe.net	170.39.227.194	443	47.6137	-122.3382	US	Seattle
+us-sea-as7752.anchors.atlas.ripe.net	209.189.223.8	443	47.6143	-122.3389	US	Seattle
+us-sfj-as267.anchors.atlas.ripe.net	23.138.112.22	443	42.4716	-83.2381	US	Southfield
+us-sfj-as36444.anchors.atlas.ripe.net	208.86.250.253	443	42.4466	-83.2569	US	Detroit
+us-sis-as19528.anchors.atlas.ripe.net	68.64.60.178	443	39.0583	-76.9645	US	Silver Spring
+us-sjc-as11878.anchors.atlas.ripe.net	198.54.134.8	443	37.3789	-121.9562	US	San Jose, CA
+us-sjc-as14061.anchors.atlas.ripe.net	128.199.5.28	443	37.3541	-121.9552	US	San Jose
+us-sjc-as20473.anchors.atlas.ripe.net	149.28.210.233	443	37.3342	-121.8915	US	San Jose
+us-sjc-as2497.anchors.atlas.ripe.net	216.98.97.85	443	37.3362	-121.8906	US	San Jose
+us-sjc-as55002.anchors.atlas.ripe.net	107.162.217.5	443	37.2416	-121.7831	US	San Jose
+us-slc-as397032.anchors.atlas.ripe.net	136.0.251.253	443	40.5114	-111.8877	US	Salt Lake City, Utah
+us-tcl-as19684.anchors.atlas.ripe.net	162.254.225.155	443	33.1970	-87.5542	US	Tuscaloosa, Alabama
+us-tpa-as12110.anchors.atlas.ripe.net	199.47.174.227	443	27.9499	-82.4586	US	Tampa
+us-txt-as20473.anchors.atlas.ripe.net	207.148.2.169	443	32.7872	-96.7942	US	Dallas
+us-uyk-as199524.anchors.atlas.ripe.net	92.38.169.178	443	40.7778	-74.0759	US	Secaucus
+us-uyk-as57695.anchors.atlas.ripe.net	170.39.226.151	443	40.7854	-74.0753	US	Secaucus
+us-uyu-as397031.anchors.atlas.ripe.net	144.172.124.251	443	40.6069	-74.1748	US	Staten Island
+us-uyu-as401612.anchors.atlas.ripe.net	205.189.203.27	443	40.6070	-74.1749	US	Staten Island, New York City
+us-wqv-as20001-client.anchors.atlas.ripe.net	76.53.61.200	443	34.1558	-118.8188	US	Westlake village
+us-wvj-as16276.anchors.atlas.ripe.net	147.135.78.61	443	38.7465	-77.6738	US	Warrenton
+us-xqm-as10886.anchors.atlas.ripe.net	206.196.178.150	443	38.9200	-77.2116	US	McLean
+uy-mvd-as28000.anchors.atlas.ripe.net	200.7.84.24	443	-34.8986	-56.0641	UY	Montevideo
+uy-mvd-as6057.anchors.atlas.ripe.net	190.64.201.9	443	-34.7251	-55.9467	UY	Montevideo
+uz-kok-as202660-client.anchors.atlas.ripe.net	89.126.214.253	443	40.5408	70.9474	UZ	Kokand
+uz-tas-as8193.anchors.atlas.ripe.net	84.54.64.38	443	41.2995	69.2401	UZ	Tashkent
+ve-brm-as272951.anchors.atlas.ripe.net	45.195.94.26	443	10.0678	-69.3474	VE	Barquisimeto
+ve-cab-as273843.anchors.atlas.ripe.net	38.224.153.242	443	10.0832	-67.7813	VE	Carabobo
+ve-ccs-as273890.anchors.atlas.ripe.net	45.68.91.34	443	10.4930	-66.8072	VE	Caracas
+ve-mar-as269829.anchors.atlas.ripe.net	45.187.93.58	443	10.6410	-71.6074	VE	Maracaibo
+ve-myc-as269730.anchors.atlas.ripe.net	38.10.250.194	443	10.2442	-67.6066	VE	Maracay
+za-cpt-as213481.anchors.atlas.ripe.net	102.205.240.6	443	-34.0375	18.4779	ZA	Cape Town
+za-cpt-as328210.anchors.atlas.ripe.net	156.0.219.47	443	-33.9706	18.4643	ZA	Cape Town
+za-cpt-as328266.anchors.atlas.ripe.net	102.208.239.123	443	-33.9706	18.4643	ZA	Cape Town
+za-cpt-as328365.anchors.atlas.ripe.net	102.222.103.100	443	-34.0375	18.4779	ZA	Cape Town
+za-cpt-as329276.anchors.atlas.ripe.net	102.212.60.153	443	-33.9603	18.4722	ZA	Cape Town
+za-cpt-as37105.anchors.atlas.ripe.net	41.216.196.88	443	-33.9704	18.4642	ZA	Cape Town
+za-cpt-as37199.anchors.atlas.ripe.net	197.155.3.27	443	-33.9239	18.4141	ZA	Cape Town
+za-cpt-as37663.anchors.atlas.ripe.net	196.10.54.135	443	-33.9703	18.4647	ZA	Cape Town
+za-dur-as32437.anchors.atlas.ripe.net	41.223.244.153	443	-29.7295	31.0684	ZA	Durban
+za-dur-as37271.anchors.atlas.ripe.net	197.157.75.251	443	-29.7791	30.9933	ZA	Durban
+za-dur-as37668.anchors.atlas.ripe.net	196.10.55.135	443	-29.7771	30.9947	ZA	Durban
+za-jnb-as328964.anchors.atlas.ripe.net	102.217.253.202	443	-26.1369	28.1996	ZA	Johannesburg
+za-jnb-as3491.anchors.atlas.ripe.net	41.79.249.228	443	-26.1366	28.2021	ZA	Johannesburg
+za-jnb-as37271.anchors.atlas.ripe.net	197.157.72.234	443	-26.1086	28.2377	ZA	Johannesburg
+za-jnb-as37468.anchors.atlas.ripe.net	102.130.68.151	443	-26.1379	28.1975	ZA	Johannesburg
+za-jnb-as37474.anchors.atlas.ripe.net	196.10.53.7	443	-26.2065	28.0441	ZA	Johannesburg
+za-jnb-as42473.anchors.atlas.ripe.net	188.172.217.86	443	-26.1379	28.1976	ZA	Johannesburg
+za-jnb-as57695.anchors.atlas.ripe.net	102.130.49.144	443	-26.1380	28.1975	ZA	Johannesburg
+za-plz-as329234.anchors.atlas.ripe.net	196.49.100.135	443	-33.9386	25.5796	ZA	Gqeberha
+za-pry-as2018-client.anchors.atlas.ripe.net	155.232.195.198	443	-25.7477	28.2748	ZA	Pretoria
+za-pry-as37105.anchors.atlas.ripe.net	41.216.194.88	443	-25.9297	28.1394	ZA	Pretoria

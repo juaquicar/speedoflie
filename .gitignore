@@ -1,0 +1,6 @@
+/target
+/out
+node_modules/
+web/pkg/
+.claude/
+*.local.json

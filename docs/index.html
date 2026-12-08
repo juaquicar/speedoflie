@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>speedoflie · GeoIP can lie. Physics can't.</title>
+<meta name="description" content="Find where a server or VPN exit physically is, using nothing but ping times and the speed of light.">
+<meta property="og:title" content="speedoflie · GeoIP can lie. Physics can't.">
+<meta property="og:description" content="Locate any server or VPN exit with speed-of-light constraints. Open source, MIT.">
+<meta property="og:image" content="https://juaquicar.github.io/speedoflie/img/report-impossible.png">
+<style>
+:root{--bg:#0b1220;--panel:#111a2c;--line:#22304a;--ink:#e6eaf3;--mute:#8d9bb8;--gold:#ffcf40;--orange:#ff9d4d;--blue:#4db5ff;--red:#ff5c6c;--green:#5ad67d;--mono:ui-monospace,"JetBrains Mono","DejaVu Sans Mono",Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+html[data-lang=en] [lang=es],html[data-lang=es] [lang=en]{display:none}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:56px}
+nav b{font-family:var(--mono);color:var(--gold);letter-spacing:.04em}
+nav a{color:var(--mute);font-size:14.5px}nav a:hover{color:var(--ink);text-decoration:none}
+nav .sp{flex:1}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mute);font:600 12.5px var(--mono);padding:6px 10px;cursor:pointer}
+html[data-lang=en] .lang button[data-l=en],html[data-lang=es] .lang button[data-l=es]{background:var(--gold);color:#16130a}
+header{padding:84px 0 36px;text-align:center}
+.kick{font:600 13px var(--mono);letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,78px);line-height:1.03;margin:.25em 0 .3em;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--gold)}
+.lede{font-size:clamp(18px,2.3vw,22px);color:#c3cbdb;max-width:760px;margin:0 auto 30px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:650;font-size:15.5px;border:1px solid var(--line);color:var(--ink)}
+.btn.p{background:var(--gold);color:#16130a;border-color:var(--gold)}.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.shot{margin:44px auto 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.shot img,.shot video{display:block;width:100%;height:auto}
+section{padding:68px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(27px,3.6vw,38px);line-height:1.15;letter-spacing:-.015em;margin:0 0 .5em}
+h3{font-size:19px;margin:0 0 .35em}
+.num{font:600 13px var(--mono);color:var(--gold);letter-spacing:.14em;display:block;margin-bottom:10px}
+p{margin:0 0 1em}.mute{color:var(--mute)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{font-size:15.5px;color:#c3cbdb;margin:0}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption,.cap{font-size:14px;color:var(--mute);margin-top:10px;text-align:center}
+figure{margin:0}
+.formula{font:500 17px var(--mono);background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:16px 18px;margin:18px 0;color:#f3e7c0;overflow-x:auto;white-space:nowrap}
+pre{font:14px/1.55 var(--mono);background:#0d1526;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow-x:auto;color:#d7dce8;margin:0 0 14px}
+pre .c{color:#5b6680}pre .y{color:var(--gold)}pre .r{color:var(--red);font-weight:600}pre .g{color:var(--green)}
+code{font:.92em var(--mono);background:#16213a;padding:2px 6px;border-radius:5px}
+table{width:100%;border-collapse:collapse;font-size:15.5px;margin:10px 0 18px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font:600 12.5px var(--mono);color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+td b{color:var(--gold)}
+.v{display:inline-block;font:700 11.5px var(--mono);letter-spacing:.08em;padding:3px 8px;border-radius:5px}
+.v.i{background:var(--red);color:#fff}.v.c{background:#7a3b1e;color:#ffd9bd}.v.u{background:#5a4a12;color:#ffe9a6}.v.k{background:#15462a;color:#b9f3cb}
+ul.clean{list-style:none;padding:0;margin:0}ul.clean li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+ul.clean li:before{content:"";position:absolute;left:4px;top:21px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+ul.clean.no li:before{background:var(--red)}
+footer{padding:44px 0 70px;border-top:1px solid var(--line);color:var(--mute);font-size:14.5px}
+@media(max-width:860px){.two,.three{grid-template-columns:1fr}.two{gap:24px}nav a.h{display:none}header{padding-top:54px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>speedoflie</b>
+  <a class="h" href="#idea"><span lang="en">The idea</span><span lang="es">La idea</span></a>
+  <a class="h" href="#how"><span lang="en">How it works</span><span lang="es">Cómo funciona</span></a>
+  <a class="h" href="#accuracy"><span lang="en">Accuracy</span><span lang="es">Precisión</span></a>
+  <a class="h" href="#use"><span lang="en">Use it</span><span lang="es">Úsalo</span></a>
+  <span class="sp"></span>
+  <div class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></div>
+  <a href="https://github.com/juaquicar/speedoflie">GitHub ↗</a>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="kick"><span lang="en">Open source · MIT · Rust</span><span lang="es">Código abierto · MIT · Rust</span></div>
+  <h1><span lang="en">GeoIP can lie.<br><em>Physics can't.</em></span><span lang="es">GeoIP puede mentir.<br><em>La física no.</em></span></h1>
+  <p class="lede"><span lang="en"><b>speedoflie</b> finds where a server or VPN exit physically is, using nothing but ping times and the speed of light. One command. No API key. No GeoIP database.</span><span lang="es"><b>speedoflie</b> averigua dónde está físicamente un servidor o la salida de una VPN usando solo tiempos de ping y la velocidad de la luz. Un comando. Sin clave de API. Sin base de datos GeoIP.</span></p>
+  <div class="cta">
+    <a class="btn p" href="https://github.com/juaquicar/speedoflie"><span lang="en">Get it on GitHub</span><span lang="es">Verlo en GitHub</span></a>
+    <a class="btn" href="#how"><span lang="en">See how it works</span><span lang="es">Ver cómo funciona</span></a>
+  </div>
+  <!--VIDEO-->
+  <div class="shot"><img src="img/report-impossible.png" alt="speedoflie report: the claim of Lisbon is physically impossible"></div>
+  <p class="cap"><span lang="en">A real run. The database could say Lisbon; the first reply came back in 1.7 ms from a probe in Porto Alegre. For Lisbon to be true, the signal would need 34 times the speed of light.</span><span lang="es">Una ejecución real. La base de datos podría decir Lisboa; la primera respuesta llegó en 1,7 ms a una sonda de Porto Alegre. Para que Lisboa fuese verdad, la señal tendría que ir 34 veces más rápido que la luz.</span></p>
+</div></header>
+
+<section id="idea"><div class="wrap two">
+  <div>
+    <span class="num">01 · <span lang="en">THE PROBLEM</span><span lang="es">EL PROBLEMA</span></span>
+    <h2><span lang="en">The location of an IP address is a text field</span><span lang="es">La ubicación de una IP es un campo de texto</span></h2>
+    <p><span lang="en">A GeoIP database records where an address is <b>registered</b>, or where its owner <b>says</b> it is. Nobody checks.</span><span lang="es">Una base de datos GeoIP guarda dónde está <b>registrada</b> una dirección, o dónde <b>dice</b> su dueño que está. Nadie lo comprueba.</span></p>
+    <p><span lang="en">That is how a VPN can sell "servers in 90 countries" from a handful of data centres. It is also why fraud checks, geo-blocking and data-residency rules end up trusting something anyone can edit.</span><span lang="es">Así es como una VPN puede vender «servidores en 90 países» desde un puñado de centros de datos. Y por eso los controles antifraude, los bloqueos geográficos y las normas de residencia de datos acaban fiándose de algo que cualquiera puede editar.</span></p>
+  </div>
+  <div>
+    <span class="num">02 · <span lang="en">THE WAY OUT</span><span lang="es">LA SALIDA</span></span>
+    <h2><span lang="en">A reply cannot outrun light</span><span lang="es">Una respuesta no puede adelantar a la luz</span></h2>
+    <p><span lang="en">If a computer gets an answer in 2 ms, the machine that answered is within about 200 km of it. No database, contract or configuration can change that.</span><span lang="es">Si un ordenador recibe respuesta en 2 ms, la máquina que respondió está a menos de unos 200 km. Ninguna base de datos, contrato o configuración puede cambiarlo.</span></p>
+    <div class="formula">d ≤ (t / 2) × c / 1.4682 &nbsp;=&nbsp; t × 102 km/ms</div>
+    <p class="mute"><span lang="en"><code>t</code> is the round-trip time; <code>c / 1.4682</code> is the speed of light in optical fibre, 204 km per millisecond.</span><span lang="es"><code>t</code> es el tiempo de ida y vuelta; <code>c / 1,4682</code> es la velocidad de la luz en fibra óptica, 204 km por milisegundo.</span></p>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <span class="num">03 · <span lang="en">HOW IT WORKS</span><span lang="es">CÓMO FUNCIONA</span></span>
+  <h2><span lang="en">Three answers from the same pings</span><span lang="es">Tres respuestas con los mismos pings</span></h2>
+  <div class="three" style="margin:26px 0 40px">
+    <figure class="fig">
+      <svg viewBox="0 0 300 250">
+        <circle cx="105" cy="118" r="92" fill="#ffcf40" fill-opacity=".05" stroke="#ffcf40" stroke-opacity=".55"/>
+        <circle cx="205" cy="92" r="78" fill="#ffcf40" fill-opacity=".05" stroke="#ffcf40" stroke-opacity=".55"/>
+        <circle cx="170" cy="170" r="70" fill="#ffcf40" fill-opacity=".05" stroke="#ffcf40" stroke-opacity=".55"/>
+        <clipPath id="a"><circle cx="105" cy="118" r="92"/></clipPath><clipPath id="b"><circle cx="205" cy="92" r="78"/></clipPath>
+        <g clip-path="url(#a)"><g clip-path="url(#b)"><circle cx="170" cy="170" r="70" fill="#ffcf40" fill-opacity=".5" stroke="#ffcf40" stroke-width="2"/></g></g>
+        <circle cx="105" cy="118" r="4" fill="#4db5ff"/><circle cx="205" cy="92" r="4" fill="#4db5ff"/><circle cx="170" cy="170" r="4" fill="#4db5ff"/>
+      </svg>
+      <figcaption><b style="color:var(--gold)"><span lang="en">A proof</span><span lang="es">Una prueba</span></b><br><span lang="en">Every ping is a circle the target must be inside. Their intersection is the only place it can be.</span><span lang="es">Cada ping es un círculo dentro del cual tiene que estar el objetivo. Su intersección es el único sitio donde puede estar.</span></figcaption>
+    </figure>
+    <figure class="fig">
+      <svg viewBox="0 0 300 220">
+        <circle cx="150" cy="112" r="88" fill="#ffcf40" fill-opacity=".06" stroke="#ffcf40" stroke-opacity=".6"/>
+        <ellipse cx="160" cy="118" rx="52" ry="38" fill="#ff9d4d" fill-opacity=".22" stroke="#ff9d4d" stroke-opacity=".8"/>
+        <ellipse cx="166" cy="122" rx="22" ry="16" fill="#ff9d4d" fill-opacity=".5"/>
+        <circle cx="168" cy="123" r="5" fill="#fff"/>
+      </svg>
+      <figcaption><b style="color:var(--orange)"><span lang="en">An estimate</span><span lang="es">Una estimación</span></b><br><span lang="en">Inside the proof, a model fitted to 167,000 real paths says where the target most likely is: 50 % and 90 % regions.</span><span lang="es">Dentro de la prueba, un modelo ajustado a 167.000 rutas reales dice dónde está más probablemente: regiones del 50 % y del 90 %.</span></figcaption>
+    </figure>
+    <figure class="fig">
+      <svg viewBox="0 0 300 220">
+        <g fill="#ffcf40" fill-opacity=".08" stroke="#ffcf40" stroke-opacity=".8"><circle cx="62" cy="70" r="26"/><circle cx="150" cy="52" r="20"/><circle cx="236" cy="84" r="30"/><circle cx="96" cy="162" r="24"/><circle cx="200" cy="168" r="22"/></g>
+        <g stroke="#ff5c6c" stroke-opacity=".5" stroke-dasharray="4 4"><path d="M62 70L150 52L236 84L200 168L96 162Z M62 70L236 84 M62 70L200 168 M150 52L96 162 M150 52L200 168 M236 84L96 162" fill="none"/></g>
+        <g fill="#fff"><circle cx="62" cy="70" r="3.5"/><circle cx="150" cy="52" r="3.5"/><circle cx="236" cy="84" r="3.5"/><circle cx="96" cy="162" r="3.5"/><circle cx="200" cy="168" r="3.5"/></g>
+      </svg>
+      <figcaption><b style="color:#d7b0f5"><span lang="en">An anycast detector</span><span lang="es">Un detector de anycast</span></b><br><span lang="en">Circles that do not overlap cannot hold one machine. Five that all exclude each other prove at least five machines.</span><span lang="es">Círculos que no se tocan no pueden contener una sola máquina. Cinco que se excluyen entre sí demuestran al menos cinco máquinas.</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="two">
+    <div>
+      <h3><span lang="en">What is proven and what is likely are kept apart</span><span lang="es">Lo demostrado y lo probable van por separado</span></h3>
+      <p><span lang="en">The yellow line below is physics: nothing can be under it. The orange band is what Internet paths really do, measured on 167,689 pairs of machines whose position is public (RIPE Atlas). Routers, detours and queues make a path about twice as slow as light in a straight fibre.</span><span lang="es">La línea amarilla de abajo es física: nada puede quedar por debajo. La banda naranja es lo que hacen de verdad las rutas de Internet, medido en 167.689 pares de máquinas de posición pública (RIPE Atlas). Routers, rodeos y colas hacen que una ruta sea más o menos el doble de lenta que la luz en una fibra recta.</span></p>
+      <p><span lang="en">The tool uses the line to <b>rule places out</b> and the band to <b>rank what is left</b>. It never lets the statistics override the physics.</span><span lang="es">La herramienta usa la línea para <b>descartar sitios</b> y la banda para <b>ordenar lo que queda</b>. La estadística nunca pasa por encima de la física.</span></p>
+    </div>
+    <figure class="fig"><svg viewBox="0 0 760 420" role="img" aria-label="Round-trip time against distance">
+<style>.g{stroke:#22304a;stroke-width:1}.ax{fill:#8d9bb8;font:15px ui-monospace,monospace}.lb{font:600 17px Inter,system-ui,sans-serif}</style>
+<line x1="60" x2="734" y1="366.0" y2="366.0" class="g"/><text x="52" y="370.0" class="ax" text-anchor="end">0</text><line x1="60" x2="734" y1="299.1" y2="299.1" class="g"/><text x="52" y="303.1" class="ax" text-anchor="end">50</text><line x1="60" x2="734" y1="232.2" y2="232.2" class="g"/><text x="52" y="236.2" class="ax" text-anchor="end">100</text><line x1="60" x2="734" y1="165.2" y2="165.2" class="g"/><text x="52" y="169.2" class="ax" text-anchor="end">150</text><line x1="60" x2="734" y1="98.3" y2="98.3" class="g"/><text x="52" y="102.3" class="ax" text-anchor="end">200</text><line x1="60" x2="734" y1="31.4" y2="31.4" class="g"/><text x="52" y="35.4" class="ax" text-anchor="end">250</text><text x="60.0" y="388" class="ax" text-anchor="middle">0</text><text x="172.3" y="388" class="ax" text-anchor="middle">2,000</text><text x="284.7" y="388" class="ax" text-anchor="middle">4,000</text><text x="397.0" y="388" class="ax" text-anchor="middle">6,000</text><text x="509.3" y="388" class="ax" text-anchor="middle">8,000</text><text x="621.7" y="388" class="ax" text-anchor="middle">10,000</text><text x="734.0" y="388" class="ax" text-anchor="middle">12,000</text>
+<path d="M60.0,366.0 L734.0,208.7 L734.0,366 L60.0,366 Z" fill="#ff5c6c" opacity=".10"/>
+<path d="M61.1,358.6 L65.3,343.6 L69.5,332.7 L73.7,331.2 L77.9,328.7 L82.2,326.5 L86.4,324.2 L90.6,321.1 L94.8,318.2 L99.0,315.4 L103.2,312.7 L107.4,310.1 L111.6,307.5 L115.8,304.2 L120.0,300.9 L124.2,297.7 L128.4,294.5 L132.6,291.4 L136.8,288.4 L141.0,285.3 L145.2,282.3 L149.4,279.4 L153.6,276.5 L157.8,272.8 L162.1,268.6 L166.3,264.5 L170.5,260.4 L174.7,256.2 L178.9,252.1 L183.1,247.9 L187.3,243.8 L191.5,239.6 L195.7,235.5 L199.9,231.3 L204.1,227.1 L208.3,223.0 L212.5,218.8 L216.7,214.6 L220.9,210.4 L225.1,206.3 L229.3,202.1 L233.5,197.9 L237.8,193.7 L242.0,189.5 L246.2,185.3 L250.4,181.1 L254.6,176.9 L258.8,172.7 L263.0,168.5 L267.2,164.3 L271.4,160.1 L275.6,157.0 L279.8,154.1 L284.0,151.2 L288.2,148.4 L292.4,145.5 L296.6,142.7 L300.8,139.9 L305.0,137.1 L309.2,134.3 L313.5,131.5 L317.7,128.7 L321.9,125.9 L326.1,123.2 L330.3,120.4 L334.5,117.7 L338.7,115.0 L342.9,112.3 L347.1,109.6 L351.3,106.9 L355.5,104.2 L359.7,101.5 L363.9,98.9 L368.1,96.2 L372.3,93.6 L376.5,90.9 L380.7,88.3 L384.9,85.7 L389.2,83.0 L393.4,80.4 L397.6,77.8 L401.8,75.3 L406.0,72.7 L410.2,70.1 L414.4,67.5 L418.6,65.0 L422.8,62.4 L427.0,59.9 L431.2,57.3 L435.4,54.8 L439.6,52.3 L443.8,49.7 L448.0,47.2 L452.2,44.7 L456.4,42.2 L460.6,39.7 L464.8,37.2 L469.1,34.7 L473.3,32.3 L477.5,29.8 L481.7,27.3 L485.9,24.9 L490.1,22.7 L494.3,20.7 L498.5,18.6 L502.7,18.0 L506.9,18.0 L511.1,18.0 L515.3,18.0 L519.5,18.0 L523.7,18.0 L527.9,18.0 L532.1,18.0 L536.3,18.0 L540.5,18.0 L544.8,18.0 L549.0,18.0 L553.2,18.0 L557.4,18.0 L561.6,18.0 L565.8,18.0 L570.0,18.0 L574.2,18.0 L578.4,18.0 L582.6,18.0 L586.8,18.0 L591.0,18.0 L595.2,18.0 L599.4,18.0 L603.6,18.0 L607.8,18.0 L612.0,18.0 L616.2,18.0 L620.5,18.0 L624.7,18.0 L628.9,18.0 L633.1,18.0 L637.3,18.0 L641.5,18.0 L645.7,18.0 L649.9,18.0 L654.1,18.0 L658.3,18.0 L662.5,18.0 L666.7,18.0 L670.9,18.0 L675.1,18.0 L679.3,18.0 L683.5,18.0 L687.7,18.0 L691.9,18.0 L696.2,18.0 L700.4,18.0 L704.6,18.0 L708.8,18.0 L713.0,18.0 L717.2,18.0 L721.4,18.0 L725.6,18.0 L729.8,18.0 L734.0,18.0 L734.0,133.1 L729.8,134.4 L725.6,135.7 L721.4,136.9 L717.2,138.2 L713.0,139.5 L708.8,140.7 L704.6,142.0 L700.4,143.3 L696.2,144.5 L691.9,145.8 L687.7,147.1 L683.5,148.3 L679.3,149.6 L675.1,150.9 L670.9,152.2 L666.7,153.4 L662.5,154.7 L658.3,156.0 L654.1,157.3 L649.9,158.6 L645.7,159.8 L641.5,161.1 L637.3,162.4 L633.1,163.7 L628.9,165.0 L624.7,166.2 L620.5,167.5 L616.2,168.8 L612.0,170.1 L607.8,171.4 L603.6,172.7 L599.4,174.0 L595.2,175.3 L591.0,176.6 L586.8,177.8 L582.6,179.1 L578.4,180.4 L574.2,181.7 L570.0,183.0 L565.8,184.3 L561.6,185.6 L557.4,186.9 L553.2,188.2 L549.0,189.5 L544.8,190.8 L540.5,192.1 L536.3,193.4 L532.1,194.8 L527.9,196.1 L523.7,197.4 L519.5,198.7 L515.3,200.0 L511.1,201.3 L506.9,202.6 L502.7,203.9 L498.5,205.2 L494.3,206.6 L490.1,207.9 L485.9,209.2 L481.7,210.5 L477.5,211.9 L473.3,213.2 L469.1,214.6 L464.8,215.9 L460.6,217.2 L456.4,218.6 L452.2,219.9 L448.0,221.3 L443.8,222.6 L439.6,224.0 L435.4,225.3 L431.2,226.7 L427.0,228.0 L422.8,229.4 L418.6,230.7 L414.4,232.1 L410.2,233.5 L406.0,234.8 L401.8,236.2 L397.6,237.6 L393.4,238.9 L389.2,240.3 L384.9,241.7 L380.7,243.0 L376.5,244.4 L372.3,245.8 L368.1,247.2 L363.9,248.6 L359.7,249.9 L355.5,251.3 L351.3,252.7 L347.1,254.1 L342.9,255.5 L338.7,256.9 L334.5,258.3 L330.3,259.7 L326.1,261.1 L321.9,262.5 L317.7,263.9 L313.5,265.3 L309.2,266.7 L305.0,268.1 L300.8,269.6 L296.6,271.0 L292.4,272.4 L288.2,273.8 L284.0,275.3 L279.8,276.7 L275.6,278.1 L271.4,279.6 L267.2,281.3 L263.0,283.0 L258.8,284.6 L254.6,286.3 L250.4,288.0 L246.2,289.7 L242.0,291.4 L237.8,293.1 L233.5,294.8 L229.3,296.4 L225.1,298.1 L220.9,299.8 L216.7,301.5 L212.5,303.2 L208.3,304.9 L204.1,306.6 L199.9,308.3 L195.7,310.0 L191.5,311.7 L187.3,313.4 L183.1,315.1 L178.9,316.8 L174.7,318.5 L170.5,320.2 L166.3,321.9 L162.1,323.6 L157.8,325.3 L153.6,327.0 L149.4,328.5 L145.2,330.0 L141.0,331.5 L136.8,333.1 L132.6,334.6 L128.4,336.2 L124.2,337.8 L120.0,339.4 L115.8,341.0 L111.6,342.6 L107.4,344.4 L103.2,346.3 L99.0,348.2 L94.8,350.1 L90.6,352.0 L86.4,353.9 L82.2,355.5 L77.9,357.1 L73.7,358.8 L69.5,360.3 L65.3,362.6 L61.1,365.1 Z" fill="#ff9d4d" opacity=".22"/>
+<path d="M61.1,363.6 L65.3,358.0 L69.5,353.4 L73.7,351.6 L77.9,349.4 L82.2,347.3 L86.4,345.2 L90.6,342.7 L94.8,340.3 L99.0,337.9 L103.2,335.5 L107.4,333.2 L111.6,331.0 L115.8,328.8 L120.0,326.6 L124.2,324.5 L128.4,322.3 L132.6,320.2 L136.8,318.2 L141.0,316.1 L145.2,314.1 L149.4,312.1 L153.6,310.1 L157.8,307.7 L162.1,305.2 L166.3,302.7 L170.5,300.2 L174.7,297.7 L178.9,295.3 L183.1,292.8 L187.3,290.3 L191.5,287.8 L195.7,285.3 L199.9,282.8 L204.1,280.3 L208.3,277.8 L212.5,275.3 L216.7,272.8 L220.9,270.3 L225.1,267.8 L229.3,265.4 L233.5,262.9 L237.8,260.4 L242.0,257.9 L246.2,255.4 L250.4,252.9 L254.6,250.4 L258.8,247.9 L263.0,245.4 L267.2,243.0 L271.4,240.5 L275.6,238.5 L279.8,236.6 L284.0,234.7 L288.2,232.8 L292.4,230.9 L296.6,229.0 L300.8,227.1 L305.0,225.2 L309.2,223.4 L313.5,221.5 L317.7,219.6 L321.9,217.8 L326.1,215.9 L330.3,214.1 L334.5,212.3 L338.7,210.4 L342.9,208.6 L347.1,206.8 L351.3,205.0 L355.5,203.2 L359.7,201.3 L363.9,199.5 L368.1,197.7 L372.3,195.9 L376.5,194.2 L380.7,192.4 L384.9,190.6 L389.2,188.8 L393.4,187.0 L397.6,185.3 L401.8,183.5 L406.0,181.7 L410.2,180.0 L414.4,178.2 L418.6,176.4 L422.8,174.7 L427.0,172.9 L431.2,171.2 L435.4,169.5 L439.6,167.7 L443.8,166.0 L448.0,164.3 L452.2,162.5 L456.4,160.8 L460.6,159.1 L464.8,157.4 L469.1,155.7 L473.3,153.9 L477.5,152.2 L481.7,150.5 L485.9,148.8 L490.1,147.2 L494.3,145.6 L498.5,144.0 L502.7,142.4 L506.9,140.9 L511.1,139.3 L515.3,137.7 L519.5,136.1 L523.7,134.5 L527.9,133.0 L532.1,131.4 L536.3,129.8 L540.5,128.3 L544.8,126.7 L549.0,125.2 L553.2,123.6 L557.4,122.0 L561.6,120.5 L565.8,118.9 L570.0,117.4 L574.2,115.9 L578.4,114.3 L582.6,112.8 L586.8,111.2 L591.0,109.7 L595.2,108.2 L599.4,106.6 L603.6,105.1 L607.8,103.6 L612.0,102.0 L616.2,100.5 L620.5,99.0 L624.7,97.5 L628.9,96.0 L633.1,94.4 L637.3,92.9 L641.5,91.4 L645.7,89.9 L649.9,88.4 L654.1,86.9 L658.3,85.4 L662.5,83.9 L666.7,82.4 L670.9,80.9 L675.1,79.4 L679.3,77.9 L683.5,76.4 L687.7,74.9 L691.9,73.4 L696.2,71.9 L700.4,70.4 L704.6,68.9 L708.8,67.4 L713.0,66.0 L717.2,64.5 L721.4,63.0 L725.6,61.5 L729.8,60.0 L734.0,58.6" fill="none" stroke="#ff9d4d" stroke-width="2.4"/>
+<path d="M60.0,366.0 L734.0,208.7" fill="none" stroke="#ffcf40" stroke-width="2.4"/>
+<path d="M60.0,366.0 L734.0,258.8" fill="none" stroke="#8d9bb8" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="453" y="337" class="lb" fill="#ff8a96"><tspan lang="en">forbidden: faster than light</tspan><tspan lang="es">prohibido: más rápido que la luz</tspan></text>
+<text x="375" y="281" class="lb" fill="#ffcf40" transform="rotate(-11.1 375 281)"><tspan lang="en">light in fibre: the proof</tspan><tspan lang="es">luz en fibra: la prueba</tspan></text>
+<text x="80" y="55" class="lb" fill="#ffb877"><tspan lang="en">real paths: median and 80 % band</tspan><tspan lang="es">rutas reales: mediana y banda del 80 %</tspan></text>
+<text x="397" y="414" class="ax" text-anchor="middle"><tspan lang="en">distance between the two ends, km</tspan><tspan lang="es">distancia entre los dos extremos, km</tspan></text>
+<text x="14" y="192" class="ax" text-anchor="middle" transform="rotate(-90 14 192)"><tspan lang="en">round trip, ms</tspan><tspan lang="es">ida y vuelta, ms</tspan></text>
+</svg></figure>
+  </div>
+
+  <div class="three" style="margin-top:40px">
+    <div class="card"><h3><span lang="en">Redundant witnesses count less</span><span lang="es">Los testigos redundantes cuentan menos</span></h3><p><span lang="en">Ten probes in one city share most of their path. They are discounted so that a crowd in London cannot outvote one probe next to the target.</span><span lang="es">Diez sondas en una ciudad comparten casi toda la ruta. Se descuentan para que una multitud en Londres no pese más que una sonda junto al objetivo.</span></p></div>
+    <div class="card"><h3><span lang="en">Servers live where people do</span><span lang="es">Los servidores están donde hay gente</span></h3><p><span lang="en">Timing alone cannot tell a city from open ocean at the same distances. A density built from 15,000 cities breaks the tie. It never touches the proof.</span><span lang="es">El tiempo por sí solo no distingue una ciudad del océano a la misma distancia. Una densidad construida con 15.000 ciudades desempata. Nunca toca la prueba.</span></p></div>
+    <div class="card"><h3><span lang="en">Probes go where they matter</span><span lang="es">Las sondas van donde importan</span></h3><p><span lang="en">After a first round spread over the globe, each round spends half its probes across everything still possible and half where the target probably is.</span><span lang="es">Tras una primera ronda repartida por el globo, cada ronda gasta la mitad de sus sondas en todo lo que sigue siendo posible y la otra mitad donde probablemente esté.</span></p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="num">04 · <span lang="en">WHAT YOU GET</span><span lang="es">QUÉ OBTIENES</span></span>
+  <h2><span lang="en">A verdict with a number attached</span><span lang="es">Un veredicto con un número</span></h2>
+  <div class="two" style="align-items:start">
+    <div>
+<pre><span class="c">$ speedoflie solve examples/porto-alegre.json --claim "Lisbon"</span>
+
+PHYSICS SAYS  around Porto Alegre, BR
+              50% within 83 km · 90% within 408 km
+              <span class="y">proven to be inside 2.8 million km²</span>
+
+CLAIM         Lisbon, PT  <span class="r">✗ IMPOSSIBLE</span>
+              answered in 1.7 ms from 8,801 km away.
+              the signal would need <span class="r">34.1× the speed
+              of light</span>.
+              21 vantage points independently rule it out</pre>
+      <table>
+        <tr><td><span class="v i">IMPOSSIBLE</span></td><td style="text-align:left"><span lang="en">Outside the proof: at least two independent measurements forbid it.</span><span lang="es">Fuera de la prueba: al menos dos medidas independientes lo prohíben.</span></td></tr>
+        <tr><td><span class="v c">CONTRADICTED</span></td><td style="text-align:left"><span lang="en">One measurement forbids it. Probably false, not yet proven.</span><span lang="es">Una medida lo prohíbe. Probablemente falso, aún no demostrado.</span></td></tr>
+        <tr><td><span class="v u">UNLIKELY</span></td><td style="text-align:left"><span lang="en">Physics allows it, but it is outside the 90 % region.</span><span lang="es">La física lo permite, pero queda fuera de la región del 90 %.</span></td></tr>
+        <tr><td><span class="v k">CONSISTENT</span></td><td style="text-align:left"><span lang="en">The claim is where the evidence points.</span><span lang="es">La afirmación coincide con la evidencia.</span></td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="shot" style="margin:0"><img src="img/term-anycast.png" alt="1.1.1.1 is anycast: at least 38 physical locations"></div>
+      <p class="cap"><span lang="en"><code>1.1.1.1</code> answers in under a millisecond from Tirana, Cuenca, Nouméa and Brisbane at once. The tool proves at least 38 machines share the address.</span><span lang="es"><code>1.1.1.1</code> responde en menos de un milisegundo desde Tirana, Cuenca, Numea y Brisbane a la vez. La herramienta demuestra que al menos 38 máquinas comparten la dirección.</span></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="accuracy"><div class="wrap">
+  <span class="num">05 · <span lang="en">ACCURACY</span><span lang="es">PRECISIÓN</span></span>
+  <h2><span lang="en">Measured, not promised</span><span lang="es">Medida, no prometida</span></h2>
+  <p style="max-width:820px"><span lang="en">74 servers of known position in 62 countries were held out, the model was fitted on the rest, and each one was located exactly as the command does it. The script that produces this table is in the repository.</span><span lang="es">Se apartaron 74 servidores de posición conocida en 62 países, se ajustó el modelo con el resto y se localizó cada uno exactamente como lo hace el comando. El script que genera esta tabla está en el repositorio.</span></p>
+  <table>
+    <tr><th><span lang="en">Probes spent</span><span lang="es">Sondas usadas</span></th><th><span lang="en">Median error</span><span lang="es">Error mediano</span></th><th><span lang="en">Within 100 km</span><span lang="es">A menos de 100 km</span></th><th><span lang="en">Within 250 km</span><span lang="es">A menos de 250 km</span></th><th><span lang="en">Truth in 90 % region</span><span lang="es">Verdad en región 90 %</span></th><th><span lang="en">Proof holds</span><span lang="es">Prueba válida</span></th></tr>
+    <tr><td>40</td><td>113 km</td><td>42 %</td><td>65 %</td><td>82 %</td><td>73 / 74</td></tr>
+    <tr><td>60 <span class="mute">(<span lang="en">default</span><span lang="es">por defecto</span>)</span></td><td><b>94 km</b></td><td>51 %</td><td>68 %</td><td>84 %</td><td>73 / 74</td></tr>
+    <tr><td>120</td><td><b>42 km</b></td><td>66 %</td><td>78 %</td><td>88 %</td><td>73 / 74</td></tr>
+  </table>
+  <div class="two" style="align-items:start;margin-top:30px">
+    <div><h3><span lang="en">What it is good at</span><span lang="es">En qué es bueno</span></h3>
+      <ul class="clean">
+        <li><span lang="en">Telling Frankfurt from Singapore, always, with a proof.</span><span lang="es">Distinguir Fráncfort de Singapur, siempre, con una prueba.</span></li>
+        <li><span lang="en">Naming the metropolitan area for well-connected hosts.</span><span lang="es">Dar el área metropolitana en hosts bien conectados.</span></li>
+        <li><span lang="en">Catching a location that is physically impossible, and saying by how much.</span><span lang="es">Cazar una ubicación físicamente imposible y decir por cuánto.</span></li>
+        <li><span lang="en">Showing that an address is many machines, not one.</span><span lang="es">Demostrar que una dirección son muchas máquinas, no una.</span></li>
+      </ul></div>
+    <div><h3><span lang="en">What it cannot do</span><span lang="es">Lo que no puede hacer</span></h3>
+      <ul class="clean no">
+        <li><span lang="en">Find a street or a building. This is city-to-region accuracy.</span><span lang="es">Encontrar una calle o un edificio. La precisión es de ciudad o región.</span></li>
+        <li><span lang="en">Pin down a host that is slow from everywhere: one in ten is off by more than 2,500 km. The proof still holds; it is just wide.</span><span lang="es">Fijar un host lento desde todas partes: uno de cada diez falla por más de 2.500 km. La prueba sigue valiendo; solo es ancha.</span></li>
+        <li><span lang="en">Promise a perfect 90 % region: it held the truth 82 to 88 % of the time.</span><span lang="es">Prometer una región del 90 % perfecta: contuvo la verdad entre el 82 y el 88 % de las veces.</span></li>
+        <li><span lang="en">Survive several probes lying about their own position at once.</span><span lang="es">Resistir a varias sondas que mientan a la vez sobre su propia posición.</span></li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="num">06 · <span lang="en">WHO IT IS FOR</span><span lang="es">PARA QUIÉN ES</span></span>
+  <h2><span lang="en">Anywhere a location claim matters</span><span lang="es">Donde importe que una ubicación sea verdad</span></h2>
+  <div class="three" style="margin-top:22px">
+    <div class="card"><h3><span lang="en">VPN and proxy audits</span><span lang="es">Auditar VPN y proxies</span></h3><p><span lang="en"><code>speedoflie me</code> tells you where your exit really is, from your own machine, with no third party measuring.</span><span lang="es"><code>speedoflie me</code> te dice dónde sale de verdad tu conexión, desde tu propia máquina y sin que mida ningún tercero.</span></p></div>
+    <div class="card"><h3><span lang="en">Data residency</span><span lang="es">Residencia de datos</span></h3><p><span lang="en">Your provider says the node is in the EU. <code>--strict</code> in CI fails the build the day that stops being physically possible.</span><span lang="es">Tu proveedor dice que el nodo está en la UE. <code>--strict</code> en CI rompe el build el día que eso deja de ser físicamente posible.</span></p></div>
+    <div class="card"><h3><span lang="en">Fraud and abuse</span><span lang="es">Fraude y abuso</span></h3><p><span lang="en">A second opinion on an address that does not depend on what its owner typed into a registry.</span><span lang="es">Una segunda opinión sobre una dirección que no depende de lo que su dueño escribió en un registro.</span></p></div>
+    <div class="card"><h3><span lang="en">CDN and anycast debugging</span><span lang="es">Depurar CDN y anycast</span></h3><p><span lang="en">See how many sites answer for an address, and which one each region reaches.</span><span lang="es">Ver cuántos sitios responden por una dirección y a cuál llega cada región.</span></p></div>
+    <div class="card"><h3><span lang="en">Research and OSINT</span><span lang="es">Investigación y OSINT</span></h3><p><span lang="en">Every result can be saved and replayed. The evidence is the raw timings, not a screenshot.</span><span lang="es">Cada resultado se puede guardar y reproducir. La evidencia son los tiempos en bruto, no una captura.</span></p></div>
+    <div class="card"><h3><span lang="en">Teaching</span><span lang="es">Docencia</span></h3><p><span lang="en">The replay animation shows the speed of light doing geometry, one circle at a time.</span><span lang="es">La animación muestra la velocidad de la luz haciendo geometría, círculo a círculo.</span></p></div>
+  </div>
+</div></section>
+
+<section id="use"><div class="wrap two" style="align-items:start">
+  <div>
+    <span class="num">07 · <span lang="en">USE IT</span><span lang="es">ÚSALO</span></span>
+    <h2><span lang="en">One binary, about 4 MB</span><span lang="es">Un binario, unos 4 MB</span></h2>
+    <p><span lang="en">Cities, coastlines, landmarks and the delay model are compiled in. Probes come from Globalping, free and with no account.</span><span lang="es">Ciudades, costas, puntos de referencia y el modelo de retardo van dentro. Las sondas son de Globalping, gratis y sin cuenta.</span></p>
+<pre><span class="c"># <span lang="en">install</span><span lang="es">instalar</span></span>
+cargo install --git https://github.com/juaquicar/speedoflie speedoflie
+
+<span class="c"># <span lang="en">locate any server</span><span lang="es">localizar cualquier servidor</span></span>
+speedoflie locate example.org --claim "Zurich" --html report.html
+
+<span class="c"># <span lang="en">where does my VPN really exit?</span><span lang="es">¿por dónde sale de verdad mi VPN?</span></span>
+speedoflie me
+
+<span class="c"># <span lang="en">offline demo with saved measurements</span><span lang="es">demo sin red con medidas guardadas</span></span>
+speedoflie solve examples/porto-alegre.json --claim "Lisbon"</pre>
+    <div class="cta" style="justify-content:flex-start"><a class="btn p" href="https://github.com/juaquicar/speedoflie"><span lang="en">Star it on GitHub ★</span><span lang="es">Dale una estrella en GitHub ★</span></a></div>
+  </div>
+  <div>
+    <span class="num">08 · <span lang="en">UNDER THE HOOD</span><span lang="es">POR DENTRO</span></span>
+    <h2><span lang="en">Built to be checked</span><span lang="es">Hecho para ser comprobado</span></h2>
+    <ul class="clean">
+      <li><span lang="en">Rust workspace: a solver crate with no I/O, and the CLI.</span><span lang="es">Workspace en Rust: un crate con el solver, sin E/S, y la CLI.</span></li>
+      <li><span lang="en">Spherical geometry throughout; correct across the antimeridian and the poles.</span><span lang="es">Geometría esférica en todo; correcta en el antimeridiano y los polos.</span></li>
+      <li><span lang="en">Delay model, calibration scripts and benchmark are all in the repository.</span><span lang="es">Modelo de retardo, scripts de calibración y benchmark están en el repositorio.</span></li>
+      <li><span lang="en">Output as terminal map, JSON, GeoJSON or a self-contained interactive globe.</span><span lang="es">Salida como mapa en terminal, JSON, GeoJSON o un globo interactivo autocontenido.</span></li>
+      <li><span lang="en">The physics is from the literature (Gueye et al. 2006, Octant 2007, iGreedy 2015). What is new is a tool anyone can run.</span><span lang="es">La física viene de la literatura (Gueye et al. 2006, Octant 2007, iGreedy 2015). Lo nuevo es una herramienta que cualquiera puede ejecutar.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>speedoflie · MIT · © 2026 Juanma Quijada · <a href="https://github.com/juaquicar/speedoflie">github.com/juaquicar/speedoflie</a></p>
+  <p><span lang="en">Data: Globalping (jsDelivr), RIPE Atlas (RIPE NCC), GeoNames (CC BY 4.0), Natural Earth (public domain), OpenFreeMap and OpenStreetMap contributors.</span><span lang="es">Datos: Globalping (jsDelivr), RIPE Atlas (RIPE NCC), GeoNames (CC BY 4.0), Natural Earth (dominio público), OpenFreeMap y colaboradores de OpenStreetMap.</span></p>
+</div></footer>
+<script>
+(function(){var h=document.documentElement,k="speedoflie-lang";
+function set(l){h.dataset.lang=l;h.lang=l;try{localStorage.setItem(k,l)}catch(e){}}
+var s=null;try{s=localStorage.getItem(k)}catch(e){}
+set(s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en"));
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.dataset.l)}});})();
+</script>
+</body>
+</html>

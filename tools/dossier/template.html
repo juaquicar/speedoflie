@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>speedoflie · GeoIP can lie. Physics can't.</title>
+<meta name="description" content="Find where a server or VPN exit physically is, using nothing but ping times and the speed of light.">
+<meta property="og:title" content="speedoflie · GeoIP can lie. Physics can't.">
+<meta property="og:description" content="Locate any server or VPN exit with speed-of-light constraints. Open source, MIT.">
+<meta property="og:image" content="https://juaquicar.github.io/speedoflie/img/report-impossible.png">
+<style>
+:root{--bg:#0b1220;--panel:#111a2c;--line:#22304a;--ink:#e6eaf3;--mute:#8d9bb8;--gold:#ffcf40;--orange:#ff9d4d;--blue:#4db5ff;--red:#ff5c6c;--green:#5ad67d;--mono:ui-monospace,"JetBrains Mono","DejaVu Sans Mono",Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+html[data-lang=en] [lang=es],html[data-lang=es] [lang=en]{display:none}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:56px}
+nav b{font-family:var(--mono);color:var(--gold);letter-spacing:.04em}
+nav a{color:var(--mute);font-size:14.5px}nav a:hover{color:var(--ink);text-decoration:none}
+nav .sp{flex:1}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mute);font:600 12.5px var(--mono);padding:6px 10px;cursor:pointer}
+html[data-lang=en] .lang button[data-l=en],html[data-lang=es] .lang button[data-l=es]{background:var(--gold);color:#16130a}
+header{padding:84px 0 36px;text-align:center}
+.kick{font:600 13px var(--mono);letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,78px);line-height:1.03;margin:.25em 0 .3em;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--gold)}
+.lede{font-size:clamp(18px,2.3vw,22px);color:#c3cbdb;max-width:760px;margin:0 auto 30px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:650;font-size:15.5px;border:1px solid var(--line);color:var(--ink)}
+.btn.p{background:var(--gold);color:#16130a;border-color:var(--gold)}.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.shot{margin:44px auto 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.shot img,.shot video{display:block;width:100%;height:auto}
+section{padding:68px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(27px,3.6vw,38px);line-height:1.15;letter-spacing:-.015em;margin:0 0 .5em}
+h3{font-size:19px;margin:0 0 .35em}
+.num{font:600 13px var(--mono);color:var(--gold);letter-spacing:.14em;display:block;margin-bottom:10px}
+p{margin:0 0 1em}.mute{color:var(--mute)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{font-size:15.5px;color:#c3cbdb;margin:0}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption,.cap{font-size:14px;color:var(--mute);margin-top:10px;text-align:center}
+figure{margin:0}
+.formula{font:500 17px var(--mono);background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:16px 18px;margin:18px 0;color:#f3e7c0;overflow-x:auto;white-space:nowrap}
+pre{font:14px/1.55 var(--mono);background:#0d1526;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow-x:auto;color:#d7dce8;margin:0 0 14px}
+pre .c{color:#5b6680}pre .y{color:var(--gold)}pre .r{color:var(--red);font-weight:600}pre .g{color:var(--green)}
+code{font:.92em var(--mono);background:#16213a;padding:2px 6px;border-radius:5px}
+table{width:100%;border-collapse:collapse;font-size:15.5px;margin:10px 0 18px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font:600 12.5px var(--mono);color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+td b{color:var(--gold)}
+.v{display:inline-block;font:700 11.5px var(--mono);letter-spacing:.08em;padding:3px 8px;border-radius:5px}
+.v.i{background:var(--red);color:#fff}.v.c{background:#7a3b1e;color:#ffd9bd}.v.u{background:#5a4a12;color:#ffe9a6}.v.k{background:#15462a;color:#b9f3cb}
+ul.clean{list-style:none;padding:0;margin:0}ul.clean li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+ul.clean li:before{content:"";position:absolute;left:4px;top:21px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+ul.clean.no li:before{background:var(--red)}
+footer{padding:44px 0 70px;border-top:1px solid var(--line);color:var(--mute);font-size:14.5px}
+@media(max-width:860px){.two,.three{grid-template-columns:1fr}.two{gap:24px}nav a.h{display:none}header{padding-top:54px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>speedoflie</b>
+  <a class="h" href="#idea">[[The idea||La idea]]</a>
+  <a class="h" href="#how">[[How it works||Cómo funciona]]</a>
+  <a class="h" href="#accuracy">[[Accuracy||Precisión]]</a>
+  <a class="h" href="#use">[[Use it||Úsalo]]</a>
+  <span class="sp"></span>
+  <div class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></div>
+  <a href="https://github.com/juaquicar/speedoflie">GitHub ↗</a>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="kick">[[Open source · MIT · Rust||Código abierto · MIT · Rust]]</div>
+  <h1>[[GeoIP can lie.<br><em>Physics can't.</em>||GeoIP puede mentir.<br><em>La física no.</em>]]</h1>
+  <p class="lede">[[<b>speedoflie</b> finds where a server or VPN exit physically is, using nothing but ping times and the speed of light. One command. No API key. No GeoIP database.||<b>speedoflie</b> averigua dónde está físicamente un servidor o la salida de una VPN usando solo tiempos de ping y la velocidad de la luz. Un comando. Sin clave de API. Sin base de datos GeoIP.]]</p>
+  <div class="cta">
+    <a class="btn p" href="https://github.com/juaquicar/speedoflie">[[Get it on GitHub||Verlo en GitHub]]</a>
+    <a class="btn" href="#how">[[See how it works||Ver cómo funciona]]</a>
+  </div>
+  <!--VIDEO-->
+  <div class="shot"><img src="img/report-impossible.png" alt="speedoflie report: the claim of Lisbon is physically impossible"></div>
+  <p class="cap">[[A real run. The database could say Lisbon; the first reply came back in 1.7 ms from a probe in Porto Alegre. For Lisbon to be true, the signal would need 34 times the speed of light.||Una ejecución real. La base de datos podría decir Lisboa; la primera respuesta llegó en 1,7 ms a una sonda de Porto Alegre. Para que Lisboa fuese verdad, la señal tendría que ir 34 veces más rápido que la luz.]]</p>
+</div></header>
+
+<section id="idea"><div class="wrap two">
+  <div>
+    <span class="num">01 · [[THE PROBLEM||EL PROBLEMA]]</span>
+    <h2>[[The location of an IP address is a text field||La ubicación de una IP es un campo de texto]]</h2>
+    <p>[[A GeoIP database records where an address is <b>registered</b>, or where its owner <b>says</b> it is. Nobody checks.||Una base de datos GeoIP guarda dónde está <b>registrada</b> una dirección, o dónde <b>dice</b> su dueño que está. Nadie lo comprueba.]]</p>
+    <p>[[That is how a VPN can sell "servers in 90 countries" from a handful of data centres. It is also why fraud checks, geo-blocking and data-residency rules end up trusting something anyone can edit.||Así es como una VPN puede vender «servidores en 90 países» desde un puñado de centros de datos. Y por eso los controles antifraude, los bloqueos geográficos y las normas de residencia de datos acaban fiándose de algo que cualquiera puede editar.]]</p>
+  </div>
+  <div>
+    <span class="num">02 · [[THE WAY OUT||LA SALIDA]]</span>
+    <h2>[[A reply cannot outrun light||Una respuesta no puede adelantar a la luz]]</h2>
+    <p>[[If a computer gets an answer in 2 ms, the machine that answered is within about 200 km of it. No database, contract or configuration can change that.||Si un ordenador recibe respuesta en 2 ms, la máquina que respondió está a menos de unos 200 km. Ninguna base de datos, contrato o configuración puede cambiarlo.]]</p>
+    <div class="formula">d ≤ (t / 2) × c / 1.4682 &nbsp;=&nbsp; t × 102 km/ms</div>
+    <p class="mute">[[<code>t</code> is the round-trip time; <code>c / 1.4682</code> is the speed of light in optical fibre, 204 km per millisecond.||<code>t</code> es el tiempo de ida y vuelta; <code>c / 1,4682</code> es la velocidad de la luz en fibra óptica, 204 km por milisegundo.]]</p>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <span class="num">03 · [[HOW IT WORKS||CÓMO FUNCIONA]]</span>
+  <h2>[[Three answers from the same pings||Tres respuestas con los mismos pings]]</h2>
+  <div class="three" style="margin:26px 0 40px">
+    <figure class="fig">
+      <svg viewBox="0 0 300 250">
+        <circle cx="105" cy="118" r="92" fill="#ffcf40" fill-opacity=".05" stroke="#ffcf40" stroke-opacity=".55"/>
+        <circle cx="205" cy="92" r="78" fill="#ffcf40" fill-opacity=".05" stroke="#ffcf40" stroke-opacity=".55"/>
+        <circle cx="170" cy="170" r="70" fill="#ffcf40" fill-opacity=".05" stroke="#ffcf40" stroke-opacity=".55"/>
+        <clipPath id="a"><circle cx="105" cy="118" r="92"/></clipPath><clipPath id="b"><circle cx="205" cy="92" r="78"/></clipPath>
+        <g clip-path="url(#a)"><g clip-path="url(#b)"><circle cx="170" cy="170" r="70" fill="#ffcf40" fill-opacity=".5" stroke="#ffcf40" stroke-width="2"/></g></g>
+        <circle cx="105" cy="118" r="4" fill="#4db5ff"/><circle cx="205" cy="92" r="4" fill="#4db5ff"/><circle cx="170" cy="170" r="4" fill="#4db5ff"/>
+      </svg>
+      <figcaption><b style="color:var(--gold)">[[A proof||Una prueba]]</b><br>[[Every ping is a circle the target must be inside. Their intersection is the only place it can be.||Cada ping es un círculo dentro del cual tiene que estar el objetivo. Su intersección es el único sitio donde puede estar.]]</figcaption>
+    </figure>
+    <figure class="fig">
+      <svg viewBox="0 0 300 220">
+        <circle cx="150" cy="112" r="88" fill="#ffcf40" fill-opacity=".06" stroke="#ffcf40" stroke-opacity=".6"/>
+        <ellipse cx="160" cy="118" rx="52" ry="38" fill="#ff9d4d" fill-opacity=".22" stroke="#ff9d4d" stroke-opacity=".8"/>
+        <ellipse cx="166" cy="122" rx="22" ry="16" fill="#ff9d4d" fill-opacity=".5"/>
+        <circle cx="168" cy="123" r="5" fill="#fff"/>
+      </svg>
+      <figcaption><b style="color:var(--orange)">[[An estimate||Una estimación]]</b><br>[[Inside the proof, a model fitted to 167,000 real paths says where the target most likely is: 50 % and 90 % regions.||Dentro de la prueba, un modelo ajustado a 167.000 rutas reales dice dónde está más probablemente: regiones del 50 % y del 90 %.]]</figcaption>
+    </figure>
+    <figure class="fig">
+      <svg viewBox="0 0 300 220">
+        <g fill="#ffcf40" fill-opacity=".08" stroke="#ffcf40" stroke-opacity=".8"><circle cx="62" cy="70" r="26"/><circle cx="150" cy="52" r="20"/><circle cx="236" cy="84" r="30"/><circle cx="96" cy="162" r="24"/><circle cx="200" cy="168" r="22"/></g>
+        <g stroke="#ff5c6c" stroke-opacity=".5" stroke-dasharray="4 4"><path d="M62 70L150 52L236 84L200 168L96 162Z M62 70L236 84 M62 70L200 168 M150 52L96 162 M150 52L200 168 M236 84L96 162" fill="none"/></g>
+        <g fill="#fff"><circle cx="62" cy="70" r="3.5"/><circle cx="150" cy="52" r="3.5"/><circle cx="236" cy="84" r="3.5"/><circle cx="96" cy="162" r="3.5"/><circle cx="200" cy="168" r="3.5"/></g>
+      </svg>
+      <figcaption><b style="color:#d7b0f5">[[An anycast detector||Un detector de anycast]]</b><br>[[Circles that do not overlap cannot hold one machine. Five that all exclude each other prove at least five machines.||Círculos que no se tocan no pueden contener una sola máquina. Cinco que se excluyen entre sí demuestran al menos cinco máquinas.]]</figcaption>
+    </figure>
+  </div>
+
+  <div class="two">
+    <div>
+      <h3>[[What is proven and what is likely are kept apart||Lo demostrado y lo probable van por separado]]</h3>
+      <p>[[The yellow line below is physics: nothing can be under it. The orange band is what Internet paths really do, measured on 167,689 pairs of machines whose position is public (RIPE Atlas). Routers, detours and queues make a path about twice as slow as light in a straight fibre.||La línea amarilla de abajo es física: nada puede quedar por debajo. La banda naranja es lo que hacen de verdad las rutas de Internet, medido en 167.689 pares de máquinas de posición pública (RIPE Atlas). Routers, rodeos y colas hacen que una ruta sea más o menos el doble de lenta que la luz en una fibra recta.]]</p>
+      <p>[[The tool uses the line to <b>rule places out</b> and the band to <b>rank what is left</b>. It never lets the statistics override the physics.||La herramienta usa la línea para <b>descartar sitios</b> y la banda para <b>ordenar lo que queda</b>. La estadística nunca pasa por encima de la física.]]</p>
+    </div>
+    <figure class="fig"><!--CHART--></figure>
+  </div>
+
+  <div class="three" style="margin-top:40px">
+    <div class="card"><h3>[[Redundant witnesses count less||Los testigos redundantes cuentan menos]]</h3><p>[[Ten probes in one city share most of their path. They are discounted so that a crowd in London cannot outvote one probe next to the target.||Diez sondas en una ciudad comparten casi toda la ruta. Se descuentan para que una multitud en Londres no pese más que una sonda junto al objetivo.]]</p></div>
+    <div class="card"><h3>[[Servers live where people do||Los servidores están donde hay gente]]</h3><p>[[Timing alone cannot tell a city from open ocean at the same distances. A density built from 15,000 cities breaks the tie. It never touches the proof.||El tiempo por sí solo no distingue una ciudad del océano a la misma distancia. Una densidad construida con 15.000 ciudades desempata. Nunca toca la prueba.]]</p></div>
+    <div class="card"><h3>[[Probes go where they matter||Las sondas van donde importan]]</h3><p>[[After a first round spread over the globe, each round spends half its probes across everything still possible and half where the target probably is.||Tras una primera ronda repartida por el globo, cada ronda gasta la mitad de sus sondas en todo lo que sigue siendo posible y la otra mitad donde probablemente esté.]]</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="num">04 · [[WHAT YOU GET||QUÉ OBTIENES]]</span>
+  <h2>[[A verdict with a number attached||Un veredicto con un número]]</h2>
+  <div class="two" style="align-items:start">
+    <div>
+<pre><span class="c">$ speedoflie solve examples/porto-alegre.json --claim "Lisbon"</span>
+
+PHYSICS SAYS  around Porto Alegre, BR
+              50% within 83 km · 90% within 408 km
+              <span class="y">proven to be inside 2.8 million km²</span>
+
+CLAIM         Lisbon, PT  <span class="r">✗ IMPOSSIBLE</span>
+              answered in 1.7 ms from 8,801 km away.
+              the signal would need <span class="r">34.1× the speed
+              of light</span>.
+              21 vantage points independently rule it out</pre>
+      <table>
+        <tr><td><span class="v i">IMPOSSIBLE</span></td><td style="text-align:left">[[Outside the proof: at least two independent measurements forbid it.||Fuera de la prueba: al menos dos medidas independientes lo prohíben.]]</td></tr>
+        <tr><td><span class="v c">CONTRADICTED</span></td><td style="text-align:left">[[One measurement forbids it. Probably false, not yet proven.||Una medida lo prohíbe. Probablemente falso, aún no demostrado.]]</td></tr>
+        <tr><td><span class="v u">UNLIKELY</span></td><td style="text-align:left">[[Physics allows it, but it is outside the 90 % region.||La física lo permite, pero queda fuera de la región del 90 %.]]</td></tr>
+        <tr><td><span class="v k">CONSISTENT</span></td><td style="text-align:left">[[The claim is where the evidence points.||La afirmación coincide con la evidencia.]]</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="shot" style="margin:0"><img src="img/term-anycast.png" alt="1.1.1.1 is anycast: at least 38 physical locations"></div>
+      <p class="cap">[[<code>1.1.1.1</code> answers in under a millisecond from Tirana, Cuenca, Nouméa and Brisbane at once. The tool proves at least 38 machines share the address.||<code>1.1.1.1</code> responde en menos de un milisegundo desde Tirana, Cuenca, Numea y Brisbane a la vez. La herramienta demuestra que al menos 38 máquinas comparten la dirección.]]</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="accuracy"><div class="wrap">
+  <span class="num">05 · [[ACCURACY||PRECISIÓN]]</span>
+  <h2>[[Measured, not promised||Medida, no prometida]]</h2>
+  <p style="max-width:820px">[[74 servers of known position in 62 countries were held out, the model was fitted on the rest, and each one was located exactly as the command does it. The script that produces this table is in the repository.||Se apartaron 74 servidores de posición conocida en 62 países, se ajustó el modelo con el resto y se localizó cada uno exactamente como lo hace el comando. El script que genera esta tabla está en el repositorio.]]</p>
+  <table>
+    <tr><th>[[Probes spent||Sondas usadas]]</th><th>[[Median error||Error mediano]]</th><th>[[Within 100 km||A menos de 100 km]]</th><th>[[Within 250 km||A menos de 250 km]]</th><th>[[Truth in 90 % region||Verdad en región 90 %]]</th><th>[[Proof holds||Prueba válida]]</th></tr>
+    <tr><td>40</td><td>113 km</td><td>42 %</td><td>65 %</td><td>82 %</td><td>73 / 74</td></tr>
+    <tr><td>60 <span class="mute">([[default||por defecto]])</span></td><td><b>94 km</b></td><td>51 %</td><td>68 %</td><td>84 %</td><td>73 / 74</td></tr>
+    <tr><td>120</td><td><b>42 km</b></td><td>66 %</td><td>78 %</td><td>88 %</td><td>73 / 74</td></tr>
+  </table>
+  <div class="two" style="align-items:start;margin-top:30px">
+    <div><h3>[[What it is good at||En qué es bueno]]</h3>
+      <ul class="clean">
+        <li>[[Telling Frankfurt from Singapore, always, with a proof.||Distinguir Fráncfort de Singapur, siempre, con una prueba.]]</li>
+        <li>[[Naming the metropolitan area for well-connected hosts.||Dar el área metropolitana en hosts bien conectados.]]</li>
+        <li>[[Catching a location that is physically impossible, and saying by how much.||Cazar una ubicación físicamente imposible y decir por cuánto.]]</li>
+        <li>[[Showing that an address is many machines, not one.||Demostrar que una dirección son muchas máquinas, no una.]]</li>
+      </ul></div>
+    <div><h3>[[What it cannot do||Lo que no puede hacer]]</h3>
+      <ul class="clean no">
+        <li>[[Find a street or a building. This is city-to-region accuracy.||Encontrar una calle o un edificio. La precisión es de ciudad o región.]]</li>
+        <li>[[Pin down a host that is slow from everywhere: one in ten is off by more than 2,500 km. The proof still holds; it is just wide.||Fijar un host lento desde todas partes: uno de cada diez falla por más de 2.500 km. La prueba sigue valiendo; solo es ancha.]]</li>
+        <li>[[Promise a perfect 90 % region: it held the truth 82 to 88 % of the time.||Prometer una región del 90 % perfecta: contuvo la verdad entre el 82 y el 88 % de las veces.]]</li>
+        <li>[[Survive several probes lying about their own position at once.||Resistir a varias sondas que mientan a la vez sobre su propia posición.]]</li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="num">06 · [[WHO IT IS FOR||PARA QUIÉN ES]]</span>
+  <h2>[[Anywhere a location claim matters||Donde importe que una ubicación sea verdad]]</h2>
+  <div class="three" style="margin-top:22px">
+    <div class="card"><h3>[[VPN and proxy audits||Auditar VPN y proxies]]</h3><p>[[<code>speedoflie me</code> tells you where your exit really is, from your own machine, with no third party measuring.||<code>speedoflie me</code> te dice dónde sale de verdad tu conexión, desde tu propia máquina y sin que mida ningún tercero.]]</p></div>
+    <div class="card"><h3>[[Data residency||Residencia de datos]]</h3><p>[[Your provider says the node is in the EU. <code>--strict</code> in CI fails the build the day that stops being physically possible.||Tu proveedor dice que el nodo está en la UE. <code>--strict</code> en CI rompe el build el día que eso deja de ser físicamente posible.]]</p></div>
+    <div class="card"><h3>[[Fraud and abuse||Fraude y abuso]]</h3><p>[[A second opinion on an address that does not depend on what its owner typed into a registry.||Una segunda opinión sobre una dirección que no depende de lo que su dueño escribió en un registro.]]</p></div>
+    <div class="card"><h3>[[CDN and anycast debugging||Depurar CDN y anycast]]</h3><p>[[See how many sites answer for an address, and which one each region reaches.||Ver cuántos sitios responden por una dirección y a cuál llega cada región.]]</p></div>
+    <div class="card"><h3>[[Research and OSINT||Investigación y OSINT]]</h3><p>[[Every result can be saved and replayed. The evidence is the raw timings, not a screenshot.||Cada resultado se puede guardar y reproducir. La evidencia son los tiempos en bruto, no una captura.]]</p></div>
+    <div class="card"><h3>[[Teaching||Docencia]]</h3><p>[[The replay animation shows the speed of light doing geometry, one circle at a time.||La animación muestra la velocidad de la luz haciendo geometría, círculo a círculo.]]</p></div>
+  </div>
+</div></section>
+
+<section id="use"><div class="wrap two" style="align-items:start">
+  <div>
+    <span class="num">07 · [[USE IT||ÚSALO]]</span>
+    <h2>[[One binary, about 4 MB||Un binario, unos 4 MB]]</h2>
+    <p>[[Cities, coastlines, landmarks and the delay model are compiled in. Probes come from Globalping, free and with no account.||Ciudades, costas, puntos de referencia y el modelo de retardo van dentro. Las sondas son de Globalping, gratis y sin cuenta.]]</p>
+<pre><span class="c"># [[install||instalar]]</span>
+cargo install --git https://github.com/juaquicar/speedoflie speedoflie
+
+<span class="c"># [[locate any server||localizar cualquier servidor]]</span>
+speedoflie locate example.org --claim "Zurich" --html report.html
+
+<span class="c"># [[where does my VPN really exit?||¿por dónde sale de verdad mi VPN?]]</span>
+speedoflie me
+
+<span class="c"># [[offline demo with saved measurements||demo sin red con medidas guardadas]]</span>
+speedoflie solve examples/porto-alegre.json --claim "Lisbon"</pre>
+    <div class="cta" style="justify-content:flex-start"><a class="btn p" href="https://github.com/juaquicar/speedoflie">[[Star it on GitHub ★||Dale una estrella en GitHub ★]]</a></div>
+  </div>
+  <div>
+    <span class="num">08 · [[UNDER THE HOOD||POR DENTRO]]</span>
+    <h2>[[Built to be checked||Hecho para ser comprobado]]</h2>
+    <ul class="clean">
+      <li>[[Rust workspace: a solver crate with no I/O, and the CLI.||Workspace en Rust: un crate con el solver, sin E/S, y la CLI.]]</li>
+      <li>[[Spherical geometry throughout; correct across the antimeridian and the poles.||Geometría esférica en todo; correcta en el antimeridiano y los polos.]]</li>
+      <li>[[Delay model, calibration scripts and benchmark are all in the repository.||Modelo de retardo, scripts de calibración y benchmark están en el repositorio.]]</li>
+      <li>[[Output as terminal map, JSON, GeoJSON or a self-contained interactive globe.||Salida como mapa en terminal, JSON, GeoJSON o un globo interactivo autocontenido.]]</li>
+      <li>[[The physics is from the literature (Gueye et al. 2006, Octant 2007, iGreedy 2015). What is new is a tool anyone can run.||La física viene de la literatura (Gueye et al. 2006, Octant 2007, iGreedy 2015). Lo nuevo es una herramienta que cualquiera puede ejecutar.]]</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>speedoflie · MIT · © 2026 Juanma Quijada · <a href="https://github.com/juaquicar/speedoflie">github.com/juaquicar/speedoflie</a></p>
+  <p>[[Data: Globalping (jsDelivr), RIPE Atlas (RIPE NCC), GeoNames (CC BY 4.0), Natural Earth (public domain), OpenFreeMap and OpenStreetMap contributors.||Datos: Globalping (jsDelivr), RIPE Atlas (RIPE NCC), GeoNames (CC BY 4.0), Natural Earth (dominio público), OpenFreeMap y colaboradores de OpenStreetMap.]]</p>
+</div></footer>
+<script>
+(function(){var h=document.documentElement,k="speedoflie-lang";
+function set(l){h.dataset.lang=l;h.lang=l;try{localStorage.setItem(k,l)}catch(e){}}
+var s=null;try{s=localStorage.getItem(k)}catch(e){}
+set(s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en"));
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.dataset.l)}});})();
+</script>
+</body>
+</html>

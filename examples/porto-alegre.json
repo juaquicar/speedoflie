@@ -1,0 +1,473 @@
+{
+ "observations": [
+  {
+   "city": "Amsterdam",
+   "country": "NL",
+   "id": "NL/Amsterdam/AS31898",
+   "loc_err_km": 50.0,
+   "network": "Oracle",
+   "pos": {
+    "lat": 52.37,
+    "lon": 4.89
+   },
+   "rtt_ms": 231.996
+  },
+  {
+   "city": "Dunedin",
+   "country": "NZ",
+   "id": "NZ/Dunedin/AS64073",
+   "loc_err_km": 50.0,
+   "network": "Vetta Group",
+   "pos": {
+    "lat": -45.87,
+    "lon": 170.5
+   },
+   "rtt_ms": 339.846
+  },
+  {
+   "city": "Porto Alegre",
+   "country": "BR",
+   "id": "BR/Porto Alegre/AS268671",
+   "loc_err_km": 50.0,
+   "network": "RL NET INTERNET",
+   "pos": {
+    "lat": -30.03,
+    "lon": -51.23
+   },
+   "rtt_ms": 1.711
+  },
+  {
+   "city": "Taipei",
+   "country": "TW",
+   "id": "TW/Taipei/AS3462",
+   "loc_err_km": 50.0,
+   "network": "Data Communication Business Group",
+   "pos": {
+    "lat": 25.01,
+    "lon": 121.47
+   },
+   "rtt_ms": 329.536
+  },
+  {
+   "city": "San Diego",
+   "country": "US",
+   "id": "US/San Diego/AS20001",
+   "loc_err_km": 50.0,
+   "network": "Charter Communications",
+   "pos": {
+    "lat": 32.72,
+    "lon": -117.16
+   },
+   "rtt_ms": 208.289
+  },
+  {
+   "city": "Johannesburg",
+   "country": "ZA",
+   "id": "ZA/Johannesburg/AS37153",
+   "loc_err_km": 50.0,
+   "network": "Xneelo",
+   "pos": {
+    "lat": -26.2,
+    "lon": 28.04
+   },
+   "rtt_ms": 387.935
+  },
+  {
+   "city": "Male",
+   "country": "MV",
+   "id": "MV/Male/AS7642",
+   "loc_err_km": 50.0,
+   "network": "DHIVEHI RAAJJEYGE GULHUN",
+   "pos": {
+    "lat": 4.18,
+    "lon": 73.51
+   },
+   "rtt_ms": 387.251
+  },
+  {
+   "city": "Perth",
+   "country": "AU",
+   "id": "AU/Perth/AS4804",
+   "loc_err_km": 50.0,
+   "network": "Microplex",
+   "pos": {
+    "lat": -31.95,
+    "lon": 115.86
+   },
+   "rtt_ms": 449.065
+  },
+  {
+   "city": "Panama City",
+   "country": "PA",
+   "id": "PA/Panama City/AS273045",
+   "loc_err_km": 50.0,
+   "network": "DATAHOME",
+   "pos": {
+    "lat": 8.99,
+    "lon": -79.52
+   },
+   "rtt_ms": 274.339
+  },
+  {
+   "city": "Novosibirsk",
+   "country": "RU",
+   "id": "RU/Novosibirsk/AS57494",
+   "loc_err_km": 50.0,
+   "network": "Adman",
+   "pos": {
+    "lat": 55.02,
+    "lon": 82.93
+   },
+   "rtt_ms": 304.781
+  },
+  {
+   "city": "Lagos",
+   "country": "NG",
+   "id": "NG/Lagos/AS214354",
+   "loc_err_km": 50.0,
+   "network": "SiteHUB Agency",
+   "pos": {
+    "lat": 6.45,
+    "lon": 3.39
+   },
+   "rtt_ms": 325.464
+  },
+  {
+   "city": "Matane",
+   "country": "CA",
+   "id": "CA/Matane/AS852",
+   "loc_err_km": 50.0,
+   "network": "TELUS Communications",
+   "pos": {
+    "lat": 48.83,
+    "lon": -67.52
+   },
+   "rtt_ms": 179.217
+  },
+  {
+   "city": "Jeddah",
+   "country": "SA",
+   "id": "SA/Jeddah/AS202105",
+   "loc_err_km": 50.0,
+   "network": "Al wafai International For Communication and Information Technology",
+   "pos": {
+    "lat": 21.52,
+    "lon": 39.22
+   },
+   "rtt_ms": 312.123
+  },
+  {
+   "city": "Singapore",
+   "country": "SG",
+   "id": "SG/Singapore/AS59253",
+   "loc_err_km": 50.0,
+   "network": "LeaseWeb",
+   "pos": {
+    "lat": 1.29,
+    "lon": 103.85
+   },
+   "rtt_ms": 358.757
+  },
+  {
+   "city": "Fortaleza",
+   "country": "BR",
+   "id": "BR/Fortaleza/AS61573",
+   "loc_err_km": 50.0,
+   "network": "IP Telecom",
+   "pos": {
+    "lat": -3.72,
+    "lon": -38.54
+   },
+   "rtt_ms": 56.484
+  },
+  {
+   "city": "Dhaka",
+   "country": "BD",
+   "id": "BD/Dhaka/AS147181",
+   "loc_err_km": 50.0,
+   "network": "Flarezen",
+   "pos": {
+    "lat": 23.87,
+    "lon": 90.4
+   },
+   "rtt_ms": 375.56
+  },
+  {
+   "city": "Dededo Village",
+   "country": "GU",
+   "id": "GU/Dededo Village/AS395400",
+   "loc_err_km": 50.0,
+   "network": "University of Guam",
+   "pos": {
+    "lat": 13.45,
+    "lon": 144.8
+   },
+   "rtt_ms": 287.812
+  },
+  {
+   "city": "Noumea",
+   "country": "NC",
+   "id": "NC/Noumea/AS45345",
+   "loc_err_km": 50.0,
+   "network": "Nautile",
+   "pos": {
+    "lat": -22.27,
+    "lon": 166.45
+   },
+   "rtt_ms": 380.326
+  },
+  {
+   "city": "Fort Walton Beach",
+   "country": "US",
+   "id": "US/Fort Walton Beach/AS395035",
+   "loc_err_km": 50.0,
+   "network": "LiveOak Fiber",
+   "pos": {
+    "lat": 30.42,
+    "lon": -86.62
+   },
+   "rtt_ms": 145.344
+  },
+  {
+   "city": "Butia",
+   "country": "BR",
+   "id": "BR/Butia/AS262903",
+   "loc_err_km": 50.0,
+   "network": "Tubaron Telecom",
+   "pos": {
+    "lat": -30.12,
+    "lon": -52.05
+   },
+   "rtt_ms": 16.888
+  },
+  {
+   "city": "Bento Goncalves",
+   "country": "BR",
+   "id": "BR/Bento Goncalves/AS28573",
+   "loc_err_km": 50.0,
+   "network": "Claro NXT Telecomunicacoes",
+   "pos": {
+    "lat": -29.17,
+    "lon": -51.52
+   },
+   "rtt_ms": 19.846
+  },
+  {
+   "city": "Nova Prata",
+   "country": "BR",
+   "id": "BR/Nova Prata/AS52610",
+   "loc_err_km": 50.0,
+   "network": "Adylnet Telecom",
+   "pos": {
+    "lat": -28.78,
+    "lon": -51.61
+   },
+   "rtt_ms": 13.564
+  },
+  {
+   "city": "Criciuma",
+   "country": "BR",
+   "id": "BR/Criciuma/AS28343",
+   "loc_err_km": 50.0,
+   "network": "UNIFIQUE TELECOMUNICACOES",
+   "pos": {
+    "lat": -28.68,
+    "lon": -49.37
+   },
+   "rtt_ms": 11.869
+  },
+  {
+   "city": "Frederico Westphalen",
+   "country": "BR",
+   "id": "BR/Frederico Westphalen/AS270853",
+   "loc_err_km": 50.0,
+   "network": "STAYBOX SERVICOS DE HOSPEDAGEM NA INTERNET",
+   "pos": {
+    "lat": -27.36,
+    "lon": -53.39
+   },
+   "rtt_ms": 9.082
+  },
+  {
+   "city": "Xanxere",
+   "country": "BR",
+   "id": "BR/Xanxere/AS262893",
+   "loc_err_km": 50.0,
+   "network": "P4 TELECOM",
+   "pos": {
+    "lat": -26.88,
+    "lon": -52.4
+   },
+   "rtt_ms": 26.258
+  },
+  {
+   "city": "Tenente Portela",
+   "country": "BR",
+   "id": "BR/Tenente Portela/AS263020",
+   "loc_err_km": 50.0,
+   "network": "MEGA NET PROVEDOR INTERNET",
+   "pos": {
+    "lat": -27.37,
+    "lon": -53.76
+   },
+   "rtt_ms": 10.95
+  },
+  {
+   "city": "Florianopolis",
+   "country": "BR",
+   "id": "BR/Florianopolis/AS18881",
+   "loc_err_km": 50.0,
+   "network": "Telefonica",
+   "pos": {
+    "lat": -27.6,
+    "lon": -48.55
+   },
+   "rtt_ms": 25.837
+  },
+  {
+   "city": "Balneario Camboriu",
+   "country": "BR",
+   "id": "BR/Balneario Camboriu/AS28343",
+   "loc_err_km": 50.0,
+   "network": "UNIFIQUE TELECOMUNICACOES",
+   "pos": {
+    "lat": -26.99,
+    "lon": -48.63
+   },
+   "rtt_ms": 13.239
+  },
+  {
+   "city": "Blumenau",
+   "country": "BR",
+   "id": "BR/Blumenau/AS26599",
+   "loc_err_km": 50.0,
+   "network": "Telefonica",
+   "pos": {
+    "lat": -26.92,
+    "lon": -49.07
+   },
+   "rtt_ms": 26.898
+  },
+  {
+   "city": "Curitiba",
+   "country": "BR",
+   "id": "BR/Curitiba/AS28573",
+   "loc_err_km": 50.0,
+   "network": "Claro NXT Telecomunicacoes",
+   "pos": {
+    "lat": -25.43,
+    "lon": -49.27
+   },
+   "rtt_ms": 12.957
+  },
+  {
+   "city": "Foz do Iguacu",
+   "country": "BR",
+   "id": "BR/Foz do Iguacu/AS262567",
+   "loc_err_km": 50.0,
+   "network": "TELECOM FOZ",
+   "pos": {
+    "lat": -25.55,
+    "lon": -54.59
+   },
+   "rtt_ms": 28.874
+  },
+  {
+   "city": "Ayolas",
+   "country": "PY",
+   "id": "PY/Ayolas/AS27895",
+   "loc_err_km": 50.0,
+   "network": "Nucleo",
+   "pos": {
+    "lat": -27.39,
+    "lon": -56.86
+   },
+   "rtt_ms": 65.371
+  },
+  {
+   "city": "Montevideo",
+   "country": "UY",
+   "id": "UY/Montevideo/AS6057",
+   "loc_err_km": 50.0,
+   "network": "Administracion Nacional de Telecomunicaciones",
+   "pos": {
+    "lat": -34.9,
+    "lon": -56.19
+   },
+   "rtt_ms": 22.553
+  },
+  {
+   "city": "Campo Mourao",
+   "country": "BR",
+   "id": "BR/Campo Mourao/AS27699",
+   "loc_err_km": 50.0,
+   "network": "Telefonica",
+   "pos": {
+    "lat": -24.04,
+    "lon": -52.38
+   },
+   "rtt_ms": 36.625
+  },
+  {
+   "city": "Quilmes",
+   "country": "AR",
+   "id": "AR/Quilmes/AS7303",
+   "loc_err_km": 50.0,
+   "network": "Telecom Argentina",
+   "pos": {
+    "lat": -34.88,
+    "lon": -58.05
+   },
+   "rtt_ms": 44.965
+  },
+  {
+   "city": "Maringa",
+   "country": "BR",
+   "id": "BR/Maringa/AS8167",
+   "loc_err_km": 50.0,
+   "network": "V tal",
+   "pos": {
+    "lat": -23.43,
+    "lon": -51.94
+   },
+   "rtt_ms": 24.643
+  },
+  {
+   "city": "Buenos Aires",
+   "country": "AR",
+   "id": "AR/Buenos Aires/AS136907",
+   "loc_err_km": 50.0,
+   "network": "HUAWEI CLOUDS",
+   "pos": {
+    "lat": -34.61,
+    "lon": -58.38
+   },
+   "rtt_ms": 43.299
+  },
+  {
+   "city": "Londrina",
+   "country": "BR",
+   "id": "BR/Londrina/AS26599",
+   "loc_err_km": 50.0,
+   "network": "Telefonica",
+   "pos": {
+    "lat": -23.31,
+    "lon": -51.16
+   },
+   "rtt_ms": 28.559
+  },
+  {
+   "city": "Asuncion",
+   "country": "PY",
+   "id": "PY/Asuncion/AS23201",
+   "loc_err_km": 50.0,
+   "network": "Telecel",
+   "pos": {
+    "lat": -25.31,
+    "lon": -57.59
+   },
+   "rtt_ms": 52.221
+  }
+ ],
+ "target": "200.132.1.32 (RIPE Atlas anchor br-poa-as19200, Porto Alegre, Brazil)"
+}

@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>speedoflie report</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* One visual world: a night globe. Map fills the page, verdict panel floats left. */
+  --ink: #0b1220;
+  --panel: rgba(13, 21, 38, 0.92);
+  --line: rgba(148, 170, 210, 0.18);
+  --text: #e8eefb;
+  --muted: #8d9bb8;
+  --limit: #ffcf40;      /* the light-speed limit */
+  --likely: #ff8a3d;     /* credible regions */
+  --probe: #4db5ff;      /* vantage points */
+  --bad: #ff4d5e;
+  --good: #3ddc84;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--ink); color: var(--text); font: 15px/1.5 var(--sans); overflow: hidden; }
+#map { position: absolute; inset: 0; }
+.maplibregl-ctrl-attrib { font: 11px var(--sans); }
+aside {
+  position: absolute; top: 16px; left: 16px; bottom: 16px; width: min(400px, calc(100% - 32px));
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  backdrop-filter: blur(10px); display: flex; flex-direction: column; overflow: hidden;
+}
+header { padding: 18px 20px 14px; border-bottom: 1px solid var(--line); }
+.brand { font: 500 12px var(--mono); letter-spacing: 0.08em; color: var(--limit); text-transform: uppercase; }
+.target { font: 500 13px var(--mono); color: var(--muted); margin-top: 4px; overflow-wrap: anywhere; }
+h1 { font: 600 20px/1.3 var(--sans); margin: 12px 0 0; text-wrap: balance; }
+.scroll { overflow-y: auto; padding: 4px 20px 16px; flex: 1; }
+section { padding: 14px 0; border-bottom: 1px solid var(--line); }
+section:last-child { border-bottom: 0; }
+h2 { font: 500 11px var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.big { font: 600 18px var(--sans); }
+.sub { color: var(--muted); font-size: 13px; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.fact { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.fact b { display: block; font: 500 16px var(--mono); font-variant-numeric: tabular-nums; }
+.fact span { font-size: 12px; color: var(--muted); }
+.fact.limit b { color: var(--limit); }
+.fact.likely b { color: var(--likely); }
+.claim { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line); margin-top: 8px; }
+.claim .row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.pill { font: 500 11px var(--mono); letter-spacing: 0.06em; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+.impossible, .contradicted { border-color: color-mix(in srgb, var(--bad) 55%, transparent); }
+.impossible .pill, .contradicted .pill { background: var(--bad); color: #1b0508; }
+.consistent .pill { background: var(--good); color: #04210f; }
+.unlikely .pill { background: var(--limit); color: #2a1f00; }
+.not_applicable .pill { background: var(--line); color: var(--text); }
+.speed { font: 500 15px var(--mono); color: var(--bad); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+td { padding: 4px 0; vertical-align: top; }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; padding-right: 12px; white-space: nowrap; }
+td.n.r { color: var(--limit); }
+.note { font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+footer { padding: 12px 20px; border-top: 1px solid var(--line); display: flex; gap: 10px; align-items: center; justify-content: space-between; }
+button {
+  font: 500 13px var(--sans); color: var(--ink); background: var(--limit); border: 0; border-radius: 8px;
+  padding: 8px 14px; cursor: pointer;
+}
+button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+footer a { color: var(--muted); font-size: 12px; }
+.legend { position: absolute; right: 16px; bottom: 34px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; font-size: 12px; display: grid; gap: 5px; }
+.legend i { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: middle; }
+.legend i.dot { width: 9px; height: 9px; border: 0; border-radius: 50%; margin-right: 13px; margin-left: 4px; }
+.mk { font: 600 12px var(--sans); padding: 3px 8px; border-radius: 6px; white-space: nowrap; transform: translateY(-18px); box-shadow: 0 2px 10px rgba(0,0,0,.5); }
+.mk.est { background: #fff; color: #0b1220; }
+.mk.bad { background: var(--bad); color: #1b0508; }
+.mk.ok { background: var(--good); color: #04210f; }
+.mk.site { background: var(--limit); color: #2a1f00; transform: translateY(-16px); font-family: var(--mono); font-weight: 500; }
+#caption { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 18px; font: 500 15px var(--sans); max-width: min(560px, 90%); text-align: center; opacity: 0; transition: opacity .3s; pointer-events: none; }
+#caption.on { opacity: 1; }
+@media (max-width: 760px) {
+  aside { top: auto; height: 46%; width: auto; right: 16px; }
+  .legend { display: none; }
+  #caption { bottom: calc(46% + 28px); }
+}
+@media (prefers-reduced-motion: reduce) { #caption { transition: none; } }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<aside>
+  <header>
+    <div class="brand">speedoflie &middot; physics report</div>
+    <div class="target" id="target"></div>
+    <h1 id="headline"></h1>
+  </header>
+  <div class="scroll" id="body"></div>
+  <footer>
+    <button id="replay" type="button">Replay the proof</button>
+    <a href="https://github.com/juaquicar/speedoflie">github.com/juaquicar/speedoflie</a>
+  </footer>
+</aside>
+<div class="legend" id="legend"></div>
+<div id="caption"></div>
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script>
+const REPORT = /*__REPORT__*/null;
+(function () {
+  const R = REPORT;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const km = (v) => Math.round(v).toLocaleString("en-US") + " km";
+  const area = (v) => (v >= 1e6 ? (v / 1e6).toFixed(1) + " M km²" : Math.round(v).toLocaleString("en-US") + " km²");
+  const C_KM_MS = 299.792458;
+  const vMedium = R && R.medium === "vacuum" ? C_KM_MS : C_KM_MS / 1.4682;
+
+  if (!R) { $("headline").textContent = "No report embedded in this page."; return; }
+
+  // ---------------------------------------------------------------- panel
+  const est = R.estimate, any = R.anycast;
+  const used = R.observations.filter((o) => o.role !== "outlier");
+  $("target").textContent = (R.target.ip && R.target.ip !== R.target.input ? R.target.input + " (" + R.target.ip + ")" : R.target.input)
+    + " · " + used.length + " vantage points · " + R.target.method;
+  $("headline").textContent = R.headline;
+  document.title = "speedoflie · " + R.target.input;
+
+  const placeName = (o) => [o.city, o.country].filter(Boolean).join(", ") || o.id;
+  let html = "";
+  if (est) {
+    const c50 = est.credible[0], c90 = est.credible[est.credible.length - 1];
+    const name = est.place ? est.place.name + ", " + est.place.country : est.best.lat.toFixed(2) + ", " + est.best.lon.toFixed(2);
+    html += `<section><h2>Physics says</h2>
+      <div class="big">around ${esc(name)}</div>
+      <div class="sub">${est.best.lat.toFixed(3)}, ${est.best.lon.toFixed(3)}${est.cities.length > 1 ? " · candidates: " + esc(est.cities.slice(0, 4).join(" · ")) : ""}</div>
+      <div class="facts">
+        <div class="fact likely"><b>${km(c50.radius_km)}</b><span>50% of the probability within</span></div>
+        <div class="fact likely"><b>${km(c90.radius_km)}</b><span>90% within</span></div>
+        <div class="fact limit"><b>${area(est.feasible.area_km2)}</b><span>proven: nothing outside is possible</span></div>
+        <div class="fact"><b>${est.offset_ms != null ? (est.offset_ms * 2).toFixed(1) + " ms" : est.resolution_km.toFixed(1) + " km"}</b><span>${est.offset_ms != null ? "spent before the exit, each round trip" : "map resolution"}</span></div>
+      </div></section>`;
+  }
+  if (any) {
+    html += `<section><h2>Physics says</h2>
+      <div class="big">anycast: at least ${any.min_sites} physical locations</div>
+      <div class="sub">${any.conflict_pairs} pairs of vantage points got answers too fast to come from the same machine.</div></section>`;
+  }
+  if (R.claims.length) {
+    const word = { consistent: "CONSISTENT", unlikely: "NOT LIKELY", contradicted: "CONTRADICTED", impossible: "IMPOSSIBLE", not_applicable: "NO SINGLE PLACE" };
+    html += `<section><h2>${R.claims.some((c) => c.source !== "claim") ? "The databases say" : "The claim"}</h2>`;
+    for (const c of R.claims) {
+      let why = "";
+      if (c.verdict === "impossible" || c.verdict === "contradicted") {
+        const speed = c.required_c >= 1 ? c.required_c.toFixed(1) + "× the speed of light" : Math.round(c.required_c * 100) + "% of c (fibre: " + Math.round(vMedium / C_KM_MS * 100) + "%)";
+        why = `<div class="sub">${esc(c.worst_probe)} answered in ${c.worst_probe_rtt_ms.toFixed(1)} ms from ${km(c.worst_probe_distance_km)} away. That needs</div><div class="speed">${speed}</div>`
+          + (c.violations > 1 ? `<div class="sub">${c.violations} vantage points independently rule it out.</div>` : "");
+      } else if (c.distance_km != null) {
+        why = `<div class="sub">${km(c.distance_km)} from the best estimate${c.verdict === "consistent" ? ", inside the 90% region" : ", outside the 90% region"}.</div>`;
+      } else {
+        why = `<div class="sub">One pin on a map cannot describe an anycast address.</div>`;
+      }
+      html += `<div class="claim ${c.verdict}"><div class="row"><b>${esc(c.label)}</b><span class="pill">${word[c.verdict]}</span></div>
+        <div class="sub">${esc(c.source)}</div>${why}</div>`;
+    }
+    html += `</section>`;
+  }
+  const rows = (any ? R.observations.filter((o) => o.role === "witness") : R.observations.filter((o) => o.role === "used"))
+    .slice().sort((a, b) => a.radius_km - b.radius_km).slice(0, any ? 14 : 8);
+  html += `<section><h2>${any ? "The proof: each needs its own machine" : "Tightest constraints"}</h2><table>`;
+  for (const o of rows) {
+    html += `<tr><td class="n">${o.rtt_ms.toFixed(1)} ms</td><td class="n r">≤ ${km(o.radius_km)}</td><td>${esc(placeName(o))}<div class="sub">${esc(o.network || "")}</div></td></tr>`;
+  }
+  html += `</table><p class="note">A reply after <i>t</i> ms cannot have come from further than <i>t</i>/2 × ${Math.round(vMedium)} km/ms (light in ${R.medium === "vacuum" ? "vacuum" : "fibre"}).</p></section>`;
+  if (R.notes.length || R.silent_probes) {
+    html += `<section><h2>Notes</h2>` + R.notes.map((n) => `<p class="note">${esc(n)}</p>`).join("")
+      + (R.silent_probes ? `<p class="note">${R.silent_probes} vantage points got no answer.</p>` : "") + `</section>`;
+  }
+  $("body").innerHTML = html;
+  $("legend").innerHTML =
+    (est ? `<div><i style="border-color:var(--limit)"></i>light-speed limit (proof)</div><div><i style="border-color:var(--likely)"></i>50% and 90% regions</div>` : `<div><i style="border-color:var(--limit)"></i>one machine must be in each ring</div>`)
+    + `<div><i class="dot" style="background:var(--probe)"></i>vantage point</div>`
+    + (R.observations.some((o) => o.role === "outlier") ? `<div><i class="dot" style="background:var(--muted)"></i>set aside (inconsistent)</div>` : "");
+
+  // ------------------------------------------------------------------ map
+  const rad = Math.PI / 180;
+  function circle(lat, lon, radiusKm, n = 96) {
+    const d = radiusKm / 6371.0088, la1 = lat * rad, lo1 = lon * rad, out = [];
+    let prev = null;
+    for (let i = 0; i <= n; i++) {
+      const b = 2 * Math.PI * i / n;
+      const la2 = Math.asin(Math.sin(la1) * Math.cos(d) + Math.cos(la1) * Math.sin(d) * Math.cos(b));
+      let lo2 = (lo1 + Math.atan2(Math.sin(b) * Math.sin(d) * Math.cos(la1), Math.cos(d) - Math.sin(la1) * Math.sin(la2))) / rad;
+      if (prev != null) { while (lo2 - prev > 180) lo2 -= 360; while (lo2 - prev < -180) lo2 += 360; }
+      prev = lo2;
+      out.push([lo2, la2 / rad]);
+    }
+    return out;
+  }
+  const polys = (region) => ({ type: "Feature", properties: {}, geometry: { type: "MultiPolygon",
+    coordinates: region.polygons.map((p) => [p.outer, ...p.holes].map((r) => r.map((q) => [q.lon, q.lat]))) } });
+  const fc = (features) => ({ type: "FeatureCollection", features });
+
+  const ringObs = (any ? R.observations.filter((o) => o.role === "witness") : R.observations.filter((o) => o.role === "used" && o.radius_km < 9000))
+    .slice().sort((a, b) => b.radius_km - a.radius_km);
+  const ringFeature = (o, i) => ({ type: "Feature", properties: { i }, geometry: { type: "LineString", coordinates: circle(o.lat, o.lon, o.radius_km) } });
+  const probeFeatures = R.observations.map((o) => ({ type: "Feature", properties: { role: o.role, rtt: o.rtt_ms }, geometry: { type: "Point", coordinates: [o.lon, o.lat] } }));
+
+  const start = est ? [est.best.lon, est.best.lat] : [10, 25];
+  const map = new maplibregl.Map({
+    container: "map", style: "https://tiles.openfreemap.org/styles/dark", center: start, zoom: 1.6,
+    attributionControl: { compact: true }, canvasContextAttributes: { preserveDrawingBuffer: true },
+  });
+  window.__map = map;
+  const markers = [];
+  function marker(lon, lat, cls, text) {
+    const el = document.createElement("div"); el.className = "mk " + cls; el.textContent = text;
+    const m = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([lon, lat]).addTo(map);
+    markers.push(el); return el;
+  }
+  function pad() { return window.innerWidth > 760 ? { left: 440, right: 60, top: 60, bottom: 80 } : { left: 30, right: 30, top: 30, bottom: window.innerHeight * 0.5 }; }
+  function bounds(coords) {
+    const b = new maplibregl.LngLatBounds();
+    coords.forEach((c) => b.extend(c));
+    return b;
+  }
+  function focusCoords() {
+    if (est) {
+      const c = est.feasible.polygons.flatMap((p) => p.outer.map((q) => [q.lon, q.lat]));
+      R.claims.forEach((cl) => { if (cl.distance_km != null && cl.distance_km < 5000) c.push([cl.lon, cl.lat]); });
+      return c.length ? c : [[est.best.lon, est.best.lat]];
+    }
+    return null;
+  }
+
+  map.on("style.load", () => {
+    try { map.setProjection({ type: "globe" }); } catch (e) { /* older engines: flat map */ }
+    map.addSource("rings", { type: "geojson", data: fc(ringObs.map(ringFeature)) });
+    map.addSource("feasible", { type: "geojson", data: fc(est ? [polys(est.feasible)] : []) });
+    map.addSource("c90", { type: "geojson", data: fc(est ? [polys(est.credible[est.credible.length - 1])] : []) });
+    map.addSource("c50", { type: "geojson", data: fc(est ? [polys(est.credible[0])] : []) });
+    map.addSource("probes", { type: "geojson", data: fc(probeFeatures) });
+    map.addSource("lies", { type: "geojson", data: fc([]) });
+    map.addLayer({ id: "rings", type: "line", source: "rings", paint: { "line-color": "#ffcf40", "line-width": any ? 1.6 : 1, "line-opacity": any ? 0.9 : 0.28 } });
+    map.addLayer({ id: "feasible-fill", type: "fill", source: "feasible", paint: { "fill-color": "#ffcf40", "fill-opacity": 0.07 } });
+    map.addLayer({ id: "feasible-line", type: "line", source: "feasible", paint: { "line-color": "#ffcf40", "line-width": 2.2 } });
+    map.addLayer({ id: "c90", type: "fill", source: "c90", paint: { "fill-color": "#ff8a3d", "fill-opacity": 0.22 } });
+    map.addLayer({ id: "c90-line", type: "line", source: "c90", paint: { "line-color": "#ff8a3d", "line-width": 1.2 } });
+    map.addLayer({ id: "c50", type: "fill", source: "c50", paint: { "fill-color": "#ff8a3d", "fill-opacity": 0.38 } });
+    map.addLayer({ id: "lies", type: "line", source: "lies", paint: { "line-color": "#ff4d5e", "line-width": 2, "line-dasharray": [2, 2] } });
+    map.addLayer({ id: "probes", type: "circle", source: "probes", paint: {
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 2.6, 6, 5],
+      "circle-color": ["match", ["get", "role"], "outlier", "#8d9bb8", "witness", "#ffcf40", "#4db5ff"],
+      "circle-stroke-color": "#0b1220", "circle-stroke-width": 1 } });
+    finalState(false);
+    if (location.hash === "#play") setTimeout(play, 1200);
+    window.__ready = true;
+  });
+
+  function setVisible(ids, on) { ids.forEach((id) => map.getLayer(id) && map.setLayoutProperty(id, "visibility", on ? "visible" : "none")); }
+  function lieLines() {
+    const feats = [];
+    for (const c of R.claims) {
+      if (c.verdict !== "impossible" && c.verdict !== "contradicted") continue;
+      const o = R.observations.find((x) => placeName(x) === c.worst_probe && Math.abs(x.rtt_ms - c.worst_probe_rtt_ms) < 1e-6);
+      if (o) feats.push({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: [[o.lon, o.lat], [c.lon, c.lat]] } });
+    }
+    return fc(feats);
+  }
+  function addMarkers() {
+    markers.splice(0).forEach((el) => el.parentNode && el.parentNode.removeChild(el));
+    document.querySelectorAll(".maplibregl-marker").forEach((n) => n.remove());
+    if (est) marker(est.best.lon, est.best.lat, "est", "best estimate");
+    for (const c of R.claims) {
+      if (c.verdict === "not_applicable") continue;
+      const bad = c.verdict === "impossible" || c.verdict === "contradicted";
+      marker(c.lon, c.lat, bad ? "bad" : "ok", (bad ? "✗ " : "") + c.label + (bad && c.required_c >= 1 ? " · " + c.required_c.toFixed(1) + "× c" : ""));
+    }
+    if (any) any.sites.slice(0, 40).forEach((s) => marker(s.lon, s.lat, "site", s.rtt_ms.toFixed(1) + " ms"));
+  }
+  function finalState(animate) {
+    map.getSource("rings").setData(fc(ringObs.map(ringFeature)));
+    setVisible(["feasible-fill", "feasible-line", "c90", "c90-line", "c50", "lies"], true);
+    map.getSource("lies").setData(lieLines());
+    addMarkers();
+    const c = focusCoords();
+    if (c) map.fitBounds(bounds(c), { padding: pad(), maxZoom: 7.5, duration: animate ? 1800 : 0 });
+    else map.easeTo({ center: [10, 25], zoom: 1.7, padding: pad(), duration: animate ? 1800 : 0 });
+  }
+
+  // ------------------------------------------------------------ the replay
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const caption = (t) => { const el = $("caption"); if (t) { el.textContent = t; el.classList.add("on"); } else el.classList.remove("on"); };
+  let playing = false;
+  async function play() {
+    if (playing) return; playing = true; window.__done = false;
+    markers.splice(0); document.querySelectorAll(".maplibregl-marker").forEach((n) => n.remove());
+    setVisible(["feasible-fill", "feasible-line", "c90", "c90-line", "c50", "lies"], false);
+    map.getSource("rings").setData(fc([]));
+    map.easeTo({ center: est ? [est.best.lon, est.best.lat] : [10, 25], zoom: 1.5, padding: pad(), duration: 1200 });
+    caption(used.length + " computers around the world ping the target and time the reply.");
+    await sleep(2600);
+    const shown = [];
+    const step = Math.max(90, Math.min(420, 9000 / Math.max(1, ringObs.length)));
+    for (let i = 0; i < ringObs.length; i++) {
+      const o = ringObs[i];
+      shown.push(ringFeature(o, i));
+      map.getSource("rings").setData(fc(shown));
+      caption(any
+        ? placeName(o) + " got a reply in " + o.rtt_ms.toFixed(1) + " ms: a machine must be within " + km(o.radius_km) + "."
+        : placeName(o) + ": " + o.rtt_ms.toFixed(1) + " ms. The target is within " + km(o.radius_km) + ".");
+      if (!any && i === Math.floor(ringObs.length * 0.6)) {
+        const tight = ringObs.slice(i).flatMap((x) => circle(x.lat, x.lon, x.radius_km, 24));
+        map.fitBounds(bounds(tight), { padding: pad(), maxZoom: 6, duration: 2000 });
+      }
+      await sleep(step);
+    }
+    if (any) {
+      caption("These rings do not overlap. One machine cannot be inside all of them: at least " + any.min_sites + " exist.");
+      addMarkers();
+      await sleep(4200);
+    } else if (est) {
+      caption("Only one region is inside every circle. Nothing outside it is physically possible.");
+      setVisible(["feasible-fill", "feasible-line"], true);
+      map.fitBounds(bounds(est.feasible.polygons.flatMap((p) => p.outer.map((q) => [q.lon, q.lat]))), { padding: pad(), maxZoom: 7.5, duration: 1800 });
+      await sleep(3600);
+      caption("A model fitted to real Internet paths says where inside it the target most likely is.");
+      setVisible(["c90", "c90-line", "c50"], true);
+      marker(est.best.lon, est.best.lat, "est", "best estimate");
+      await sleep(3600);
+      const lie = R.claims.find((c) => c.verdict === "impossible" || c.verdict === "contradicted");
+      const ok = R.claims.find((c) => c.verdict === "consistent");
+      if (lie) {
+        caption((lie.source === "claim" ? "The claim" : lie.source) + " says " + lie.label + ". The signal would need " + (lie.required_c >= 1 ? lie.required_c.toFixed(1) + "× the speed of light." : Math.round(lie.required_c * 100) + "% of the speed of light."));
+        finalState(true);
+        await sleep(5000);
+      } else if (ok) {
+        caption((ok.source === "claim" ? "The claim" : ok.source) + " says " + ok.label + ". Physics agrees.");
+        finalState(true);
+        await sleep(3600);
+      }
+    }
+    finalState(true);
+    caption("");
+    playing = false; window.__done = true;
+  }
+  window.__play = play;
+  $("replay").addEventListener("click", play);
+})();
+</script>
+</body>
+</html>

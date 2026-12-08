@@ -1,0 +1,759 @@
+{
+  "observations": [
+    {
+      "city": "Amsterdam",
+      "country": "NL",
+      "id": "NL/Amsterdam/AS214677",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "DELUXHOST",
+      "pos": {
+        "lat": 52.37,
+        "lon": 4.89
+      },
+      "rtt_ms": 7.518
+    },
+    {
+      "city": "Dunedin",
+      "country": "NZ",
+      "id": "NZ/Dunedin/AS56030",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Voyager Internet",
+      "pos": {
+        "lat": -45.87,
+        "lon": 170.5
+      },
+      "rtt_ms": 20.543
+    },
+    {
+      "city": "Bento Goncalves",
+      "country": "BR",
+      "id": "BR/Bento Goncalves/AS264597",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Via Sul Provedor de Acesso a Internet",
+      "pos": {
+        "lat": -29.17,
+        "lon": -51.52
+      },
+      "rtt_ms": 21.264
+    },
+    {
+      "city": "Taipei",
+      "country": "TW",
+      "id": "TW/Taipei/AS131151",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Imcloud Technology",
+      "pos": {
+        "lat": 25.05,
+        "lon": 121.53
+      },
+      "rtt_ms": 22.671
+    },
+    {
+      "city": "San Diego",
+      "country": "US",
+      "id": "US/San Diego/AS20001",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Charter Communications",
+      "pos": {
+        "lat": 32.72,
+        "lon": -117.16
+      },
+      "rtt_ms": 9.299
+    },
+    {
+      "city": "Johannesburg",
+      "country": "ZA",
+      "id": "ZA/Johannesburg/AS37153",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Xneelo",
+      "pos": {
+        "lat": -26.2,
+        "lon": 28.04
+      },
+      "rtt_ms": 10.328
+    },
+    {
+      "city": "Male",
+      "country": "MV",
+      "id": "MV/Male/AS7642",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "DHIVEHI RAAJJEYGE GULHUN",
+      "pos": {
+        "lat": 4.18,
+        "lon": 73.51
+      },
+      "rtt_ms": 1.562
+    },
+    {
+      "city": "Perth",
+      "country": "AU",
+      "id": "AU/Perth/AS7545",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "TPG Telecom",
+      "pos": {
+        "lat": -31.95,
+        "lon": 115.86
+      },
+      "rtt_ms": 9.283
+    },
+    {
+      "city": "Panama City",
+      "country": "PA",
+      "id": "PA/Panama City/AS273045",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "DATAHOME",
+      "pos": {
+        "lat": 8.99,
+        "lon": -79.52
+      },
+      "rtt_ms": 0.768
+    },
+    {
+      "city": "Novosibirsk",
+      "country": "RU",
+      "id": "RU/Novosibirsk/AS57494",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Adman",
+      "pos": {
+        "lat": 55.02,
+        "lon": 82.93
+      },
+      "rtt_ms": 39.713
+    },
+    {
+      "city": "Lagos",
+      "country": "NG",
+      "id": "NG/Lagos/AS214354",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "SiteHUB Agency",
+      "pos": {
+        "lat": 6.45,
+        "lon": 3.39
+      },
+      "rtt_ms": 1.052
+    },
+    {
+      "city": "Matane",
+      "country": "CA",
+      "id": "CA/Matane/AS852",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "TELUS Communications",
+      "pos": {
+        "lat": 48.83,
+        "lon": -67.52
+      },
+      "rtt_ms": 9.967
+    },
+    {
+      "city": "Jeddah",
+      "country": "SA",
+      "id": "SA/Jeddah/AS202105",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Al wafai International For Communication and Information Technology",
+      "pos": {
+        "lat": 21.52,
+        "lon": 39.22
+      },
+      "rtt_ms": 1.218
+    },
+    {
+      "city": "Singapore",
+      "country": "SG",
+      "id": "SG/Singapore/AS59253",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "LeaseWeb",
+      "pos": {
+        "lat": 1.29,
+        "lon": 103.85
+      },
+      "rtt_ms": 1.185
+    },
+    {
+      "city": "Fortaleza",
+      "country": "BR",
+      "id": "BR/Fortaleza/AS202422",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "G-Core Labs",
+      "pos": {
+        "lat": -3.72,
+        "lon": -38.54
+      },
+      "rtt_ms": 0.986
+    },
+    {
+      "city": "Dhaka",
+      "country": "BD",
+      "id": "BD/Dhaka/AS147181",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Flarezen",
+      "pos": {
+        "lat": 23.87,
+        "lon": 90.4
+      },
+      "rtt_ms": 1.401
+    },
+    {
+      "city": "Dededo Village",
+      "country": "GU",
+      "id": "GU/Dededo Village/AS152735",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Guam Exchange",
+      "pos": {
+        "lat": 13.49,
+        "lon": 144.78
+      },
+      "rtt_ms": 112.181
+    },
+    {
+      "city": "Noumea",
+      "country": "NC",
+      "id": "NC/Noumea/AS45345",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Nautile",
+      "pos": {
+        "lat": -22.27,
+        "lon": 166.45
+      },
+      "rtt_ms": 0.419
+    },
+    {
+      "city": "Nairobi",
+      "country": "KE",
+      "id": "KE/Nairobi/AS329239",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Xcobean Systems",
+      "pos": {
+        "lat": -1.26,
+        "lon": 36.79
+      },
+      "rtt_ms": 57.308
+    },
+    {
+      "city": "Fort Walton Beach",
+      "country": "US",
+      "id": "US/Fort Walton Beach/AS395035",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "LiveOak Fiber",
+      "pos": {
+        "lat": 30.42,
+        "lon": -86.62
+      },
+      "rtt_ms": 14.245
+    },
+    {
+      "city": "Taganrog",
+      "country": "RU",
+      "id": "RU/Taganrog/AS60246",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Consumer Internet Cooperative PG-19",
+      "pos": {
+        "lat": 47.22,
+        "lon": 38.91
+      },
+      "rtt_ms": 21.224
+    },
+    {
+      "city": "Karachi",
+      "country": "PK",
+      "id": "PK/Karachi/AS209604",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "ZENIX VERI MERKEZLERI HIZMETLERI VE LIMITED SIRKETI",
+      "pos": {
+        "lat": 24.86,
+        "lon": 67.01
+      },
+      "rtt_ms": 1.602
+    },
+    {
+      "city": "Edmonton",
+      "country": "CA",
+      "id": "CA/Edmonton/AS852",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "TELUS Communications",
+      "pos": {
+        "lat": 53.46,
+        "lon": -113.41
+      },
+      "rtt_ms": 4.871
+    },
+    {
+      "city": "Melbourne",
+      "country": "AU",
+      "id": "AU/Melbourne/AS20473",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "The Constant Company",
+      "pos": {
+        "lat": -37.84,
+        "lon": 144.93
+      },
+      "rtt_ms": 0.802
+    },
+    {
+      "city": "Tokyo",
+      "country": "JP",
+      "id": "JP/Tokyo/AS31898",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Oracle",
+      "pos": {
+        "lat": 35.69,
+        "lon": 139.69
+      },
+      "rtt_ms": 1.46
+    },
+    {
+      "city": "Reykjavik",
+      "country": "IS",
+      "id": "IS/Reykjavik/AS57043",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "HOSTKEY",
+      "pos": {
+        "lat": 64.14,
+        "lon": -21.9
+      },
+      "rtt_ms": 2.139
+    },
+    {
+      "city": "Vina del Mar",
+      "country": "CL",
+      "id": "CL/Vina del Mar/AS31898",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Oracle",
+      "pos": {
+        "lat": -33.11,
+        "lon": -71.57
+      },
+      "rtt_ms": 3.859
+    },
+    {
+      "city": "Malaga",
+      "country": "ES",
+      "id": "ES/Malaga/AS201746",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Olivenet Network",
+      "pos": {
+        "lat": 36.54,
+        "lon": -4.62
+      },
+      "rtt_ms": 9.019
+    },
+    {
+      "city": "Morelia",
+      "country": "MX",
+      "id": "MX/Morelia/AS28398",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "INTERNET TELEFONIA Y TV DE MICHOACAN",
+      "pos": {
+        "lat": 19.7,
+        "lon": -101.18
+      },
+      "rtt_ms": 29.781
+    },
+    {
+      "city": "Semarang",
+      "country": "ID",
+      "id": "ID/Semarang/AS4761",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "INDOSAT Internet Network Provider",
+      "pos": {
+        "lat": -6.99,
+        "lon": 110.42
+      },
+      "rtt_ms": 22.895
+    },
+    {
+      "city": "Minneapolis",
+      "country": "US",
+      "id": "US/Minneapolis/AS401332",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Triplebit",
+      "pos": {
+        "lat": 45.01,
+        "lon": -93.46
+      },
+      "rtt_ms": 1.153
+    },
+    {
+      "city": "Beijing",
+      "country": "CN",
+      "id": "CN/Beijing/AS45090",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Shenzhen Tencent Computer Systems Company",
+      "pos": {
+        "lat": 39.91,
+        "lon": 116.4
+      },
+      "rtt_ms": 76.896
+    },
+    {
+      "city": "Lappeenranta",
+      "country": "FI",
+      "id": "FI/Lappeenranta/AS396982",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Google",
+      "pos": {
+        "lat": 61.06,
+        "lon": 28.19
+      },
+      "rtt_ms": 7.895
+    },
+    {
+      "city": "Thanh Hoa",
+      "country": "VN",
+      "id": "VN/Thanh Hoa/AS45899",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "VNPT",
+      "pos": {
+        "lat": 19.8,
+        "lon": 105.77
+      },
+      "rtt_ms": 34.373
+    },
+    {
+      "city": "Cebu City",
+      "country": "PH",
+      "id": "PH/Cebu City/AS10139",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Smart Broadband",
+      "pos": {
+        "lat": 10.32,
+        "lon": 123.89
+      },
+      "rtt_ms": 58.305
+    },
+    {
+      "city": "Tirana",
+      "country": "AL",
+      "id": "AL/Tirana/AS34689",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Castlegem",
+      "pos": {
+        "lat": 41.32,
+        "lon": 19.8
+      },
+      "rtt_ms": 0.156
+    },
+    {
+      "city": "Tehran",
+      "country": "IR",
+      "id": "IR/Tehran/AS200312",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Golrang System",
+      "pos": {
+        "lat": 35.69,
+        "lon": 51.42
+      },
+      "rtt_ms": 74.94
+    },
+    {
+      "city": "Dushanbe",
+      "country": "TJ",
+      "id": "TJ/Dushanbe/AS24722",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Babilon",
+      "pos": {
+        "lat": 38.54,
+        "lon": 68.78
+      },
+      "rtt_ms": 0.562
+    },
+    {
+      "city": "Ufa",
+      "country": "RU",
+      "id": "RU/Ufa/AS24955",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "Ufanet",
+      "pos": {
+        "lat": 54.74,
+        "lon": 55.97
+      },
+      "rtt_ms": 24.679
+    },
+    {
+      "city": "Hyderabad",
+      "country": "IN",
+      "id": "IN/Hyderabad/AS31898",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Oracle",
+      "pos": {
+        "lat": 17.38,
+        "lon": 78.46
+      },
+      "rtt_ms": 19.128
+    },
+    {
+      "city": "Larnaca",
+      "country": "CY",
+      "id": "CY/Larnaca/AS216151",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "S.S NETSHOP INTERNET SERVICES",
+      "pos": {
+        "lat": 34.92,
+        "lon": 33.63
+      },
+      "rtt_ms": 1.765
+    },
+    {
+      "city": "Ipatinga",
+      "country": "BR",
+      "id": "BR/Ipatinga/AS267521",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "ULTRAFIBER INFORMATICA E TELECOMUNICACOES",
+      "pos": {
+        "lat": -19.52,
+        "lon": -42.63
+      },
+      "rtt_ms": 11.432
+    },
+    {
+      "city": "Brisbane",
+      "country": "AU",
+      "id": "AU/Brisbane/AS133159",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Mammoth Media",
+      "pos": {
+        "lat": -27.47,
+        "lon": 153.03
+      },
+      "rtt_ms": 0.482
+    },
+    {
+      "city": "Washington",
+      "country": "US",
+      "id": "US/Washington/AS396982",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Google",
+      "pos": {
+        "lat": 38.9,
+        "lon": -77.04
+      },
+      "rtt_ms": 1.657
+    },
+    {
+      "city": "Abu Dhabi",
+      "country": "AE",
+      "id": "AE/Abu Dhabi/AS31898",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Oracle",
+      "pos": {
+        "lat": 24.43,
+        "lon": 54.62
+      },
+      "rtt_ms": 7.031
+    },
+    {
+      "city": "Cape Town",
+      "country": "ZA",
+      "id": "ZA/Cape Town/AS16509",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Amazon.com",
+      "pos": {
+        "lat": -33.93,
+        "lon": 18.42
+      },
+      "rtt_ms": 1.54
+    },
+    {
+      "city": "Hillsboro",
+      "country": "US",
+      "id": "US/Hillsboro/AS16276",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "OVH",
+      "pos": {
+        "lat": 45.52,
+        "lon": -122.99
+      },
+      "rtt_ms": 4.25
+    },
+    {
+      "city": "Oklahoma City",
+      "country": "US",
+      "id": "US/Oklahoma City/AS25693",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Virtual Machine Solutions",
+      "pos": {
+        "lat": 35.47,
+        "lon": -97.52
+      },
+      "rtt_ms": 8.851
+    },
+    {
+      "city": "Mathura",
+      "country": "IN",
+      "id": "IN/Mathura/AS151732",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "ONREMOTE TELECOM",
+      "pos": {
+        "lat": 27.5,
+        "lon": 77.67
+      },
+      "rtt_ms": 0.823
+    },
+    {
+      "city": "La Paz",
+      "country": "BO",
+      "id": "BO/La Paz/AS6568",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "EMPRESA NACIONAL DE TELECOMUNICACIONES",
+      "pos": {
+        "lat": -16.5,
+        "lon": -68.15
+      },
+      "rtt_ms": 2.121
+    },
+    {
+      "city": "Warsaw",
+      "country": "PL",
+      "id": "PL/Warsaw/AS16276",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "OVH",
+      "pos": {
+        "lat": 52.23,
+        "lon": 21.01
+      },
+      "rtt_ms": 0.852
+    },
+    {
+      "city": "Auckland",
+      "country": "NZ",
+      "id": "NZ/Auckland/AS61138",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Zappie Host",
+      "pos": {
+        "lat": -36.89,
+        "lon": 174.77
+      },
+      "rtt_ms": 2.205
+    },
+    {
+      "city": "Cuenca",
+      "country": "EC",
+      "id": "EC/Cuenca/AS23246",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "gigaipnet.com",
+      "pos": {
+        "lat": -2.88,
+        "lon": -78.98
+      },
+      "rtt_ms": 0.413
+    },
+    {
+      "city": "Hua Hin",
+      "country": "TH",
+      "id": "TH/Hua Hin/AS138524",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "ADVANCED WIRELESS NETWORK COMPANY",
+      "pos": {
+        "lat": 12.57,
+        "lon": 99.96
+      },
+      "rtt_ms": 10.747
+    },
+    {
+      "city": "Ogden",
+      "country": "US",
+      "id": "US/Ogden/AS18450",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "WebNX",
+      "pos": {
+        "lat": 41.22,
+        "lon": -111.97
+      },
+      "rtt_ms": 15.409
+    },
+    {
+      "city": "Marseille",
+      "country": "FR",
+      "id": "FR/Marseille/AS208226",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "OUIHEBERG",
+      "pos": {
+        "lat": 43.3,
+        "lon": 5.38
+      },
+      "rtt_ms": 0.503
+    },
+    {
+      "city": "Chuncheon",
+      "country": "KR",
+      "id": "KR/Chuncheon/AS31898",
+      "kind": "datacenter",
+      "loc_err_km": 50.0,
+      "network": "Oracle",
+      "pos": {
+        "lat": 37.86,
+        "lon": 127.7
+      },
+      "rtt_ms": 3.013
+    },
+    {
+      "city": "Kota Kinabalu",
+      "country": "MY",
+      "id": "MY/Kota Kinabalu/AS4788",
+      "kind": "eyeball",
+      "loc_err_km": 50.0,
+      "network": "TM TECHNOLOGY SERVICES",
+      "pos": {
+        "lat": 5.93,
+        "lon": 116.08
+      },
+      "rtt_ms": 26.701
+    }
+  ],
+  "target": "1.1.1.1"
+}

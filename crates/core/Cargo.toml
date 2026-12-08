@@ -1,0 +1,15 @@
+[package]
+name = "speedoflie-core"
+description = "Physics-based IP geolocation: speed-of-light constraints, calibrated delay models and anycast proofs."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+keywords = ["geolocation", "latency", "multilateration", "vpn", "anycast"]
+categories = ["network-programming", "science::geo"]
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

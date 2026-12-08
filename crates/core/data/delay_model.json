@@ -1,0 +1,157 @@
+{
+ "version": 2,
+ "c_fibre_km_ms": 204.1905,
+ "datacenter": {
+  "outlier_prob": 0.03,
+  "outlier_span_ms": 400.0,
+  "knots": [
+   {
+    "dist_km": 5.4,
+    "mu": 0.0425,
+    "sigma": 0.9921,
+    "n": 295
+   },
+   {
+    "dist_km": 23.1,
+    "mu": 0.4919,
+    "sigma": 0.9494,
+    "n": 121
+   },
+   {
+    "dist_km": 59.7,
+    "mu": 0.9207,
+    "sigma": 0.888,
+    "n": 108
+   },
+   {
+    "dist_km": 121.9,
+    "mu": 1.995,
+    "sigma": 0.8911,
+    "n": 179
+   },
+   {
+    "dist_km": 227.8,
+    "mu": 2.0971,
+    "sigma": 0.8215,
+    "n": 1384
+   },
+   {
+    "dist_km": 455.7,
+    "mu": 2.3703,
+    "sigma": 0.7026,
+    "n": 3999
+   },
+   {
+    "dist_km": 908.9,
+    "mu": 2.8359,
+    "sigma": 0.5492,
+    "n": 9600
+   },
+   {
+    "dist_km": 1692.5,
+    "mu": 3.2475,
+    "sigma": 0.5346,
+    "n": 15735
+   },
+   {
+    "dist_km": 3771.9,
+    "mu": 4.0438,
+    "sigma": 0.5623,
+    "n": 18178
+   },
+   {
+    "dist_km": 7594.5,
+    "mu": 4.4783,
+    "sigma": 0.561,
+    "n": 54562
+   },
+   {
+    "dist_km": 12011.0,
+    "mu": 4.7204,
+    "sigma": 0.5357,
+    "n": 45176
+   }
+  ]
+ },
+ "eyeball": {
+  "outlier_prob": 0.1,
+  "outlier_span_ms": 400.0,
+  "knots": [
+   {
+    "dist_km": 5.1,
+    "mu": 0.7218,
+    "sigma": 0.9838,
+    "n": 1565
+   },
+   {
+    "dist_km": 24.5,
+    "mu": 1.2775,
+    "sigma": 0.9594,
+    "n": 625
+   },
+   {
+    "dist_km": 59.2,
+    "mu": 1.6021,
+    "sigma": 0.8992,
+    "n": 455
+   },
+   {
+    "dist_km": 114.3,
+    "mu": 1.8027,
+    "sigma": 0.8796,
+    "n": 668
+   },
+   {
+    "dist_km": 224.0,
+    "mu": 2.2262,
+    "sigma": 0.8228,
+    "n": 1593
+   },
+   {
+    "dist_km": 419.3,
+    "mu": 2.4077,
+    "sigma": 0.8119,
+    "n": 2531
+   },
+   {
+    "dist_km": 828.1,
+    "mu": 3.0158,
+    "sigma": 0.7397,
+    "n": 2554
+   },
+   {
+    "dist_km": 1709.0,
+    "mu": 3.4259,
+    "sigma": 0.7013,
+    "n": 2559
+   },
+   {
+    "dist_km": 3384.9,
+    "mu": 3.7719,
+    "sigma": 0.6464,
+    "n": 2901
+   },
+   {
+    "dist_km": 7183.4,
+    "mu": 4.4867,
+    "sigma": 0.5861,
+    "n": 1806
+   },
+   {
+    "dist_km": 11518.6,
+    "mu": 4.6337,
+    "sigma": 0.5668,
+    "n": 977
+   }
+  ]
+ },
+ "provenance": {
+  "source": "RIPE Atlas anchoring measurements (public), minimum RTT per source/target pair",
+  "pairs": 167689,
+  "datacenter_pairs": 149337,
+  "eyeball_pairs": 18234,
+  "fitted": "2026-12-07",
+  "below_fibre_bound": 118,
+  "below_vacuum_bound": 87
+ }
+}
