@@ -57,5 +57,14 @@ chart = f'''<svg viewBox="0 0 {W} {H}" role="img" aria-label="Round-trip time ag
 import re
 tpl = open(f"{here}/template.html").read()
 tpl = re.sub(r"\[\[(.*?)\|\|(.*?)\]\]", r'<span lang="en">\1</span><span lang="es">\2</span>', tpl, flags=re.S)
-open(f"{root}/docs/index.html", "w").write(tpl.replace("<!--CHART-->", chart))
+# Optional video: tools/dossier/video.json = {"es": "<YouTube id>", "en": "<YouTube id>"}
+video = ""
+vp = f"{here}/video.json"
+if os.path.exists(vp):
+    ids = json.load(open(vp))
+    frame = lambda l: (f'<div class="shot yt" lang="{l}"><iframe src="https://www.youtube-nocookie.com/embed/{ids[l]}" '
+                       'title="speedoflie" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>')
+    # With one language only, show it to everybody.
+    video = "".join(frame(l) for l in ("en", "es") if l in ids) if len(ids) > 1 else frame(next(iter(ids))).replace(' lang="' + next(iter(ids)) + '"', "")
+open(f"{root}/docs/index.html", "w").write(tpl.replace("<!--CHART-->", chart).replace("<!--VIDEO-->", video))
 print("ok", len(tpl))

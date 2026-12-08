@@ -219,6 +219,12 @@ const REPORT = /*__REPORT__*/null;
     const m = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([lon, lat]).addTo(map);
     markers.push(el); return el;
   }
+  // Zoom at which the whole globe fills the free part of the window.
+  function globeZoom() {
+    const p = pad();
+    const d = Math.min(window.innerWidth - p.left - p.right, window.innerHeight - p.top - p.bottom);
+    return Math.max(0.8, Math.min(3, Math.log2(Math.max(200, d) * Math.PI / 512)));
+  }
   function pad() { return window.innerWidth > 760 ? { left: 440, right: 60, top: 60, bottom: 80 } : { left: 30, right: 30, top: 30, bottom: window.innerHeight * 0.5 }; }
   function bounds(coords) {
     const b = new maplibregl.LngLatBounds();
@@ -286,7 +292,7 @@ const REPORT = /*__REPORT__*/null;
     addMarkers();
     const c = focusCoords();
     if (c) map.fitBounds(bounds(c), { padding: pad(), maxZoom: 7.5, duration: animate ? 1800 : 0 });
-    else map.easeTo({ center: [10, 25], zoom: 1.7, padding: pad(), duration: animate ? 1800 : 0 });
+    else map.easeTo({ center: [10, 25], zoom: globeZoom(), padding: pad(), duration: animate ? 1800 : 0 });
   }
 
   // ------------------------------------------------------------ the replay
@@ -298,7 +304,7 @@ const REPORT = /*__REPORT__*/null;
     markers.splice(0); document.querySelectorAll(".maplibregl-marker").forEach((n) => n.remove());
     setVisible(["feasible-fill", "feasible-line", "c90", "c90-line", "c50", "lies"], false);
     map.getSource("rings").setData(fc([]));
-    map.easeTo({ center: est ? [est.best.lon, est.best.lat] : [10, 25], zoom: 1.5, padding: pad(), duration: 1200 });
+    map.easeTo({ center: est ? [est.best.lon, est.best.lat] : [10, 25], zoom: globeZoom(), padding: pad(), duration: 1200 });
     caption(used.length + " computers around the world ping the target and time the reply.");
     await sleep(2600);
     const shown = [];
