@@ -9,7 +9,7 @@ One command, no API key, no GeoIP database.
 
 <p align="center">
   <a href="https://github.com/juaquicar/speedoflie/actions/workflows/ci.yml"><img src="https://github.com/juaquicar/speedoflie/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ffcf40" alt="MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-ffcf40" alt="AGPL-3.0"></a>
   <img src="https://img.shields.io/badge/rust-1.82%2B-ffcf40" alt="Rust 1.82+">
   <a href="https://juaquicar.github.io/speedoflie/"><img src="https://img.shields.io/badge/read-the%20dossier-4db5ff" alt="Dossier"></a>
 </p>
@@ -248,4 +248,4 @@ Contributions are welcome. The most useful ones right now: more measurement back
 
 ## License
 
-[MIT](LICENSE) © 2026 Juanma Quijada
+[GNU AGPL-3.0-or-later](LICENSE) © 2026 Juanma Quijada. You can use, modify and redistribute it; if you distribute it or run a modified version as a network service, you must publish your source under the same license.
