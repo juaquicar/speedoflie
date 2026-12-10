@@ -9,7 +9,7 @@ One command, no API key, no GeoIP database.
 
 <p align="center">
   <a href="https://github.com/juaquicar/speedoflie/actions/workflows/ci.yml"><img src="https://github.com/juaquicar/speedoflie/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="#license"><img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-ffcf40" alt="MIT OR Apache-2.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-ffcf40" alt="AGPL-3.0"></a>
   <img src="https://img.shields.io/badge/rust-1.82%2B-ffcf40" alt="Rust 1.82+">
   <a href="https://juaquicar.github.io/speedoflie/"><img src="https://img.shields.io/badge/read-the%20dossier-4db5ff" alt="Dossier"></a>
 </p>
@@ -248,4 +248,9 @@ Contributions are welcome. The most useful ones right now: more measurement back
 
 ## License
 
-© 2026 Juanma Quijada. Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. You can use, modify and redistribute it, also in commercial and closed-source products, as long as you keep the copyright and license notices.
+© 2026 Juanma Quijada. speedoflie is **dual-licensed**:
+
+* **Open source: [GNU AGPL-3.0-or-later](LICENSE), free of charge.** You may use, study, change and share it for any purpose, including commercial work. If you distribute it, or let people use a modified version over a network, you must offer them the complete source of your version under the same licence.
+* **Commercial licence, on request.** If you want to build speedoflie into a proprietary product or a closed geolocation service without publishing your source, you can buy a commercial licence from the copyright holder, Juan Manuel Quijada. Contact him through [GitHub](https://github.com/juaquicar).
+
+The AGPL is a deliberate choice: IP geolocation is mostly sold as an online API, and under a permissive licence anyone could turn this engine into a closed service without giving anything back. See [Why speedoflie is AGPL](CONTRIBUTING.md#why-speedoflie-is-agpl) and the [terms for contributions](CONTRIBUTING.md#licensing-of-contributions).
