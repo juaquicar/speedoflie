@@ -236,7 +236,7 @@ cargo test --workspace
 cargo clippy --all-targets -- -D warnings
 ```
 
-Contributions are welcome. The most useful ones right now: more measurement back-ends (RIPE Atlas credits, your own fleet), IPv6, and a WebAssembly build of the solver.
+Contributions are welcome. The most useful ones right now: more measurement back-ends (RIPE Atlas credits, your own fleet), IPv6, and a WebAssembly build of the solver. See [CONTRIBUTING.md](CONTRIBUTING.md) before you send one.
 
 ## Data and credits
 
