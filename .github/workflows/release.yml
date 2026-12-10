@@ -31,7 +31,7 @@ jobs:
         run: |
           name="speedoflie-${GITHUB_REF_NAME}-${{ matrix.target }}"
           mkdir "$name"
-          cp LICENSE README.md "$name/"
+          cp LICENSE-MIT LICENSE-APACHE README.md "$name/"
           if [[ "${{ matrix.target }}" == *windows* ]]; then
             cp "target/${{ matrix.target }}/release/speedoflie.exe" "$name/"
             7z a "$name.zip" "$name" > /dev/null
